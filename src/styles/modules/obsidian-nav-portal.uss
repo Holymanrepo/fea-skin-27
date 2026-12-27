@@ -1,0 +1,182 @@
+/* Fea Skin 27 - Obsidian Broadcast - Nav / Portal (0.24 / 0.58 Club Scrim & Data Hub Polish) */
+#PrimaryNavigationBar {
+    background-color: var(--fea-nav-primary-scrim);
+    border-bottom-color: var(--fea-nav-divider);
+    border-bottom-width: 1px;
+}
+
+#PrimaryNavigationBar .global-text-primary {
+    color: var(--fea-nav-text-strong);
+}
+
+#SecondaryNavigationBarTabs {
+    background-color: var(--fea-nav-secondary-scrim);
+    border-bottom-color: var(--fea-border-subtle);
+    border-bottom-width: 1px;
+}
+
+#SecondaryNavigationBarTabs .global-text-secondary {
+    color: var(--fea-nav-text-muted);
+}
+
+.main-navigation-overview-container {
+    min-width: 0;
+}
+
+.calendar-widget,
+.tdd-calendar-widget {
+    background-color: var(--fea-surface-card);
+    border-color: var(--fea-border-subtle);
+    border-width: 1px;
+    border-radius: var(--fea-radius-m);
+}
+
+#PortalMessageBindingRoot {
+    background-color: var(--fea-surface-panel);
+}
+
+.portal-message-card {
+    background-color: var(--fea-surface-card);
+    border-color: var(--fea-border-subtle);
+    border-width: 1px;
+    border-radius: var(--fea-radius-m);
+}
+
+.portal-message-title,
+.portal-message-header {
+    color: var(--fea-tab-accent);
+}
+
+.fixture-row,
+.calendar-fixture-row,
+.tdd-calendar-widget .row {
+    border-bottom-color: var(--fea-border-subtle);
+    border-bottom-width: 1px;
+}
+
+.fixture-row:hover,
+.calendar-fixture-row:hover {
+    background-color: var(--fea-row-hover);
+}
+
+/* Takvim ikincil metin kontrasti */
+.calendar-training-session-label,
+.calendar-training-week-header,
+.calendar-week-training-header,
+.calendar-training-session-edit-session-label,
+.calendar-training-events-standard {
+    color: var(--fea-tier-slate);
+}
+
+.calendar-training-fixture-element,
+.calendar-training-session-icon-element {
+    color: var(--fea-tier-muted);
+}
+
+/* Taktik / Antrenman aktif sekme haplari */
+.training_tab-group .selected,
+.training-button--active {
+    background-color: var(--fea-tab-accent);
+    color: var(--fea-on-accent);
+    border-radius: 999px;
+}
+
+.training-stacked-list-border,
+.training-schedule-selector-row,
+.training-schedule-impact-row {
+    border-bottom-color: var(--fea-border-subtle);
+    border-bottom-width: 1px;
+}
+
+/* Portal Sag Sutun - VERI MERKEZI (DataHubTile_4x2 / SpiderGraph-medium / PerformanceFeedbackDisplay) rozet & metin sikisma giderimi */
+#tile-states-spider-graph-medium,
+#tile-states-spider-graph-small,
+#has-data-tile #container,
+#no-data-tile #Frame {
+    min-width: 0;
+    flex-shrink: 1;
+    padding-top: var(--fea-space-1);
+    padding-bottom: var(--fea-space-1);
+}
+
+#tile-states-spider-graph-medium #layout-divider-solid-vertical-0 {
+    margin-left: var(--fea-space-2);
+    margin-right: var(--fea-space-2);
+    flex-shrink: 0;
+}
+
+#tile-states-spider-graph-medium #performance-feedback_Frame {
+    min-width: 0;
+    flex-grow: 1;
+    flex-shrink: 1;
+    justify-content: center;
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+#tile-states-spider-graph-medium #DHPerformanceFeedbackAlignChange,
+#DHPerformanceFeedbackAlignChange #HasPerformanceValue,
+#DHPerformanceFeedbackAlignChange #BackgroundStyleSetter {
+    min-width: 0;
+    max-width: 100%;
+    flex-shrink: 1;
+}
+
+#tile-states-spider-graph-medium .badge-size-large,
+#DHPerformanceFeedbackAlignChange .data_display-string-thematic-accent {
+    min-width: 0;
+    max-width: 100%;
+    flex-shrink: 1;
+    min-height: 24px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    padding-left: 6px;
+    padding-right: 8px;
+    margin-bottom: var(--fea-space-1);
+    align-items: center;
+}
+
+#DHPerformanceFeedbackAlignChange #ThumbsUp {
+    flex-shrink: 0;
+    margin-left: 0;
+    margin-right: var(--fea-space-1);
+}
+
+#DHPerformanceFeedbackAlignChange #Label {
+    min-width: 0;
+    flex-shrink: 1;
+    white-space: normal;
+    margin-right: 0;
+    -unity-text-align: middle-left;
+}
+
+#tile-states-spider-graph-medium #performance-feedback_Frame #text,
+#no-data-tile #Frame #text {
+    min-width: 0;
+    flex-shrink: 1;
+    white-space: normal;
+    margin-top: 2px;
+}
+
+.data-hub-observations-small-containers,
+#KeyFindingsRowExpect #Body,
+#KeyFindingsRowExpect #Content,
+#KeyFindingsRowExpect #TextContent {
+    min-width: 0;
+    flex-shrink: 1;
+}
+
+#KeyFindingsRowExpect #Body {
+    padding-top: 6px;
+    padding-bottom: 6px;
+    padding-left: var(--fea-space-2);
+    padding-right: var(--fea-space-2);
+}
+
+#KeyFindingsRowExpect #Title,
+#KeyFindingsRowExpect #Description {
+    min-width: 0;
+    flex-shrink: 1;
+    white-space: normal;
+    margin-bottom: 2px;
+}

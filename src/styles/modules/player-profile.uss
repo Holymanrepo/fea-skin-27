@@ -1,0 +1,72 @@
+/* Modul 2 - Oyuncu Ekrani (Player Profile)
+   Yontem: USS override. UXML degismez. */
+
+.person_picture_24px {
+    width: 24px;
+    height: 24px;
+}
+
+.person_picture_80px {
+    width: 80px;
+    height: 80px;
+}
+
+.person_picture_120px {
+    width: 120px;
+    height: 120px;
+}
+
+.biography-portrait-size-large-status-club-type-player {
+    min-width: 96px;
+    min-height: 116px;
+    margin-right: var(--fea-pp-portrait-gap);
+}
+
+.biography-portrait-size-small-status-club-type-player {
+    min-width: 48px;
+    min-height: 58px;
+    margin-right: var(--fea-pp-portrait-gap);
+}
+
+#report-player-banner-min {
+    min-height: 40px;
+    padding-left: var(--fea-space-2);
+    padding-right: var(--fea-space-2);
+    margin-bottom: var(--fea-pp-summary-row-gap);
+}
+
+#report-player-banner-max {
+    min-height: 64px;
+    padding-left: var(--fea-space-2);
+    padding-right: var(--fea-space-2);
+    margin-bottom: var(--fea-pp-summary-row-gap);
+}
+
+.frames-player-attributes-full-block-size-max-rows {
+    overflow: hidden;
+    min-height: 0;
+    padding-top: var(--fea-space-1);
+    padding-bottom: var(--fea-space-1);
+}
+
+.player-cell-button {
+    border-width: 0;
+    border-radius: var(--fea-radius-s);
+    margin-right: var(--fea-pp-strip-gap);
+    min-height: var(--fea-strip-min-height);
+}
+
+/* A1: referans yerlesim oranlari - profil panel bolunmesi (yalniz USS) */
+.fea-profile-panel--left {
+    width: var(--fea-pp-panel-left-width);
+}
+
+.fea-profile-panel--right {
+    width: var(--fea-pp-panel-right-width);
+}
+
+/* A1: sag ust CA/PA + pros/cons serit kontrasti */
+.fea-profile-rating-strip {
+    min-height: var(--fea-strip-min-height);
+    margin-right: var(--fea-pp-strip-gap);
+}

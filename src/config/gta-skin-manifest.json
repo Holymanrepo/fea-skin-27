@@ -1,0 +1,74 @@
+{
+  "files": [
+    {
+      "original": "Arsenal GTA VI.jpeg",
+      "normalized": "arsenal-gta-vi.jpeg",
+      "size": 3132518,
+      "hash": "833BC96C74CB928290721C62DF80F739068C3FEB862C4331C9440A63E3255DA2"
+    },
+    {
+      "original": "Aston Villa GTA VI.jpeg",
+      "normalized": "aston-villa-gta-vi.jpeg",
+      "size": 3126737,
+      "hash": "2F6FE838C47E31ED5DF60052FBFC41B36CD313B249DAACCB0712DE7C90C3311A"
+    },
+    {
+      "original": "Benfica GTA VI.jpeg",
+      "normalized": "benfica-gta-vi.jpeg",
+      "size": 3075958,
+      "hash": "5C08520B06C0BAB546945D5B6A0C77D38BAFD0EE5A0465E6043A33D34E0123DB"
+    },
+    {
+      "original": "Brighton GTA VI.jpeg",
+      "normalized": "brighton-gta-vi.jpeg",
+      "size": 3123622,
+      "hash": "EB55DCF976F2FDE076A927DA9B8521F9C5351C330CD546DA2FA91EE17760668A"
+    },
+    {
+      "original": "chalsea GTA VI.jpeg",
+      "normalized": "chelsea-gta-vi.jpeg",
+      "size": 2725916,
+      "hash": "39D392D17E05FAFD461F5FC3986666C75544ABF645029F722E1E4D60D7A20B3D"
+    },
+    {
+      "original": "hull city GTA VI.jpeg",
+      "normalized": "hull-city-gta-vi.jpeg",
+      "size": 3095409,
+      "hash": "1D17004392F5D8CBBFF77AEC72D99983EE72A9CC13F4567F581554E6CD478691"
+    },
+    {
+      "original": "Leeds United GTA VI.jpeg",
+      "normalized": "leeds-united-gta-vi.jpeg",
+      "size": 3154174,
+      "hash": "887C8180228C73147FC60AF992A2FF30B8DD43E61E5DCEC760392A6593B2E56A"
+    },
+    {
+      "original": "Manchester City GTA VI.jpeg",
+      "normalized": "manchester-city-gta-vi.jpeg",
+      "size": 3119296,
+      "hash": "9B58ED79F680FABA275FE0A698DCDF524B32F19E5FD9BF9A0EA980987A557CCE"
+    },
+    {
+      "original": "Manchester United GTA VI.jpeg",
+      "normalized": "manchester-united-gta-vi.jpeg",
+      "size": 3085272,
+      "hash": "0E38ECA870AF3627DD8BDEFBFBED57D8EBBC201A8B4FD91A038C16F2464F3413"
+    },
+    {
+      "original": "Newcastle GTA VI.jpeg",
+      "normalized": "newcastle-gta-vi.jpeg",
+      "size": 3030310,
+      "hash": "7AE591C023AE54732F6B54B8235210889FB33355F39103B2A86B1F5EBC51793F"
+    },
+    {
+      "original": "Tottenham Hotspur GTA VI.jpeg",
+      "normalized": "tottenham-hotspur-gta-vi.jpeg",
+      "size": 3044530,
+      "hash": "EEB6808277E738DCE89DC6C747498AAD7AA7808BF6629F06E2E8960954613F19"
+    }
+  ],
+  "stagingDir": "src/styles/assets/gta-skin-staging",
+  "schemaVersion": 1,
+  "source": "{{gtaSkinSource}}",
+  "note": "GTA Skin isolated staging. No club-profiles.json or src/styles/assets/clubs/ modified. 11 JPEG, chalsea->chelsea normalized, VI->vi ASCII."
+}

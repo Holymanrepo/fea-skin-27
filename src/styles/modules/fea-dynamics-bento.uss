@@ -1,0 +1,347 @@
+/* ============================================================================
+   Fea Skin 27 - Kadro Dinamigi 12x8 Yerlesim (fea-dynamics-bento.uss)
+   Clean-room USS: yalnizca fea-27 tokenlari ve mevcut kart/blok ici tasma,
+   hizalama, bosluk, avatar ve rozet kurallari.
+   ============================================================================ */
+
+/* 1. Kart/blok kapsayicilari */
+.siblock,
+.siblock-border,
+.siblock-padding,
+#HierarchyContainer,
+.tile-states-squad-atmosphere-hero,
+.tile-states-squad-atmosphere-large,
+.tile-states-squad-atmosphere-small,
+.tile-hierarchy-squad-2x4--custom-numbers-on-right,
+#tile-wide-4x2,
+#tile-square-4x4,
+#tile-square-2x2,
+#micro-tile-wide-2x1 {
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.siblock {
+  padding: var(--fea-space-2);
+  background-color: var(--fea-surface-panel);
+  border-color: var(--fea-border-subtle);
+  border-width: 1px;
+  border-radius: var(--fea-radius-m);
+}
+
+.siblock-padding {
+  padding-left: var(--fea-space-2);
+  padding-right: var(--fea-space-2);
+}
+
+.tile-states-squad-atmosphere-hero,
+.tile-states-squad-atmosphere-large,
+.tile-states-squad-atmosphere-small,
+.tile-hierarchy-squad-2x4--custom-numbers-on-right {
+  padding: var(--fea-space-2);
+  background-color: var(--fea-surface-panel);
+  border-color: var(--fea-border-subtle);
+  border-width: 1px;
+  border-radius: var(--fea-radius-m);
+}
+
+/* Kapsayiciya bagli tile-content kurallari */
+.siblock .tile-content,
+.siblock.tile-content,
+#HierarchyContainer .tile-content,
+.tile-states-squad-atmosphere-hero .tile-content,
+.tile-states-squad-atmosphere-hero.tile-content,
+.tile-states-squad-atmosphere-large .tile-content,
+.tile-states-squad-atmosphere-large.tile-content,
+.tile-states-squad-atmosphere-small .tile-content,
+.tile-states-squad-atmosphere-small.tile-content,
+.tile-hierarchy-squad-2x4--custom-numbers-on-right .tile-content,
+.tile-hierarchy-squad-2x4--custom-numbers-on-right.tile-content {
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+  flex-shrink: 1;
+  padding: var(--fea-space-1);
+}
+
+/* 2. Kart ici satirlar, avatar ve rozet kutulari */
+.siblock .regular-horizontal-container-center-all,
+.siblock .small-horizontal-container-center-all,
+.siblock .row-direction-normal,
+.siblock #Player,
+.siblock #PlayerElement,
+.siblock #custom-contents,
+.siblock #ProCons,
+#HierarchyContainer,
+#HierarchyContainer .regular-horizontal-container-center-all,
+#HierarchyContainer .small-horizontal-container-center-all,
+#HierarchyContainer .row-direction-normal,
+#HierarchyContainer #Player,
+#HierarchyContainer #PlayerElement,
+#HierarchyContainer #custom-contents,
+#HierarchyContainer #ProCons,
+.tile-states-squad-atmosphere-hero .regular-horizontal-container-center-all,
+.tile-states-squad-atmosphere-hero .small-horizontal-container-center-all,
+.tile-states-squad-atmosphere-large .regular-horizontal-container-center-all,
+.tile-states-squad-atmosphere-large .small-horizontal-container-center-all {
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+  flex-shrink: 1;
+  align-items: center;
+}
+
+.siblock .regular-horizontal-container-center-all,
+.siblock .small-horizontal-container-center-all,
+.siblock #Player .row-direction-normal,
+.siblock #PlayerElement .row-direction-normal,
+#HierarchyContainer .regular-horizontal-container-center-all,
+#HierarchyContainer .small-horizontal-container-center-all,
+.tile-states-squad-atmosphere-hero .regular-horizontal-container-center-all,
+.tile-states-squad-atmosphere-hero .small-horizontal-container-center-all {
+  flex-wrap: nowrap;
+}
+
+.siblock .regular-horizontal-container-center-all > *,
+.siblock .small-horizontal-container-center-all > *,
+.siblock #Player .row-direction-normal > *,
+.siblock #PlayerElement .row-direction-normal > *,
+#HierarchyContainer .regular-horizontal-container-center-all > *,
+#HierarchyContainer .small-horizontal-container-center-all > *,
+#HierarchyContainer #custom-contents > *,
+#HierarchyContainer #ProCons > *,
+.tile-states-squad-atmosphere-hero .regular-horizontal-container-center-all > *,
+.tile-states-squad-atmosphere-large .regular-horizontal-container-center-all > * {
+  min-width: 0;
+  flex-shrink: 1;
+}
+
+/* Oyuncu portre/adi hucreleri ve avatar kapsayicilari */
+.siblock .data_display-cell-combo_cell-default-type-player-icon-size-large-orientation-horizontal-combo-2-cell,
+.siblock .data_display-table-cell-default-default-type-3---thumbnail-primary-and-secondary-thumbnail-player-and-desc-space-spacious-accent-false-orientation-vertical-selected-false,
+.siblock .thumbnails-alt-person-picture-property-1-person_picture_alt,
+#HierarchyContainer .data_display-cell-combo_cell-default-type-player-icon-size-large-orientation-horizontal-combo-2-cell,
+#HierarchyContainer .data_display-table-cell-default-default-type-3---thumbnail-primary-and-secondary-thumbnail-player-and-desc-space-spacious-accent-false-orientation-vertical-selected-false,
+#HierarchyContainer .thumbnails-alt-person-picture-property-1-person_picture_alt,
+.tile-states-squad-atmosphere-hero .thumbnails-alt-person-picture-property-1-person_picture_alt,
+.tile-states-squad-atmosphere-large .thumbnails-alt-person-picture-property-1-person_picture_alt {
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+  flex-shrink: 1;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.siblock .thumbnails-alt-person-picture-property-1-person_picture_alt,
+#HierarchyContainer .thumbnails-alt-person-picture-property-1-person_picture_alt,
+.tile-states-squad-atmosphere-hero .thumbnails-alt-person-picture-property-1-person_picture_alt,
+.tile-states-squad-atmosphere-large .thumbnails-alt-person-picture-property-1-person_picture_alt {
+  flex-shrink: 0;
+  border-radius: var(--fea-radius-m);
+}
+
+.siblock #CellButton,
+.siblock #HierarchyInfluenceIcon,
+.siblock #HierarchyDescription,
+#HierarchyContainer #CellButton,
+#HierarchyContainer #HierarchyInfluenceIcon,
+#HierarchyContainer #HierarchyDescription,
+#HierarchyContainer #HierarchyContainer {
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+  flex-shrink: 1;
+}
+
+.siblock #HierarchyInfluenceIcon,
+#HierarchyContainer #HierarchyInfluenceIcon {
+  flex-shrink: 0;
+}
+
+/* Liderlik / etki rozetleri */
+.siblock .game-concepts-team-leader_large,
+.siblock .game-concepts-highly-influential_large,
+.siblock .game-concepts-influential_large,
+.siblock .game-concepts-other_large,
+.siblock .game-concepts-team-leader_medium,
+.siblock .game-concepts-highly-influential_medium,
+.siblock .game-concepts-influential_medium,
+.siblock .game-concepts-other_medium,
+.siblock .game-concepts-team-dynamics_small,
+#HierarchyContainer .game-concepts-team-leader_medium,
+#HierarchyContainer .game-concepts-highly-influential_medium,
+#HierarchyContainer .game-concepts-influential_medium,
+#HierarchyContainer .game-concepts-other_medium,
+.tile-states-squad-atmosphere-hero .game-concepts-team-dynamics_small {
+  flex-shrink: 0;
+  min-width: 0;
+  margin-right: var(--fea-space-1);
+  color: var(--fea-accent);
+}
+
+.siblock .game-concepts-team-leader_large,
+.siblock .game-concepts-highly-influential_large,
+.siblock .game-concepts-influential_large,
+.siblock .game-concepts-other_large,
+.siblock .game-concepts-team-leader_medium,
+.siblock .game-concepts-highly-influential_medium,
+.siblock .game-concepts-influential_medium,
+.siblock .game-concepts-other_medium,
+#HierarchyContainer .game-concepts-team-leader_medium,
+#HierarchyContainer .game-concepts-highly-influential_medium,
+#HierarchyContainer .game-concepts-influential_medium,
+#HierarchyContainer .game-concepts-other_medium {
+  background-color: var(--colours-feature-tactics-base-20-a16);
+  border-radius: var(--fea-radius-s);
+}
+
+/* 3. Metin kirpma: tek satir, tasmasiz, ellipsis */
+.siblock .overflow-text,
+.siblock .content-ellipsis,
+.siblock .content-no-wrap,
+.siblock #PlayerElement SIText,
+.siblock #Player SIText,
+.siblock #HierarchyDescription,
+#HierarchyContainer .overflow-text,
+#HierarchyContainer .content-ellipsis,
+#HierarchyContainer .content-no-wrap,
+#HierarchyContainer #PlayerElement SIText,
+#HierarchyContainer #Player SIText,
+#HierarchyContainer #HierarchyDescription,
+#HierarchyContainer #CellButton SIText,
+.tile-states-squad-atmosphere-hero .overflow-text,
+.tile-states-squad-atmosphere-hero .content-ellipsis,
+.tile-states-squad-atmosphere-hero .content-no-wrap,
+.tile-states-squad-atmosphere-large .overflow-text,
+.tile-states-squad-atmosphere-large .content-ellipsis,
+.tile-states-squad-atmosphere-large .content-no-wrap,
+.tile-hierarchy-squad-2x4--custom-numbers-on-right .overflow-text,
+.tile-hierarchy-squad-2x4--custom-numbers-on-right .content-ellipsis,
+.tile-hierarchy-squad-2x4--custom-numbers-on-right .content-no-wrap {
+  min-width: 0;
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 4. Soyunma odasi atmosferi ve takim ozet kartlari */
+.tile-states-squad-atmosphere-hero #MainContainer,
+.tile-states-squad-atmosphere-hero #text_container,
+.tile-states-squad-atmosphere-hero #change_container,
+.tile-states-squad-atmosphere-hero #circlewidget,
+.tile-states-squad-atmosphere-hero #team_cohesion_block,
+.tile-states-squad-atmosphere-hero #Block,
+.tile-states-squad-atmosphere-hero #list_horizontal_wrapped,
+.tile-states-squad-atmosphere-large #list_horizontal_wrapped {
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+  flex-shrink: 1;
+}
+
+.tile-states-squad-atmosphere-hero #Block,
+.tile-states-squad-atmosphere-hero #team_cohesion_block {
+  padding: var(--fea-space-2);
+  background-color: var(--fea-surface-card);
+  border-color: var(--fea-border-subtle);
+  border-width: 1px;
+  border-radius: var(--fea-radius-m);
+}
+
+.tile-states-squad-atmosphere-hero #list_horizontal_wrapped,
+.tile-states-squad-atmosphere-large #list_horizontal_wrapped {
+  padding-top: var(--fea-space-1);
+  padding-bottom: var(--fea-space-1);
+}
+
+/* Radial gostergeler: kapsayiciya bagli hizalama, kenarlik ve olcek siniri */
+.siblock SIRadialGauge,
+#HierarchyContainer SIRadialGauge,
+.tile-states-squad-atmosphere-hero SIRadialGauge,
+.tile-states-squad-atmosphere-large SIRadialGauge,
+.siblock .siradialgauge_xlarge,
+.siblock .track-width_4,
+#HierarchyContainer .siradialgauge_xlarge,
+#HierarchyContainer .track-width_4,
+.tile-states-squad-atmosphere-hero .siradialgauge_xlarge,
+.tile-states-squad-atmosphere-hero .track-width_4,
+.tile-states-squad-atmosphere-large .siradialgauge_xlarge,
+.tile-states-squad-atmosphere-large .track-width_4,
+.tile-states-squad-atmosphere-hero .siradialgauge_width_10px,
+.tile-states-squad-atmosphere-large .siradialgauge_width_10px {
+  flex-shrink: 0;
+  min-width: 0;
+  max-width: 100%;
+  align-self: center;
+  align-items: center;
+  justify-content: center;
+  border-width: 0;
+  border-color: rgba(0, 0, 0, 0);
+  padding: 0;
+  margin: 0;
+  background-color: rgba(0, 0, 0, 0);
+}
+
+/* 5. Takim ozet sekmeleri ve metin kutulari */
+.siblock #TabButtons,
+.siblock #TabsContent,
+.siblock #AllDescriptionText,
+.siblock #DescriptionText,
+.siblock .sipreferencestab,
+.siblock-border #TabButtons,
+.siblock-border #TabsContent,
+.siblock-border #AllDescriptionText,
+.siblock-border #DescriptionText,
+.siblock-border .sipreferencestab {
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.siblock .sipreferencestab,
+.siblock-border .sipreferencestab {
+  padding-left: var(--fea-space-2);
+  padding-right: var(--fea-space-2);
+  color: var(--fea-fg-1);
+}
+
+.siblock .sipreferencestab.buttongroup__button--active,
+.siblock-border .sipreferencestab.buttongroup__button--active {
+  color: var(--fea-tab-accent);
+  border-bottom-color: var(--fea-tab-accent);
+}
+
+.siblock #TabsContent,
+.siblock #AllDescriptionText,
+.siblock #DescriptionText,
+.siblock-border #TabsContent,
+.siblock-border #AllDescriptionText,
+.siblock-border #DescriptionText {
+  padding: var(--fea-space-1);
+}
+
+.siblock #TabsContent SIText,
+.siblock #AllDescriptionText SIText,
+.siblock #DescriptionText SIText,
+.siblock-border #TabsContent SIText,
+.siblock-border #AllDescriptionText SIText,
+.siblock-border #DescriptionText SIText {
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  overflow: hidden;
+}
+
+/* 6. Tema yuzeyi ve durum vurgulari */
+.tile-states-squad-atmosphere-hero {
+  background-color: var(--fea-surface-panel);
+  border-left-color: var(--fea-accent-2);
+  border-left-width: 3px;
+}
+
+.tile-states-squad-atmosphere-large {
+  background-color: var(--pitch-tile-default-background);
+}

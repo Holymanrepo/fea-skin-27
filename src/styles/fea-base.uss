@@ -1,0 +1,36 @@
+/* Fea Skin 27 - ortak taban
+   Kural 1: .person-picture-circle-frame ve
+   .thumbnails-alt-person-picture #hasImage > #Person
+   yalnizca bu dosyada tanimlidir. */
+
+.person-picture-circle-frame {
+    overflow: hidden;
+    border-radius: 50%;
+}
+
+.thumbnails-alt-person-picture #hasImage > #Person {
+    overflow: hidden;
+    border-radius: var(--fea-radius-m);
+}
+
+/* FEA player header: Tottenham.otf shirt number and shirt back name.
+   Root-level sheet: FM resolves url("fonts/...") against the folder of the USS file that declares it
+   (SI.Lattice.uss.ConfinedSkinResolver.TryConfinePath -> Path.Combine(sheetFolder, target)),
+   and modules/fea-player-header.uss cannot reference the skin root without leaving the confined folder.
+   .fm-universe-40px on the shirt number consumes --thematic-xxl-family (root value: var(--typography-family-thematic));
+   .sitext on the shirt back name consumes --typography-family-primary. */
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .wtss-player-profile-header__shirt-number,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__shirt-number {
+    --typography-family-thematic: url("fonts/Tottenham.otf");
+    --typography-family-primary: url("fonts/Tottenham.otf");
+    --thematic-xxl-family: url("fonts/Tottenham.otf");
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .fm27-shirt-player-name,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .fm27-shirt-player-name,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait .fm27-shirt-player-name {
+    --typography-family-thematic: url("fonts/Tottenham.otf");
+    --typography-family-primary: url("fonts/Tottenham.otf");
+    --body-md-family: url("fonts/Tottenham.otf");
+    --body-sm-family: url("fonts/Tottenham.otf");
+}

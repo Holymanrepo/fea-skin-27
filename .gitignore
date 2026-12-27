@@ -1,0 +1,29 @@
+# Backups, logs, dist
+backups/
+dist/
+logs/
+*.log
+
+# Binary artifacts
+*.bundle
+*.dll
+*.exe
+*.zip
+*.7z
+*.rar
+
+# Build outputs
+tools/*/target/
+tools/*/bin/
+tools/*/obj/
+plugins/*/bin/
+
+# Docs/inventory (internal reverse-engineering)
+docs/inventory/
+docs/architecture/deploy-log.txt
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

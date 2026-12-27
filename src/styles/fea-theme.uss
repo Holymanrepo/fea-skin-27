@@ -1,0 +1,133 @@
+/* Fea Skin 27 - Kulup Paleti & Tema Token Koprusu (Clean Room) */
+/* Aktif Profil: Trabzonspor (trabzonspor-firtina) | Lig: super-lig */
+:root {
+    /* Aktif Kulup / Varyant Palet Cekirdegi */
+    --fea-club-bg-dark: #12050f;
+    --fea-club-bg: #1c0918;
+    --fea-club-surface-dark: #280f23;
+    --fea-club-surface: #36152f;
+    --fea-club-surface-raised: #471d3e;
+    --fea-club-surface-light: #5c2750;
+    --fea-club-surface-hover: #733264;
+    --fea-club-surface-panel: rgba(40, 15, 35, 0.84);
+    --fea-club-surface-card: rgba(54, 21, 47, 0.88);
+    --fea-club-primary: #38bdf8;
+    --fea-club-secondary: #e11d48;
+    --fea-club-on-primary: #0c1420;
+    --fea-club-primary-a16: rgba(56, 189, 248, 0.16);
+    --fea-club-scrim-primary: rgba(18, 5, 15, 0.24);
+    --fea-club-scrim-secondary: rgba(40, 15, 35, 0.58);
+
+    /* Navigasyon canli kulup gradyani gecirgenlik & kontrast katmanlari (0.24 / 0.58 bandi) */
+    --fea-nav-primary-scrim: var(--fea-club-scrim-primary);
+    --fea-nav-secondary-scrim: var(--fea-club-scrim-secondary);
+    --fea-nav-divider: rgba(255, 255, 255, 0.16);
+    --fea-nav-text-strong: #f5f7fa;
+    --fea-nav-text-muted: #cbd5e1;
+
+    /* FEA cekirdek zemin ve metin tokenlari (kulup paletine bagli) */
+    --fea-bg-0: var(--fea-club-bg-dark);
+    --fea-bg-1: var(--fea-club-bg);
+    --fea-bg-2: var(--fea-club-surface);
+    --fea-fg-0: #f2f5f7;
+    --fea-fg-1: #b9c4cc;
+    --fea-accent: var(--fea-club-primary);
+    --fea-accent-2: #2f7d6d;
+    --fea-danger: #b92743;
+
+    /* Modul uyumluluk yuzeyleri (kulup paletine bagli) */
+    --fea-surface: var(--fea-club-surface);
+    --fea-surface-dark: var(--fea-club-surface-dark);
+    --fea-surface-raised: var(--fea-club-surface-raised);
+    --fea-surface-light: var(--fea-club-surface-light);
+    --fea-surface-hover: var(--fea-club-surface-hover);
+    --fea-glass-border: rgba(255, 255, 255, 0.14);
+    --fea-on-accent: var(--fea-club-on-primary);
+    --fea-secondary: var(--fea-club-secondary);
+    --fea-accent-muted: var(--fea-club-secondary);
+    --fea-radius-s: 4px;
+    --fea-radius-m: 8px;
+    --fea-radius-l: 12px;
+    --fea-space-1: 4px;
+    --fea-space-2: 8px;
+    --fea-space-3: 12px;
+    --fea-space-4: 16px;
+    --fea-space-5: 20px;
+
+    /* FEA media/profil/portal yerlesim + kontrast tokenlari */
+    --fea-radius-card: 10px;
+    --fea-border-subtle: rgba(148, 163, 184, 0.18);
+    --fea-surface-panel: var(--fea-club-surface-panel);
+    --fea-surface-card: var(--fea-club-surface-card);
+    --fea-row-hover: var(--fea-club-surface-raised);
+    --fea-tab-accent: var(--fea-club-primary);
+    --fea-action-primary: #d63649;
+    --fea-action-text: #ffffff;
+    --fea-tier-gold: var(--fea-club-primary);
+    --fea-tier-emerald: #2ecc71;
+    --fea-tier-slate: #cbd5e1;
+    --fea-tier-muted: #94a3b8;
+    --fea-highlight-gold: var(--fea-club-primary-a16);
+    --fea-highlight-danger: rgba(214, 54, 73, 0.16);
+    --fea-highlight-muted: rgba(100, 116, 139, 0.16);
+    --fea-bar-track: rgba(148, 163, 184, 0.18);
+    --fea-bar-fill: var(--fea-club-primary);
+    --fea-bar-height: 6px;
+    --fea-pp-portrait-gap: 10px;
+    --fea-pp-summary-row-gap: 6px;
+    --fea-pp-strip-gap: 8px;
+    --fea-pp-panel-left-width: 42%;
+    --fea-pp-panel-right-width: 58%;
+    --fea-table-row-min-height: 26px;
+    --fea-table-cell-padding-y: 4px;
+    --fea-strip-min-height: 20px;
+
+    /* FM27 yerel tema degiskenleri (mor/pembe sizintisiz kulup eslemesi) */
+    --colours-ui-deep: var(--fea-club-bg-dark);
+    --colours-ui-base: var(--fea-club-bg);
+    --colours-ui-soft: var(--fea-club-surface);
+    --colours-ui-strong: var(--fea-club-surface-raised);
+    --colours-ui-text-soft: #b8c0cc;
+    --colours-ui-text-strong: #f5f7fa;
+
+    --colours-brand-fm-purple-dark: var(--fea-club-surface-dark);
+    --colours-brand-fm-purple: var(--fea-club-surface-light);
+    --colours-brand-fm-purple-light: var(--fea-club-primary);
+    --colours-brand-fm-ultra-violet: var(--fea-club-primary);
+    --colours-brand-foundation-midnight: var(--fea-club-bg-dark);
+    --colours-brand-foundation-midnight-100: var(--fea-club-surface);
+    --colours-brand-foundation-twinight: var(--fea-club-bg);
+    --colours-brand-foundation-twinight-120: var(--fea-club-surface-dark);
+    --colours-brand-foundation-horizon: var(--fea-club-primary);
+    --colours-brand-foundation-twilight: var(--fea-club-primary);
+
+    --layout-surfaces-cards-surface: var(--fea-club-surface);
+    --layout-surfaces-modal-surface: var(--fea-club-surface-raised);
+    --layout-surfaces-modules-modal: var(--fea-club-surface-raised);
+    --layout-surfaces-tools-surface: var(--fea-club-bg);
+    --cards-background: var(--fea-club-surface-dark);
+
+    /* Marka / Vurgu */
+    --brand-theme-primary: var(--fea-club-primary);
+    --brand-theme-primary-soft: var(--fea-club-primary);
+    --brand-theme-primary-accent: var(--fea-club-secondary);
+    --brand-theme-primary-accent-soft: var(--fea-club-secondary);
+    --brand-theme-light: var(--fea-club-primary);
+    --brand-theme-accent: var(--fea-club-secondary);
+
+    /* Taktik ve Bento Ekrani (duz sira korundu; ters dizi kopyalanmadi) */
+    --colours-tactics-base-00: var(--fea-club-primary);
+    --colours-tactics-base-20: var(--fea-club-primary);
+    --colours-tactics-base-40: var(--fea-club-surface-raised);
+    --colours-tactics-base-50: var(--fea-club-surface);
+    --colours-tactics-base-60: var(--fea-club-surface-dark);
+    --colours-tactics-base-80: var(--fea-club-bg-dark);
+    --colours-feature-tactics-base-20: var(--fea-club-primary);
+    --colours-feature-tactics-base-20-a16: var(--fea-club-primary-a16);
+    --colours-feature-tactics-base-40: var(--fea-club-surface-raised);
+    --colours-feature-tactics-base-50: var(--fea-club-surface);
+    --colours-feature-tactics-base-60: var(--fea-club-surface-dark);
+    --colours-feature-tactics-base-80: var(--fea-club-bg-dark);
+    --colours-base-teal-60: var(--fea-club-surface-raised);
+    --pitch-tile-default-background: var(--fea-club-surface-dark);
+}

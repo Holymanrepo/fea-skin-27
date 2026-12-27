@@ -1,0 +1,108 @@
+/* Fea Skin 27 - Obsidian Broadcast - Surfaces */
+.fea-obsidian-panel {
+    background-color: var(--fea-surface-panel);
+    border-color: var(--fea-border-subtle);
+    border-width: 1px;
+    border-radius: var(--fea-radius-m);
+}
+
+.fea-obsidian-card {
+    background-color: var(--fea-surface-card);
+    border-color: var(--fea-border-subtle);
+    border-width: 1px;
+    border-radius: var(--fea-radius-card);
+}
+
+.tab-button--active,
+.tab-button.active,
+.selected-tab {
+    border-bottom-color: var(--fea-tab-accent);
+    color: var(--fea-tab-accent);
+}
+
+.primary-action-button,
+.action-button--primary {
+    background-color: var(--fea-action-primary);
+    color: var(--fea-action-text);
+    border-radius: var(--fea-radius-m);
+    border-width: 0;
+}
+/* Ince ayar: profil alt kartlari */
+.happiness-content-colour,
+.happiness-content-text-colour,
+.player-form-cell,
+.player-season-stats-table,
+.data_display-cell-recent-form-fixtures-regular-property-1-default {
+    min-height: 28px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+/* Ince ayar: organizasyon satirlari */
+.organisation-row,
+.organization-row {
+    min-height: 24px;
+    padding-right: 8px;
+}
+
+/* Ince ayar: Portal Veri Merkezi */
+.data-hub-padding,
+.data-hub-observations-containers,
+.data-hub-observations-grid {
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.player-stats-chances,
+.player-stats-defending,
+.player-stats-goals,
+.player-stats-passing {
+    min-height: 24px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+/* v0.3.2 ince ayar: Mutluluk Durumu kutusu */
+.happiness-content-colour,
+.happiness-content-text-colour {
+    min-height: 40px;
+    overflow: visible;
+    padding-bottom: 6px;
+}
+
+/* v0.3.2 ince ayar: Cezalar / Guncel Puan Durumu satirlari */
+.player-stats-chances,
+.player-stats-defending,
+.player-stats-goals,
+.player-stats-passing,
+.data-hub-padding {
+    min-height: 26px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+.player-stats-chances Label,
+.player-stats-defending Label,
+.player-stats-goals Label,
+.player-stats-passing Label {
+    -unity-text-align: middle-left;
+    text-overflow: ellipsis;
+    flex-grow: 1;
+    min-width: 0;
+}
+
+/* v0.3.2 ince ayar: Portal sag sutun */
+.data-hub-observations-containers,
+.data-hub-observations-grid {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+/* v0.3.2 ince ayar: Onceki Karasimlar / Sonraki Maca Bakis */
+.data_display-cell-recent-form-fixtures-regular-property-1-default,
+.team-form-cell,
+.player-form-cell {
+    padding-left: 6px;
+    padding-right: 6px;
+    min-height: 24px;
+}

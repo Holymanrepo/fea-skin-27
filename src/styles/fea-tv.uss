@@ -1,0 +1,489 @@
+/* FEA TV isolated frame layer.
+   Asset paths are isolated under assets/fea-tv/.
+   No overlap with portal-overview.uss or match-faces.uss. */
+
+/* ---- Portal stage / TV stage / bottom row ---- */
+.fea-portal-stage {
+    flex-direction: column;
+    flex-grow: 1;
+    flex-shrink: 1;
+    align-self: stretch;
+    align-items: stretch;
+    min-height: 0;
+    min-width: 0;
+}
+
+.fea-portal-tv-stage {
+    position: relative;
+    flex-grow: 0;
+    flex-shrink: 0;
+    height: 43%;
+    min-height: 230px;
+    max-height: 410px;
+    align-self: stretch;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.fea-portal-bottom-row {
+    flex-direction: row;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    align-self: stretch;
+    align-items: stretch;
+    min-height: 0;
+    min-width: 0;
+}
+
+.fea-portal-bottom-row .portal-lhs {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    min-height: 0;
+    min-width: 0;
+    margin-right: 12px;
+}
+
+.fea-portal-bottom-row #News,
+.fea-portal-bottom-row .fea-portal-league-fixtures {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    min-height: 0;
+    min-width: 0;
+    width: 100%;
+    height: 100%;
+    margin-bottom: 0;
+}
+
+.fea-portal-league-fixtures #tile-tall-4x6,
+.fea-portal-league-fixtures .tile-content {
+    flex-grow: 1;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+    padding-top: 0;
+    padding-left: 0;
+    padding-right: 0;
+    padding-bottom: 0;
+}
+
+.fea-portal-bottom-row #RHS {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    min-height: 0;
+    min-width: 0;
+}
+
+.fea-portal-bottom-row #Employed,
+.fea-portal-bottom-row #IsNation,
+.fea-portal-bottom-row #LeagueTable {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    min-height: 0;
+    height: 100%;
+    margin-bottom: 0;
+}
+
+/* ---- FEA TV shell / glass clip ---- */
+.fea-tv-shell {
+    position: relative;
+    display: flex;
+    visibility: visible;
+    opacity: 1;
+    flex-grow: 1;
+    width: 100%;
+    max-width: 960px;
+    height: 100%;
+    min-height: 180px;
+    overflow: hidden;
+    align-self: center;
+}
+
+.fea-tv-screen-clip {
+    position: absolute;
+    left: 3.4%;
+    right: 21.4%;
+    top: 6.4%;
+    bottom: 6.4%;
+    overflow: hidden;
+    border-radius: 18px;
+    background-color: #070c17;
+    align-items: stretch;
+    justify-content: center;
+}
+
+.fea-tv-remapper,
+.fea-tv-switch,
+.fea-tv-match {
+    position: relative;
+    flex-grow: 1;
+    width: 100%;
+    height: 100%;
+    align-items: stretch;
+    justify-content: center;
+}
+
+/* ---- Live stadium photo inside the TV glass ---- */
+.fea-tv-stadium-wrap {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
+    background-color: #0a1222;
+}
+
+.fea-tv-stadium-bg {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-position-x: center;
+    background-position-y: center;
+    -unity-background-scale-mode: scale-and-crop;
+    opacity: 0.96;
+}
+
+/* ---- Standby ---- */
+.fea-tv-standby {
+    flex-grow: 1;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    background-color: #0a1222;
+}
+
+.fea-tv-standby-label {
+    color: rgba(235, 226, 198, 0.72);
+    font-size: 16px;
+    -unity-font-style: bold;
+    letter-spacing: 3px;
+    -unity-text-align: middle-center;
+}
+
+/* ---- Match preview card overlaying the stadium photo ---- */
+.fea-tv-card {
+    position: relative;
+    flex-grow: 1;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+}
+
+.fea-tv-card .calendar-fixture-card-border {
+    border-width: 0;
+    border-radius: 0;
+    background-color: rgba(0, 0, 0, 0);
+    flex-grow: 1;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.fea-tv-card .calendar-fixture-card {
+    flex-grow: 1;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+}
+
+.fea-tv-card #Background {
+    opacity: 0.12;
+}
+
+.fea-tv-card #Content {
+    position: relative;
+    flex-grow: 1;
+    width: 100%;
+    height: 100%;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 22px;
+    padding-right: 22px;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(4, 9, 18, 0.36);
+}
+
+.fea-tv-card #Competition {
+    color: rgba(212, 175, 55, 0.95);
+    font-size: 12px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.95);
+}
+
+.fea-tv-card #HomeTeamName,
+.fea-tv-card #AwayTeamName {
+    color: #ffffff;
+    font-size: 26px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.98);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    flex-shrink: 1;
+    min-width: 0;
+}
+
+.fea-tv-card .heading-xl,
+.fea-tv-card .heading-xxl {
+    color: #ffffff;
+    -unity-text-align: middle-center;
+}
+
+.fea-tv-card #Content > .row-direction-normal {
+    align-items: center;
+    justify-content: center;
+}
+
+.fea-tv-card #Content > .row-direction-normal.justify-content-center {
+    align-items: center;
+    justify-content: center;
+}
+
+.fea-tv-card #Date,
+.fea-tv-card #Stadium,
+.fea-tv-card #Weather,
+.fea-tv-card #Referee,
+.fea-tv-card #YellowCards,
+.fea-tv-card #RedCards {
+    color: rgba(246, 250, 255, 0.92);
+    font-size: 11px;
+    -unity-font-style: bold;
+    text-shadow: 0 1px 5px rgba(0, 0, 0, 0.95);
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* ---- Bezel frame overlay (click-through) ---- */
+.fea-tv-bezel {
+    position: absolute;
+    display: flex;
+    visibility: visible;
+    opacity: 1;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    min-height: 100%;
+    background-image: url("assets/fea-tv/fea-tv-frame.png");
+    background-position-x: center;
+    background-position-y: center;
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+/* ---- Top-left club TV channel bug ---- */
+.fea-tv-bug-anchor {
+    position: absolute;
+    left: 14px;
+    top: 10px;
+    width: 122px;
+    height: 38px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    visibility: visible;
+    opacity: 1;
+}
+
+.fea-tv-bug-setter {
+    width: 100%;
+    height: 100%;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.fea-tv-bug-logo {
+    display: none;
+    width: 100%;
+    height: 100%;
+    -unity-background-scale-mode: scale-to-fit;
+    opacity: 0.96;
+    visibility: visible;
+}
+
+.fea-tv-ch-fenerbahce .fea-tv-bug-logo { display: flex; background-image: url("assets/fea-tv/tv-fenerbahce.png"); }
+.fea-tv-ch-galatasaray .fea-tv-bug-logo { display: flex; background-image: url("assets/fea-tv/tv-galatasaray.png"); }
+.fea-tv-ch-besiktas .fea-tv-bug-logo { display: flex; background-image: url("assets/fea-tv/tv-besiktas.png"); }
+.fea-tv-ch-bursaspor .fea-tv-bug-logo { display: flex; background-image: url("assets/fea-tv/tv-bursaspor.png"); }
+.fea-tv-ch-real-madrid .fea-tv-bug-logo { display: flex; background-image: url("assets/fea-tv/tv-real-madrid.png"); }
+.fea-tv-ch-barcelona .fea-tv-bug-logo { display: flex; background-image: url("assets/fea-tv/tv-barcelona.png"); }
+.fea-tv-ch-man-utd .fea-tv-bug-logo { display: flex; background-image: url("assets/fea-tv/tv-man-utd.png"); }
+.fea-tv-ch-liverpool .fea-tv-bug-logo { display: flex; background-image: url("assets/fea-tv/tv-liverpool.png"); }
+.fea-tv-ch-chelsea .fea-tv-bug-logo { display: flex; background-image: url("assets/fea-tv/tv-chelsea.png"); }
+.fea-tv-ch-arsenal .fea-tv-bug-logo { display: flex; background-image: url("assets/fea-tv/tv-arsenal.png"); }
+.fea-tv-ch-juventus .fea-tv-bug-logo { display: flex; background-image: url("assets/fea-tv/tv-juventus.png"); }
+.fea-tv-ch-ac-milan .fea-tv-bug-logo { display: flex; background-image: url("assets/fea-tv/tv-ac-milan.png"); }
+.fea-tv-ch-inter .fea-tv-bug-logo { display: flex; background-image: url("assets/fea-tv/tv-inter.png"); }
+.fea-tv-ch-benfica .fea-tv-bug-logo { display: flex; background-image: url("assets/fea-tv/tv-benfica.png"); }
+.fea-tv-ch-porto .fea-tv-bug-logo { display: flex; background-image: url("assets/fea-tv/tv-porto.png"); }
+.fea-tv-ch-sporting-cp .fea-tv-bug-logo { display: flex; background-image: url("assets/fea-tv/tv-sporting-cp.png"); }
+.fea-tv-ch-celtic .fea-tv-bug-logo { display: flex; background-image: url("assets/fea-tv/tv-celtic.png"); }
+.fea-tv-ch-rangers .fea-tv-bug-logo { display: flex; background-image: url("assets/fea-tv/tv-rangers.png"); }
+.fea-tv-ch-lyon .fea-tv-bug-logo { display: flex; background-image: url("assets/fea-tv/tv-lyon.png"); }
+.fea-tv-ch-bayern .fea-tv-bug-logo { display: flex; background-image: url("assets/fea-tv/tv-bayern.png"); }
+.fea-tv-ch-al-ahly .fea-tv-bug-logo { display: flex; background-image: url("assets/fea-tv/tv-al-ahly.png"); }
+.fea-tv-ch-zamalek .fea-tv-bug-logo { display: flex; background-image: url("assets/fea-tv/tv-zamalek.png"); }
+
+/* ---- Calendar fixture compact TV ---- */
+.fea-cal-tv-stage {
+    position: relative;
+    height: 292px;
+    min-height: 248px;
+    max-height: 340px;
+    align-self: stretch;
+    align-items: center;
+    justify-content: center;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    padding-left: 6px;
+    padding-right: 6px;
+    margin-bottom: 6px;
+}
+
+.fea-cal-tv-shell {
+    position: relative;
+    flex-grow: 1;
+    width: 100%;
+    max-width: 472px;
+    height: 100%;
+    overflow: hidden;
+    align-self: center;
+}
+
+.fea-cal-tv-screen-clip {
+    position: absolute;
+    left: 4.2%;
+    right: 25.4%;
+    top: 6.4%;
+    bottom: 6.4%;
+    overflow: hidden;
+    border-radius: 16px;
+    background-color: #070c17;
+    align-items: stretch;
+    justify-content: center;
+}
+
+.fea-cal-tv-screen-clip #Background {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    opacity: 0.12;
+}
+
+.fea-cal-tv-screen-clip #Content {
+    position: relative;
+    flex-grow: 1;
+    width: 100%;
+    height: 100%;
+    padding-top: 38px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(4, 9, 18, 0.40);
+}
+
+.fea-cal-tv-screen-clip #Content > .row-direction-normal {
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    max-width: 100%;
+}
+
+.fea-cal-tv-screen-clip #Date,
+.fea-cal-tv-screen-clip #FixtureDate,
+.fea-cal-tv-screen-clip #Competition,
+.fea-cal-tv-screen-clip #Stadium,
+.fea-cal-tv-screen-clip #Attendance,
+.fea-cal-tv-screen-clip #AwayAttendance,
+.fea-cal-tv-screen-clip #Weather {
+    color: rgba(246, 250, 255, 0.96);
+    font-size: 11px;
+    -unity-font-style: bold;
+    text-shadow: 0 1px 5px rgba(0, 0, 0, 0.96);
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.fea-cal-tv-screen-clip #Horizontal {
+    width: 100%;
+    max-width: 100%;
+    align-items: center;
+    justify-content: center;
+    margin-top: 8px;
+}
+
+.fea-cal-tv-screen-clip #HomeTeamName,
+.fea-cal-tv-screen-clip #AwayTeamName {
+    color: #ffffff;
+    font-size: 15px;
+    -unity-font-style: bold;
+    text-shadow: 0 2px 7px rgba(0, 0, 0, 0.98);
+    padding-left: 4px;
+    padding-right: 4px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    flex-shrink: 1;
+    min-width: 0;
+}
+
+.fea-cal-tv-screen-clip #KickoffTimeText,
+.fea-cal-tv-screen-clip #ResultLinkableText {
+    color: #ffffff;
+    font-size: 21px;
+    -unity-font-style: bold;
+    text-shadow: 0 2px 9px rgba(0, 0, 0, 0.98);
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.fea-cal-tv-bug-anchor {
+    position: absolute;
+    left: 10px;
+    top: 8px;
+    width: 96px;
+    height: 28px;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.fea-cal-tv-bezel {
+    position: absolute;
+    display: flex;
+    visibility: visible;
+    opacity: 1;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    min-height: 100%;
+    background-image: url("assets/fea-tv/fea-tv-frame-compact.png");
+    background-position-x: center;
+    background-position-y: center;
+    -unity-background-scale-mode: stretch-to-fill;
+}

@@ -1,0 +1,23 @@
+/* Fea Skin 27 - Kayit/Yukleme Modal Genisletme (USS-only, 35 VTA/5 bundle korunur) */
+/* Tum kurallar .report-states-card-states-fm-menu_load-game kokune sinirlidir. */
+
+.report-states-card-states-fm-menu_load-game .layout-block-base-container-compact {
+    width: 100%;
+    min-width: 960px;
+    max-width: 1220px;
+    background-color: var(--fea-club-surface-panel);
+    border-width: 1px;
+    border-color: var(--fea-glass-border);
+    border-radius: var(--fea-radius-card);
+}
+
+.report-states-card-states-fm-menu_load-game .layout-block-base-container-compact > .row-direction-normal > .margin-right-global-gap-large.height-100-percent {
+    min-width: 440px;
+    flex-basis: 48%;
+}
+
+.report-states-card-states-fm-menu_load-game .row-direction-normal > #HasSave {
+    flex-grow: 1;
+    flex-basis: 0;
+    min-width: 360px;
+}

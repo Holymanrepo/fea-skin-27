@@ -1,0 +1,122 @@
+/* Fea Skin - canli mac taktik panosu (Monitor / Tablet) */
+
+.fea-board-toggle {
+  width: 64px;
+  height: 24px;
+  background-color: rgba(14, 19, 26, 0.85);
+  border-width: 1px;
+  border-color: rgba(255, 255, 255, 0.18);
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+}
+
+.fea-board-toggle:hover {
+  border-color: var(--fea-accent);
+}
+
+#FeaBoardFrame, .fea-board-frame {
+  position: absolute;
+  width: 920px;
+  height: 480px;
+  right: 24px;
+  bottom: 135px;
+  overflow: visible;
+}
+
+.fea-board-screen {
+  position: absolute;
+  width: 920px;
+  height: 480px;
+  right: 24px;
+  bottom: 135px;
+  background-color: rgba(14, 19, 26, 0.80);
+  border-width: 1px;
+  border-color: rgba(255, 255, 255, 0.16);
+  border-radius: 10px;
+  padding-top: 34px;
+  overflow: hidden;
+}
+
+.fea-board-clip {
+  position: absolute;
+  top: -18px;
+  left: 50%;
+  margin-left: -90px;
+  width: 180px;
+  height: 46px;
+  background-image: url("images/fea-board-clip.png");
+  -unity-background-scale-mode: scale-to-fit;
+  picking-mode: ignore;
+}
+
+.fea-board-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 32px;
+  flex-direction: row;
+  align-items: center;
+  padding-left: 8px;
+  padding-right: 8px;
+}
+
+.fea-board-tab-setter {
+  flex-grow: 1;
+}
+
+.fea-board-tab {
+  height: 24px;
+  margin-right: 4px;
+  padding-left: 8px;
+  padding-right: 8px;
+  background-color: rgba(255, 255, 255, 0.04);
+  border-bottom-width: 2px;
+  border-bottom-color: rgba(255, 255, 255, 0.08);
+  align-items: center;
+  justify-content: center;
+}
+
+.fea-board-tab:hover {
+  background-color: rgba(255, 255, 255, 0.10);
+}
+
+.fea-board-tab-on {
+  border-bottom-color: var(--fea-accent);
+  background-color: rgba(212, 175, 55, 0.10);
+}
+
+.fea-board-btn-text {
+  color: var(--fea-fg-0);
+  font-size: 11px;
+  -unity-text-align: middle-center;
+}
+
+.fea-board-close {
+  width: 24px;
+  height: 24px;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  border-width: 0;
+}
+
+.fea-board-contentbox {
+  flex-grow: 1;
+  overflow: hidden;
+  background-color: rgba(8, 12, 18, 0.35);
+  border-radius: 8px;
+}
+
+.fea-board-pane {
+  flex-grow: 1;
+  width: 100%;
+  height: 100%;
+}
+
+.fea-board-pass,
+.fea-board-heat,
+.fea-board-stats {
+  flex-grow: 1;
+}

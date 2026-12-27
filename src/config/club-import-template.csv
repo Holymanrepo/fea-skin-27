@@ -1,0 +1,2 @@
+slug,name,category,league,clubId,stadiumId,aliases,heroAsset,bgDark,bg,surfaceDark,surface,surfaceRaised,surfaceLight,surfaceHover,primary,secondary,onPrimary
+example-club,Example Club,club,super-lig,99999,999999,12345;67890,assets/clubs/example-club.jpg,#040814,#070f26,#0b1638,#11214f,#182e6b,#213e8c,#2c50b0,#ffd100,#3b82f6,#060c1f

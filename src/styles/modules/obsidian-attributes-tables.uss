@@ -1,0 +1,105 @@
+/* Fea Skin 27 - Obsidian Broadcast - Attributes / Tables */
+/* Oyuncu Profili ozellik renk kademeleri */
+.attributes-value-cell {
+    color: var(--fea-tier-slate);
+}
+
+.attributes-value-cell.attribute-tier-gold,
+.attributes-row-number.attribute-tier-gold {
+    color: var(--fea-tier-gold);
+}
+
+.attributes-value-cell.attribute-tier-emerald,
+.attributes-row-number.attribute-tier-emerald {
+    color: var(--fea-tier-emerald);
+}
+
+.attributes-value-cell.attribute-tier-slate,
+.attributes-row-number.attribute-tier-slate {
+    color: var(--fea-tier-slate);
+}
+
+.attributes-value-cell.attribute-tier-muted,
+.attributes-row-number.attribute-tier-muted {
+    color: var(--fea-tier-muted);
+}
+
+/* FM vanilla attribute value text hook */
+.player-attribute-color-point {
+    color: var(--fea-tier-slate);
+}
+
+/* Kadro / Puan Durumu / Fikstur / Taktik tablolari */
+.fm-tactics-row,
+.tactics-row {
+    border-bottom-color: var(--fea-border-subtle);
+    border-bottom-width: 1px;
+}
+
+.tactics-row:hover,
+.fm-tactics-row:hover {
+    background-color: var(--fea-row-hover);
+}
+
+.tactics-row-highlight-highlighted {
+    background-color: var(--fea-highlight-gold);
+}
+
+.tactics-row-highlight-sent-off {
+    background-color: var(--fea-highlight-danger);
+}
+
+.tactics-row-highlight-unavailable {
+    background-color: var(--fea-highlight-muted);
+}
+
+.data-table-row,
+.table-row {
+    border-bottom-color: var(--fea-border-subtle);
+    border-bottom-width: 1px;
+}
+
+.data-table-row:hover,
+.table-row:hover {
+    background-color: var(--fea-row-hover);
+}
+/* Ince ayar: profil alt kartlari ve portal istatistik satirlari */
+.happiness-content-colour,
+.player-form-cell,
+.player-season-stats-table,
+.player-stats-chances,
+.player-stats-defending,
+.player-stats-goals,
+.player-stats-passing {
+    min-height: var(--fea-table-row-min-height);
+    padding-top: var(--fea-table-cell-padding-y);
+    padding-bottom: var(--fea-table-cell-padding-y);
+}
+
+/* v0.3.2 ince ayar: profil alt kartlar ve portal istatistik satirlari */
+.happiness-content-colour,
+.happiness-content-text-colour,
+.player-form-cell,
+.player-season-stats-table,
+.player-stats-chances,
+.player-stats-defending,
+.player-stats-goals,
+.player-stats-passing {
+    min-height: var(--fea-table-row-min-height);
+    padding-top: var(--fea-table-cell-padding-y);
+    padding-bottom: var(--fea-table-cell-padding-y);
+    overflow: visible;
+}
+
+/* A1: attribute bar/segment + tabloya kontrast tokenlari */
+.fea-attribute-bar-track {
+    background-color: var(--fea-bar-track);
+    border-radius: var(--fea-radius-s);
+    min-height: var(--fea-bar-height);
+}
+
+.fea-attribute-bar-fill {
+    background-color: var(--fea-bar-fill);
+    border-radius: var(--fea-radius-s);
+    min-height: var(--fea-bar-height);
+}

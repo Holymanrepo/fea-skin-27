@@ -1,0 +1,36 @@
+# Fea Skin 27 - native selector allowlist
+# Kaynak: docs/inventory/02_SKINS_REVERSE_ENGINEERING.md (secici kanitlari)
+# Format: <selector> | <tanimlayan dosya(lar)> | source=02_SKINS_REVERSE_ENGINEERING.md
+#BindingExpect_MainMenuLoadMostRecentTile_8x4 | src\styles\modules\portal-overview.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+#MainTeamStadiumDetailsFrame | src\styles\modules\stadium-city.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+#club_name_data | src\styles\modules\portal-overview.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+#container-main | src\styles\modules\stadium-city.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+#single-stadium-container | src\styles\modules\stadium-city.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.biography-portrait-size-large-status-club-type-player | src\styles\modules\player-profile.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.biography-portrait-size-small-status-club-type-player | src\styles\modules\player-profile.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.bookmark-edit-panel | src\styles\modules\portal-overview.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.bookmark-label | src\styles\modules\portal-overview.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.bookmarks-button | src\styles\modules\portal-overview.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.continue-button---default | src\styles\modules\portal-overview.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.edit-bookmark-item-container | src\styles\modules\portal-overview.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.facilities-stadium-entry-container | src\styles\modules\stadium-city.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.flex-grow-class | src\styles\modules\portal-overview.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.fm27-native-big-portrait | src\styles\modules\match-faces.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.fm27-native-small-portrait | src\styles\modules\match-faces.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.fm27-portal-shortcut | src\styles\modules\portal-overview.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.fm27-portal-snapshot-xi | src\styles\modules\portal-overview.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.fm27-transfer-overview-window | src\styles\modules\portal-overview.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.frames-player-attributes-full-block-size-max-rows | src\styles\modules\player-profile.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.layout-tile-base-container | src\styles\modules\portal-overview.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.layout-tile-interaction-button-background | src\styles\modules\portal-overview.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.main-navigation-button | src\styles\modules\portal-overview.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.main-navigation-overview-container | src\styles\modules\portal-overview.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.person-picture-circle-frame | src\styles\fea-base.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.person_picture_120px | src\styles\modules\player-profile.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.person_picture_24px | src\styles\modules\player-profile.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.person_picture_80px | src\styles\modules\player-profile.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.player-cell-button | src\styles\modules\player-profile.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.tactics-collapsable-pitch-container | src\styles\modules\match-faces.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.tactics-subs-block-cell | src\styles\modules\match-faces.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+.thumbnails-alt-person-picture #hasImage > #Person | src\styles\fea-base.uss | source=02_SKINS_REVERSE_ENGINEERING.md
+:root | src\styles\fea-theme.uss | source=02_SKINS_REVERSE_ENGINEERING.md

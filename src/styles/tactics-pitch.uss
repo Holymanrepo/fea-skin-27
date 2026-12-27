@@ -1,0 +1,134 @@
+/* ============================================================================
+   Fea Skin 2.0 — Cyclic In-Game Tactics Pitch Switcher (pitch.uss)
+   Mode 0 (default): 100% Native FM27 Pitch (no override)
+   Modes 1–5 (.fea-pitch-1 .. .fea-pitch-5): 5 original Fea turf styles
+   ============================================================================ */
+
+/* Pitch 1: Broadcast Stripes (Classic Premier League mowed turf) */
+.fea-pitch-1 .tactics-collapsable-pitch-grass-colour,
+.fea-pitch-1 .tactics-planner-pitch-grass {
+  background-color: rgb(28, 98, 46);
+  background-image: url("assets/tactics/tactics-pitch-1.png");
+  -unity-background-scale-mode: scale-and-crop;
+  --pitch-line-color: rgba(235, 248, 238, 0.56);
+}
+
+/* Pitch 2: Champions Checkered (European night checkered mowed turf) */
+.fea-pitch-2 .tactics-collapsable-pitch-grass-colour,
+.fea-pitch-2 .tactics-planner-pitch-grass {
+  background-color: rgb(24, 92, 48);
+  background-image: url("assets/tactics/tactics-pitch-2.png");
+  -unity-background-scale-mode: scale-and-crop;
+  --pitch-line-color: rgba(235, 248, 240, 0.54);
+}
+
+/* Pitch 3: Deep Floodlight (High-contrast dark stadium emerald) */
+.fea-pitch-3 .tactics-collapsable-pitch-grass-colour,
+.fea-pitch-3 .tactics-planner-pitch-grass {
+  background-color: rgb(16, 60, 36);
+  background-image: url("assets/tactics/tactics-pitch-3.png");
+  -unity-background-scale-mode: scale-and-crop;
+  --pitch-line-color: rgba(220, 242, 228, 0.50);
+}
+
+/* Pitch 4: Diagonal Turf (Crisp diagonal stadium mow pattern) */
+.fea-pitch-4 .tactics-collapsable-pitch-grass-colour,
+.fea-pitch-4 .tactics-planner-pitch-grass {
+  background-color: rgb(32, 104, 46);
+  background-image: url("assets/tactics/tactics-pitch-4.png");
+  -unity-background-scale-mode: scale-and-crop;
+  --pitch-line-color: rgba(240, 250, 242, 0.56);
+}
+
+/* Pitch 5: Dark Tactical Slate (Modern dark emerald analytics grid) */
+.fea-pitch-5 .tactics-collapsable-pitch-grass-colour,
+.fea-pitch-5 .tactics-planner-pitch-grass {
+  background-color: rgb(14, 38, 36);
+  background-image: url("assets/tactics/tactics-pitch-5.png");
+  -unity-background-scale-mode: scale-and-crop;
+  --pitch-line-color: rgba(180, 238, 224, 0.44);
+}
+
+/* In-game cyclic Pitch Switcher button right next to collapse («) in Tactics header */
+.fea-pitch-switch {
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-left: 4px;
+  margin-right: 4px;
+}
+
+.fea-pitch-btn {
+  height: 26px;
+  min-height: 26px;
+  max-height: 26px;
+  min-width: 36px;
+  padding-top: 0px;
+  padding-bottom: 0px;
+  padding-left: 8px;
+  padding-right: 8px;
+  margin: 0px;
+  border-radius: 6px;
+  border-width: 1px;
+  border-color: rgba(255, 255, 255, 0.18);
+  background-color: rgba(12, 18, 30, 0.72);
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  flex-shrink: 0;
+  transition-property: background-color, border-color;
+  transition-duration: 0.12s;
+}
+
+.fea-pitch-btn:hover {
+  background-color: var(--fea-accent);
+  border-color: var(--fea-accent);
+}
+
+.fea-pitch-btn-active {
+  border-color: var(--fea-accent);
+  background-color: rgba(16, 42, 32, 0.85);
+}
+
+.fea-pitch-btn-label {
+  color: #f8fafc;
+  font-size: 11px;
+  -unity-font-style: bold;
+  -unity-text-align: middle-center;
+  white-space: nowrap;
+  padding: 0px;
+  margin: 0px;
+}
+
+.fea-pitch-btn:hover .fea-pitch-btn-label {
+  color: var(--fea-on-accent);
+}
+
+/* ============================================================================
+   Colored Tactics Pitch Foot-Strength Boots (root-level url() for Win & macOS)
+   Green = Strong (15-20) | Yellow = Weak (9-14) | Red = Unused (1-8)
+   ============================================================================ */
+.special-icons-left-foot-size-xxl--128px--strength-strong .fea-boot-left {
+  background-image: url("assets/tactics/boots/left-green.png");
+}
+
+.special-icons-left-foot-size-xxl--128px--strength-weak .fea-boot-left {
+  background-image: url("assets/tactics/boots/left-yellow.png");
+}
+
+.special-icons-left-foot-size-xxl--128px--strength-unused .fea-boot-left {
+  background-image: url("assets/tactics/boots/left-red.png");
+}
+
+.special-icons-right-foot-size-xxl--128px--strength-strong .fea-boot-right {
+  background-image: url("assets/tactics/boots/right-green.png");
+}
+
+.special-icons-right-foot-size-xxl--128px--strength-weak .fea-boot-right {
+  background-image: url("assets/tactics/boots/right-yellow.png");
+}
+
+.special-icons-right-foot-size-xxl--128px--strength-unused .fea-boot-right {
+  background-image: url("assets/tactics/boots/right-red.png");
+}

@@ -1,0 +1,3177 @@
+.fm27-lab-wtss-selective-profile .person-picture-circle-frame,
+.fm27-lab-wtss-selective-profile .person_picture_24px,
+.fm27-lab-wtss-selective-profile .person_picture_80px,
+.fm27-lab-wtss-selective-profile .person_picture_120px,
+.fm27-lab-wtss-selective-profile .manager-selection-manager-picture-container,
+.fm27-lab-wtss-selective-profile .biography-portrait-size-large-status-club-type-player,
+.fm27-lab-wtss-selective-profile .biography-portrait-size-medium-status-club-type-player,
+.fm27-lab-wtss-selective-profile .biography-portrait-size-medium-status-player,
+.fm27-lab-wtss-selective-profile .biography-portrait-size-small-status-club-type-player,
+.fm27-lab-wtss-selective-profile .thumbnails-alt-person-picture-club-property-1-32px,
+.fm27-lab-wtss-selective-profile .thumbnails-alt-person-picture-property-1-16px,
+.fm27-lab-wtss-selective-profile .thumbnails-alt-person-picture-property-1-24px,
+.fm27-lab-wtss-selective-profile .thumbnails-alt-person-picture-property-1-32px,
+.fm27-lab-wtss-selective-profile .thumbnails-alt-person-picture-property-1-44px,
+.fm27-lab-wtss-selective-profile .thumbnails-alt-person-picture-property-1-person_picture_alt,
+.fm27-lab-wtss-selective-profile .thumbnails-alt-person-picture-property-1-variant2,
+.fm27-lab-wtss-selective-profile .thumbnails-alt-person-picture-property-1-variant3,
+.fm27-lab-wtss-selective-profile .thumbnails-person-picture-job-player-sex-male,
+.fm27-lab-wtss-selective-profile .thumbnails-person-picture-job-player-sex-male-player-1 {
+    border-radius: 0px;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.fm27-lab-wtss-selective-profile {
+    --colours-alpha-light-12: rgba(217, 232, 237, 0.04);
+}
+
+.fm27-lab-wtss-selective-profile {
+    --typography-size-28: 28px;
+}
+
+.fm27-lab-wtss-selective-profile {
+    --colours-alpha-light-16: rgba(217, 232, 237, 0.12);
+}
+
+.fm27-lab-wtss-selective-profile {
+    --wtss-header-shirt-texture: url("assets/player-number-fill.png");
+}
+
+.fm27-lab-wtss-selective-profile {
+    --wtss-header-shirt-texture-opacity: 1;
+}
+
+.fm27-lab-wtss-selective-profile {
+    --typography-size-120: 120px;
+}
+
+.fm27-lab-wtss-selective-profile {
+    --wtss-header-pro-border: rgba(45, 218, 92, 0.14);
+}
+
+.fm27-lab-wtss-selective-profile {
+    --wtss-header-con-border: rgba(237, 60, 101, 0.32);
+}
+
+.fm27-lab-wtss-selective-profile {
+    --wtss-header-pro-background: rgba(45, 218, 92, 0.14);
+}
+
+.fm27-lab-wtss-selective-profile {
+    --wtss-header-con-background: rgba(237, 60, 101, 0.22);
+}
+
+.fm27-lab-wtss-selective-profile {
+    --global-text-secondary: #A6A8B5;
+}
+
+.fm27-lab-wtss-selective-profile {
+    --colours-alpha-light-8: rgba(217, 232, 237, 0.03);
+}
+
+.fm27-lab-wtss-selective-profile {
+    --wtss-glass-base: var(--colours-alpha-light-4);
+}
+
+.fm27-lab-wtss-selective-profile {
+    --wtss-glass-border: var(--colours-alpha-light-8);
+}
+
+.fm27-lab-wtss-selective-profile {
+    --layout-modules-block-border-thickness: var(--border-width-border-width-2);
+}
+
+.fm27-lab-wtss-selective-profile {
+    --wtss-positive-foreground: rgb(45, 218, 92);
+}
+
+.fm27-lab-wtss-selective-profile {
+    --wtss-negative-foreground: rgb(255, 112, 142);
+}
+
+.fm27-lab-wtss-selective-profile {
+    --colours-alpha-light-14: rgba(217, 232, 237, 0.08);
+}
+
+.fm27-lab-wtss-selective-profile {
+    --transparent: rgba(0, 0, 0, 0);
+}
+
+.fm27-lab-wtss-selective-profile {
+    --colours-alpha-light-4: rgba(217, 232, 237, 0.02);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header__banner-mode {
+    align-self: stretch;
+    flex-grow: 1;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header__item-mode {
+    height: 28px;
+    width: 28px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header {
+    align-items: stretch;
+    border-bottom-width: 0;
+    flex-direction: row;
+    margin-bottom: 0;
+    padding-bottom: 14px;
+    padding-left: 28px;
+    padding-right: 28px;
+    padding-top: 14px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .wtss-player-profile-header__portrait {
+    align-items: flex-end;
+    align-self: stretch;
+    justify-content: center;
+    margin-left: 16px;
+    margin-right: 16px;
+    max-width: 260px;
+    min-width: 260px;
+    width: 260px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .wtss-player-profile-header__body {
+    align-items: stretch;
+    flex-grow: 1;
+    flex-shrink: 1;
+    justify-content: center;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header {
+    align-items: stretch;
+    flex-direction: row;
+    flex-grow: 1;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__column {
+    align-items: stretch;
+    flex-direction: column;
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin-right: 12px;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__personal {
+    flex-basis: 36%;
+    padding-top: 8px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__details {
+    border-left-color: var(--colours-alpha-light-12);
+    border-left-width: 1px;
+    flex-basis: 24%;
+    flex-direction: column;
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin-left: 6px;
+    min-width: 0;
+    padding-left: 18px;
+    padding-top: 8px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__actions {
+    border-left-color: var(--colours-alpha-light-12);
+    border-left-width: 1px;
+    flex-basis: 40%;
+    flex-direction: column;
+    flex-grow: 1;
+    flex-shrink: 1;
+    justify-content: center;
+    min-width: 0;
+    padding-left: 18px;
+    padding-right: 24px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__fill {
+    align-items: stretch;
+    flex-grow: 1;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__row {
+    -unity-text-align: middle-left;
+    align-items: center;
+    background-color: transparent;
+    border-bottom-width: 0;
+    border-top-color: var(--colours-alpha-light-12);
+    border-top-width: 1px;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 0;
+    min-height: 34px;
+    padding-bottom: 6px;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 6px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__row-first {
+    border-top-width: 0;
+    padding-top: 12px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__label {
+    font-size: var(--typography-size-12);
+    -unity-font-style: normal;
+    -unity-text-align: middle-left;
+    align-self: stretch;
+    color: var(--colours-base-neutral-white);
+    flex-shrink: 0;
+    letter-spacing: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-top: 0;
+    opacity: 0.5;
+    padding-left: 0;
+    width: 112px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__value {
+    align-items: flex-end;
+    align-self: stretch;
+    flex-grow: 1;
+    flex-shrink: 1;
+    justify-content: center;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__title {
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 0;
+    margin-top: 6px;
+    min-height: 32px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__name-status {
+    align-items: center;
+    flex-direction: row;
+    flex-shrink: 0;
+    margin-left: 4px;
+    margin-right: 12px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__tile-portrait > .wtss-player-header__name-status {
+    visibility: hidden;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__name-group {
+    align-items: center;
+    flex-direction: row;
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__name {
+    font-size: var(--typography-size-28);
+    flex-grow: 0;
+    flex-shrink: 1;
+    margin-bottom: 0;
+    margin-right: 12px;
+    margin-top: 0;
+    min-width: 0;
+    overflow: hidden;
+    padding-bottom: 0;
+    padding-top: 0;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__title-actions {
+    flex-shrink: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__positions {
+    flex-direction: row;
+    margin-bottom: 0;
+    margin-top: 0px;
+    min-height: 18px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__positions SIText {
+    font-size: var(--typography-size-14);
+    opacity: 0.8;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__action-button {
+    align-self: flex-start;
+    background-color: var(--colours-alpha-light-12);
+
+    border-color: rgb(255, 255, 255);
+    border-width: 1px;
+    min-height: 32px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__action-button:hover {
+    background-color: var(--colours-alpha-light-16);
+    border-color: rgb(255, 255, 255);
+}
+
+.wts-text-density--compact #PlayerReport .wtss-player-header .wtss-player-header__action-button,
+.wts-text-density--compact .fm27-lab-wtss-selective-profile .wtss-player-header.wtss-player-header.wtss-player-header .wtss-player-header__action-button {
+    border-width: 1.5px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__report {
+    align-items: stretch;
+    flex-grow: 1;
+    flex-shrink: 0;
+    margin-top: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__hidden,
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header.report-player-full-header-max-type-player > .wtss-player-profile-header__legacy-portrait {
+    display: none;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header #PictureTeamRemapper,
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .wtss-player-profile-header__colour-scope,
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .wtss-player-profile-header__shirt-switch {
+    bottom: 0;
+    left: 0;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .wtss-player-profile-header__shirt {
+    bottom: 20px;
+    height: 162px;
+    left: 6px;
+    position: absolute;
+    width: 150px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .wtss-player-profile-header__number-panel {
+    border-radius: 8px;
+    border-width: 0;
+    height: 162px;
+    overflow: hidden;
+    padding: 0;
+    width: 150px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .wtss-player-profile-header__shirt-texture {
+    background-image: var(--wtss-header-shirt-texture);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    bottom: 0;
+    left: 0;
+    opacity: var(--wtss-header-shirt-texture-opacity);
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .wtss-player-profile-header__shirt-number {
+    font-size: var(--typography-size-120);
+    -unity-font-style: normal;
+    -unity-text-align: middle-center;
+    bottom: -8px;
+    left: 0;
+    position: absolute;
+    right: 0;
+    text-shadow: 0px 4px 64px rgba(0, 0, 0, 0.2);
+    top: 12px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .wtss-player-profile-header__photo {
+    bottom: 20px;
+    height: 180px;
+    position: absolute;
+    right: 4px;
+    width: 145px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__caps {
+    align-items: center;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__caps-item {
+    flex-shrink: 0;
+    margin-bottom: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__caps-separator {
+    margin-left: 4px;
+    margin-right: 4px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__club {
+    flex-grow: 0;
+    margin-bottom: 12px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__transfer-value {
+    align-self: flex-end;
+    background-color: transparent;
+    background-image: none;
+    border-width: 0;
+    margin: 0;
+    min-height: 26px;
+    padding: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__transfer-value:hover,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__transfer-value:active {
+    background-color: transparent;
+    background-image: none;
+    border-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__transfer-value SIText {
+    -unity-font-style: bold;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__contract-value {
+    margin-bottom: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__value .sitext {
+    -unity-text-align: middle-right;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__native-report-check {
+    flex-grow: 0;
+    flex-shrink: 0;
+    margin-left: 12px;
+    margin-right: 12px;
+    min-width: 0;
+    padding: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__native-report-check > .unity-scroll-view__vertical-scroller {
+    display: none;
+    min-width: 0;
+    width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__native-report-check .unity-scroll-view__content-viewport,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__native-report-check .unity-scroll-view__content-container {
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons #middle-column {
+    align-items: stretch;
+    flex-direction: row;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons .wtss-player-header__native-report-row {
+    align-items: stretch;
+    border-radius: 6px;
+    border-width: 1px;
+    flex-basis: 0;
+    flex-direction: column;
+    flex-grow: 1;
+    flex-shrink: 0;
+    justify-content: flex-start;
+    margin: 0;
+    min-width: 0;
+    padding: 8px;
+    padding-left: 30px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons .wtss-player-header__native-report-row-pro {
+    background-color: rgba(45, 218, 92, 0.045);
+    border-color: var(--wtss-header-pro-border);
+    margin-right: 8px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons .wtss-player-header__native-report-row-con {
+    background-color: rgba(237, 60, 101, 0.075);
+    border-color: var(--wtss-header-con-border);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons .wtss-player-header__native-report-title {
+    display: flex;
+    align-items: center;
+    background-color: transparent;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 0;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 0;
+    bottom: 0;
+    flex-direction: column;
+    flex-shrink: 0;
+    height: auto;
+    justify-content: center;
+    left: 0;
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    top: 0;
+    width: 22px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons .wtss-player-header__native-report-row-pro .wtss-player-header__native-report-title {
+    background-color: var(--wtss-header-pro-border);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons .wtss-player-header__native-report-row-con .wtss-player-header__native-report-title {
+    background-color: var(--wtss-header-con-border);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons .wtss-player-header__native-report-title SIText {
+    font-size: var(--typography-size-11);
+    -unity-text-align: middle-center;
+    flex-shrink: 0;
+    height: 20px;
+    margin: 0;
+    padding: 0;
+    rotate: -90deg;
+    width: 64px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons .wtss-player-header__native-report-title-icon {
+    display: none;
+    flex-shrink: 0;
+    height: 14px;
+    margin-right: 5px;
+    width: 14px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons .wtss-player-header__native-report-icons {
+    align-content: flex-start;
+    align-items: center;
+    align-self: stretch;
+    flex-basis: auto;
+    flex-direction: row;
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+    height: auto;
+    justify-content: flex-start;
+    margin: 0;
+    min-height: 28px;
+    min-width: 0;
+    padding: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons .wtss-player-header__native-report-item {
+    align-items: center;
+    flex-shrink: 0;
+    justify-content: center;
+    width: 33px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons .wtss-player-header__item-mode,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons .wtss-player-header__private-item {
+    align-items: center;
+    flex-shrink: 0;
+    justify-content: center;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons #data_display-string-list-item-pro-con {
+    align-items: center;
+    border-radius: 4px;
+    height: 28px;
+    justify-content: center;
+    margin-right: 5px;
+    padding: 4px;
+    width: 28px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons .wtss-player-header__native-report-row-pro #data_display-string-list-item-pro-con {
+    background-color: var(--wtss-header-pro-background);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons .wtss-player-header__native-report-row-con #data_display-string-list-item-pro-con {
+    background-color: var(--wtss-header-con-background);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons #data_display-string-list-item-pro-con SIImage {
+    height: 20px;
+    margin-right: 0;
+    width: 20px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__row SIText {
+    margin-bottom: 0;
+    margin-top: 0;
+    padding-bottom: 0;
+    padding-top: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__club-header,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__club-single {
+    align-items: center;
+    flex-grow: 1;
+    min-width: 0;
+    width: 100%;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__club-titles {
+    align-items: center;
+    flex-direction: row;
+    flex-grow: 1;
+    margin-left: 8px;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__club-name {
+    flex-basis: 0;
+    flex-grow: 1;
+    margin-bottom: 0;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__club-competition {
+    align-items: flex-end;
+    flex-basis: 45%;
+    flex-shrink: 1;
+    margin-left: 8px;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__competition-text {
+    font-size: var(--typography-size-12);
+    -unity-text-align: middle-right;
+    color: var(--global-text-secondary);
+    margin-bottom: 0;
+    white-space: normal;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__club-badge,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__club-badge .siimage,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__club-badge Image {
+    height: 32px;
+    max-height: 32px;
+    max-width: 32px;
+    min-height: 0;
+    min-width: 0;
+    width: 32px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__club-badge .siimage {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__club #IsAtTeam,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-text {
+    flex-grow: 1;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__club #LoanTrialClub {
+    align-items: center;
+    align-self: stretch;
+    flex-direction: row;
+    min-width: 0;
+    width: 100%;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__primary-nation {
+    align-items: flex-end;
+    align-self: flex-end;
+    margin-bottom: 0;
+    margin-top: 0;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__primary-nation #NationLink {
+    align-self: flex-end;
+    margin-right: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__primary-nation #NationFlag,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__primary-nation #NationFlag_Small,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__primary-nation #IsClickable,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__primary-nation #NationButton,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__primary-nation .wtss-player-header__nation-flag-frame,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__primary-nation .nation-flag-small-16px {
+    flex-shrink: 0;
+    height: 20px;
+    min-height: 20px;
+    min-width: 20px;
+    width: 20px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__primary-nation #NationFlag_Small {
+    align-items: center;
+    justify-content: center;
+    margin-right: 6px;
+    overflow: visible;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__primary-nation .wtss-player-header__nation-flag-frame,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__primary-nation #NationButton {
+    align-items: center;
+    border-width: 0;
+    justify-content: center;
+    overflow: visible;
+    padding: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__primary-nation #NationFlag {
+    -unity-background-scale-mode: scale-to-fit;
+    align-self: center;
+    height: 18px;
+    min-height: 18px;
+    min-width: 18px;
+    padding: 0;
+    width: 18px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__primary-nation .padding-horizontal-global-padding-small {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__primary-nation .cell-primary-text {
+    font-size: var(--typography-size-14);
+    -unity-font-style: normal;
+    color: var(--global-text-primary);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__scout-panel {
+    align-items: stretch;
+    flex-direction: column;
+    flex-grow: 1;
+    flex-shrink: 0;
+    min-width: 0;
+    padding-top: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__scout-content {
+    align-items: stretch;
+    flex-direction: column;
+    flex-grow: 1;
+    flex-shrink: 0;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__abilities {
+    align-items: flex-start;
+    flex-direction: row;
+    flex-shrink: 0;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__scout-divider {
+    align-self: stretch;
+    background-color: var(--colours-alpha-light-12);
+    flex-shrink: 0;
+    height: 1px;
+    margin-left: 12px;
+    margin-right: 12px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__ability-button {
+    align-items: flex-start;
+    flex-basis: 60%;
+    flex-direction: row;
+    flex-grow: 0;
+    flex-shrink: 1;
+    min-width: 0;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__ability {
+    flex-basis: 0;
+    flex-grow: 1;
+    margin-right: 10px;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__recommendation {
+    align-items: stretch;
+    border-bottom-width: 0;
+    border-top-width: 0;
+    flex-direction: column;
+    flex-shrink: 0;
+    margin: 0;
+    min-width: 0;
+    padding-bottom: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-surface {
+    align-self: stretch;
+    background-color: var(--colours-alpha-light-8);
+    border-color: var(--colours-alpha-light-12);
+    border-radius: 0;
+    border-top-left-radius: var(--layout-modules-block-radius);
+    border-top-right-radius: var(--layout-modules-block-radius);
+    border-width: 0;
+    border-bottom-width: 1px;
+    overflow: hidden;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-button,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-button:hover,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-button:active {
+    align-self: stretch;
+    background-color: transparent;
+    background-image: none;
+    border-width: 0;
+    margin-bottom: 0;
+    margin-top: 0;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-content {
+    align-items: center;
+    flex-direction: row;
+    min-height: 26px;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-text SIText {
+    font-size: var(--typography-size-13);
+    -unity-font-style: bold;
+    color: rgba(255, 255, 255, 0.9);
+    white-space: normal;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-badge {
+    flex-shrink: 0;
+    height: 26px;
+    margin-right: 8px;
+    min-width: 26px;
+    width: 26px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-badge .scaling-icons-grades-a-size-medium-filled-true {
+    height: 26px;
+    min-height: 26px;
+    min-width: 26px;
+    width: 26px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-badge .scaling-icons-grades-circle-regular-style-filled {
+    border-radius: 13px;
+    height: 26px;
+    min-height: 26px;
+    min-width: 26px;
+    width: 26px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-badge SIText {
+    font-size: var(--typography-size-13);
+    -unity-text-align: middle-center;
+    height: 26px;
+    left: 0;
+    margin-bottom: 0;
+    margin-top: 0;
+    padding-bottom: 0;
+    padding-top: 0;
+    position: absolute;
+    top: 0;
+    width: 26px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__report-layout-switch,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__recommendation-switch,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__request-report-switch {
+    align-items: stretch;
+    align-self: stretch;
+    flex-direction: column;
+    min-width: 0;
+    width: 100%;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__request-report-action {
+    align-self: stretch;
+    justify-content: center;
+    min-height: 44px;
+    width: 100%;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__ability-description {
+    font-size: var(--typography-size-12);
+    -unity-text-align: upper-left;
+    align-self: stretch;
+    color: rgba(255,255,255,0.65);
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 2px;
+    overflow: hidden;
+    padding-bottom: 0;
+    padding-top: 0;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__interest {
+    align-items: center;
+    flex-basis: auto;
+    flex-direction: row;
+    flex-grow: 0;
+    justify-content: space-between;
+    min-height: 25px;
+    min-width: 0;
+    padding-left: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__interests .wtss-player-header__interest-heading {
+    font-size: var(--typography-size-11);
+    -unity-font-style: normal;
+    color: var(--colours-base-neutral-white);
+    letter-spacing: 0;
+    margin-bottom: 5px;
+    margin-left: 0;
+    margin-top: 0;
+    opacity: 0.5;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__interest-value {
+    font-size: var(--typography-size-13);
+    -unity-font-style: bold;
+    -unity-text-align: middle-right;
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin-bottom: 0;
+    margin-top: 0;
+    min-width: 0;
+    white-space: normal;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__interests {
+    border-left-color: var(--colours-alpha-light-12);
+    border-left-width: 1px;
+    flex-basis: 40%;
+    flex-direction: column;
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin-left: 6px;
+    min-width: 0;
+    padding-left: 12px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__metric-heading {
+    font-size: var(--typography-size-11);
+    -unity-font-style: bold;
+    -unity-text-align: upper-left;
+    color: rgba(255,255,255,0.65);
+    margin-bottom: 3px;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    padding-bottom: 0;
+    padding-top: 0;
+    white-space: nowrap;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__interests .wtss-player-header__metric-heading {
+    -unity-text-align: middle-left;
+    flex-shrink: 0;
+    margin-bottom: 0;
+    margin-right: 8px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__stars {
+    align-self: flex-start;
+    margin-left: -6px;
+    padding-left: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__age-media-text {
+    font-size: var(--typography-size-14);
+    -unity-font-style: bold;
+    -unity-text-align: middle-left;
+    align-self: stretch;
+    color: var(--global-text-primary);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__age-details {
+    border-left-width: 0;
+    align-items: center;
+    align-self: stretch;
+    flex-basis: 0;
+    flex-direction: row;
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__age-details .wtss-player-header__label {
+    width: 42px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__paired-row {
+    align-items: stretch;
+    flex-direction: row;
+    flex-shrink: 0;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__paired-cell {
+    flex-basis: 0;
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__paired-left {
+    margin-right: 0;
+    padding-right: 8px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__paired-right {
+    border-left-color: var(--colours-alpha-light-12);
+    border-left-width: 1px;
+    padding-left: 8px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__age-details.wtss-player-header__paired-right {
+    border-left-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__paired-cell .wtss-player-header__label {
+    flex-shrink: 0;
+    margin-right: 8px;
+    white-space: nowrap;
+    width: auto;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__paired-cell .wtss-player-header__value {
+    overflow: hidden;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__contracted-to {
+    align-items: center;
+    flex-basis: 0;
+    flex-direction: row;
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__contracted-caption {
+    -unity-font-style: bold;
+    margin-right: 4px;
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__identity-switch {
+    flex-grow: 1;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__identity-line {
+    align-items: center;
+    flex-direction: row;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__nationality-full {
+    align-items: center;
+    flex-direction: row;
+    flex-grow: 1;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__nationality-record {
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__nationality-record .wtss-player-header__caps {
+    align-self: center;
+    flex-grow: 1;
+    margin-left: 8px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__nationality-record .wtss-player-header__primary-nation,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__nationality-record #NationLink {
+    align-items: center;
+    align-self: center;
+    margin-bottom: 0;
+    margin-top: 0;
+    padding-bottom: 0;
+    padding-top: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__nationality-record SIText {
+    font-size: var(--typography-size-13);
+    -unity-text-align: middle-right;
+    align-self: center;
+    height: 22px;
+    margin-bottom: 0;
+    margin-top: 0;
+    padding-bottom: 0;
+    padding-top: 0;
+    -unity-font-style: bold;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__media-value {
+    align-items: flex-end;
+    flex-grow: 1;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__parent-heading,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__parent-heading-scope {
+    align-items: center;
+    flex-direction: row;
+    flex-grow: 1;
+    min-width: 0;
+    width: 100%;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__parent-name-stack {
+    flex-basis: 0;
+    flex-direction: column;
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__parent-name-stack .wtss-player-header__club-name {
+    flex-basis: auto;
+    flex-grow: 0;
+    width: 100%;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__parent-caption {
+    font-size: var(--typography-size-11);
+    -unity-font-style: normal;
+    margin: 0;
+    opacity: 0.5;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__tile-club .wtss-player-header__club {
+    margin-top: 6px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__club-summary .wtss-player-header__summary-first {
+    border-top-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__club-summary {
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: flex-end;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__club-summary .wtss-player-header__label {
+    -unity-font-style: normal;
+    min-width: 0;
+    width: auto;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__summary-text {
+    font-size: var(--typography-size-12);
+    margin: 0;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__paired-cell.wtss-player-header__row-first {
+    border-top-width: 1px;
+    padding-top: 6px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__tile-player .wtss-player-header__value SIText,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__tile-player .wtss-player-header__age-media-text,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__club-summary .wtss-player-header__summary-text {
+    font-size: var(--typography-size-13);
+    -unity-font-style: bold;
+    -unity-text-align: middle-right;
+    letter-spacing: 0;
+    margin-bottom: 0;
+    margin-top: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__media-value {
+    align-self: stretch;
+    justify-content: center;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__media-value .wtss-player-header__age-media-text {
+    -unity-text-align: middle-right;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__club-summary .wtss-player-header__label {
+    flex-shrink: 1;
+    margin-right: 8px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__club-summary .wtss-player-header__paired-cell .wtss-player-header__label {
+    flex-basis: 55%;
+    flex-shrink: 1;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__club-summary .wtss-player-header__paired-cell .wtss-player-header__value {
+    flex-basis: 45%;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__contracted-to SIText {
+    font-size: var(--typography-size-13);
+    -unity-font-style: bold;
+    letter-spacing: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__contracted-to SIImage {
+    height: 20px;
+    margin-right: 0;
+    width: 20px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__contracted-link {
+    align-items: center;
+    flex-direction: row;
+    margin: 0;
+    min-width: 0;
+    padding: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__contracted-logo {
+    flex-shrink: 0;
+    height: 20px;
+    margin-right: 4px;
+    min-width: 20px;
+    width: 20px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__contracted-name {
+    margin: 0;
+    padding: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__contracted-to .margin-right-global-gap-small {
+    margin-right: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__contracted-to .padding-horizontal-global-padding-small {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__nationality-record .wtss-player-header__primary-nation .cell-primary-text {
+    font-size: var(--typography-size-13);
+    -unity-font-style: bold;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header__tile-host {
+    background-color: transparent;
+    border-bottom-width: 0;
+    margin-bottom: -14px;
+    margin-top: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header__tile-gradient {
+    border-top-width: 0;
+    bottom: 0;
+    height: auto;
+    left: 0;
+    max-height: none;
+    min-height: 0;
+    opacity: 0.4;
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: auto;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header.report-player-full-header-min-type-player > .wtss-player-profile-header__legacy-portrait,
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header.report-player-full-header-mid-type-player > .wtss-player-profile-header__legacy-portrait {
+    display: flex;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__tile {
+    align-self: stretch;
+    background-color: var(--wtss-glass-base);
+    border-color: var(--wtss-glass-border);
+    border-radius: var(--layout-modules-block-radius);
+    border-width: var(--layout-modules-block-border-thickness);
+    flex-grow: 0;
+    flex-shrink: 1;
+    margin-left: 0;
+    margin-right: 20px;
+    min-width: 0;
+    padding: 12px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__tile-player {
+    align-items: stretch;
+    flex-basis: 46%;
+    flex-direction: row;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__tile-player > .wtss-player-header__fill {
+    flex-basis: 0;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .wtss-player-header__tile-portrait {
+    margin-left: 0;
+    margin-right: 12px;
+    max-width: 240px;
+    min-width: 240px;
+    width: 240px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__tile-club {
+    flex-basis: 21%;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__tile-scouting {
+    flex-basis: 33%;
+    margin-right: 0;
+    padding: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__tile-scouting .wtss-player-header__abilities {
+    margin-left: 12px;
+    margin-right: 12px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__tile-scouting .wtss-player-header__unscouted {
+    padding: 12px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__tile-club .wtss-player-header__column {
+    margin-right: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header__tile-host .wtss-player-profile-header {
+    border-top-width: 2px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__report-details,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__scout-layout {
+    align-items: stretch;
+    flex-direction: column;
+    flex-grow: 1;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__report-layout-switch,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__recommendation-switch {
+    flex-grow: 1;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__report-details {
+    justify-content: space-between;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__coach-recommendation > .wtss-player-header__report-details {
+    flex-grow: 0;
+    flex-shrink: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__unscouted {
+    align-items: center;
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: center;
+    min-height: 140px;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__unscouted-title {
+    font-size: var(--typography-size-16);
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    color: var(--global-text-primary);
+    margin-bottom: 6px;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    white-space: normal;
+    width: 100%;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__unscouted-copy {
+    font-size: var(--typography-size-12);
+    -unity-text-align: middle-center;
+    color: rgba(255,255,255,0.65);
+    margin-bottom: 14px;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    white-space: normal;
+    width: 100%;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__unscouted .wtss-player-header__request-report-action {
+    align-items: center;
+    align-self: stretch;
+    justify-content: center;
+    min-height: 38px;
+    width: 100%;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__unscouted .wtss-player-header__request-report-action > Button,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__unscouted .wtss-player-header__request-report-action > SIButton,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__unscouted .wtss-player-header__request-report-action > .buttons-button-secondary-default {
+    align-self: center;
+    flex-grow: 0;
+    width: auto;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__unscouted .buttons-button-secondary-default,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__unscouted SIButton,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__unscouted Button {
+    align-self: center;
+    justify-content: center;
+    min-height: 38px;
+    width: auto;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__unscouted .wtss-player-header__request-report-action Button,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__unscouted .wtss-player-header__request-report-action SIButton,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__unscouted .wtss-player-header__request-report-action .buttons-button-secondary-default {
+    background-color: var(--colours-alpha-light-12);
+    border-color: var(--colours-alpha-light-12);
+    border-radius: 4px;
+    border-width: 1px;
+    min-height: 32px;
+    min-width: 160px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__unscouted .wtss-player-header__request-report-action Button:hover,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__unscouted .wtss-player-header__request-report-action SIButton:hover,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__unscouted .wtss-player-header__request-report-action .buttons-button-secondary-default:hover {
+    background-color: var(--colours-alpha-light-16);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__native-report-row-pro .wtss-player-header__native-report-title SIText,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__native-report-row-pro #data_display-string-list-item-pro-con SIImage {
+    color: var(--wtss-positive-foreground);
+    -unity-background-image-tint-color: var(--wtss-positive-foreground);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__native-report-row-con .wtss-player-header__native-report-title SIText,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__native-report-row-con #data_display-string-list-item-pro-con SIImage {
+    color: var(--wtss-negative-foreground);
+    -unity-background-image-tint-color: var(--wtss-negative-foreground);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__trial-caption {
+    font-size: var(--typography-size-11);
+    -unity-font-style: normal;
+    margin: 0;
+    color: var(--global-text-secondary);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__free-agent-identity {
+    font-size: var(--typography-size-13);
+    -unity-font-style: bold;
+    margin: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__heading-visibility {
+    align-items: stretch;
+    align-self: stretch;
+    flex-direction: column;
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    width: 100%;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__contract-identity-switch,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__trial-identity-switch {
+    align-items: center;
+    align-self: stretch;
+    flex-direction: row;
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__trial-club-heading-switch {
+    align-items: stretch;
+    align-self: stretch;
+    flex-direction: column;
+    flex-grow: 0;
+    flex-shrink: 0;
+    min-height: 32px;
+    min-width: 0;
+    width: 100%;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__trial-club-heading-switch .wtss-player-header__club-header {
+    flex-grow: 0;
+    flex-shrink: 0;
+    min-height: 32px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__free-agent-heading {
+    align-items: center;
+    flex-direction: row;
+    justify-content: flex-start;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__free-agent-icon {
+    background-color: var(--colours-alpha-light-14);
+    border-radius: 16px;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    flex-grow: 0;
+    flex-shrink: 0;
+    margin-right: 8px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__free-agent-person-icon {
+    width: 16px;
+    height: 16px;
+    flex-grow: 0;
+    flex-shrink: 0;
+    margin: 0;
+    -unity-background-image-tint-color: var(--global-text-primary);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__free-agent-titles {
+    flex-direction: column;
+    flex-grow: 1;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__free-agent-subtitle {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 2px;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__free-agent-subtitle-caption,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__free-agent-subtitle-value {
+    font-size: var(--typography-size-12);
+    -unity-font-style: normal;
+    color: var(--global-text-secondary);
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__free-agent-subtitle-caption {
+    flex-shrink: 0;
+    margin-right: 1px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__free-agent-subtitle-value {
+    min-width: 0;
+    flex-shrink: 1;
+    text-overflow: ellipsis;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__free-agent-heading-text {
+    font-size: var(--typography-size-14);
+    -unity-font-style: bold;
+    color: var(--global-text-primary);
+    margin: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__contract-slot,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__playing-time-slot,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__trial-time-slot {
+    align-self: stretch;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__compact-contract-inner {
+    align-self: stretch;
+    flex-grow: 1;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header {
+    height: 180px;
+    min-height: 180px;
+    max-height: 180px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .wtss-player-header__tile-portrait {
+    position: relative;
+    align-self: stretch;
+    height: auto;
+    min-height: 0;
+    flex-shrink: 1;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .wtss-player-header__tile-portrait > BindingRemapper {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__photo {
+    width: 129px;
+    height: 146px;
+    top: 50%;
+    bottom: auto;
+    margin-top: 10px;
+    translate: 0 -50%;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__shirt {
+    height: 160px;
+    left: 1px;
+    top: 50%;
+    bottom: auto;
+    margin-top: 1px;
+    translate: 0 -50%;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__number-panel {
+    height: 160px;
+    border-radius: 6px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .wtss-player-profile-header__squad-number-layout,
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .wtss-player-profile-header__portrait-state {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    min-width: 0;
+    min-height: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .wtss-player-profile-header__portrait .wtss-player-profile-header__photo-unnumbered {
+    position: absolute;
+    width: 129px;
+    height: 146px;
+    top: 50%;
+    bottom: auto;
+    left: auto;
+    right: 4px;
+    margin-top: 10px;
+    translate: 0 -50%;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__compact-contract {
+    align-self: stretch;
+    align-items: stretch;
+    flex-direction: column;
+    justify-content: center;
+    width: auto;
+    min-width: 0;
+    flex-basis: 0;
+    flex-grow: 1;
+    margin: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__compact-contract > .wtss-player-header__fill {
+    align-self: stretch;
+    justify-content: center;
+    flex-grow: 1;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__compact-contract-row {
+    align-self: stretch;
+    align-items: center;
+    flex-grow: 1;
+    width: 100%;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__compact-contract-row .wtss-player-header__label {
+    width: auto;
+    flex-shrink: 0;
+    margin-right: 8px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__club-summary .wtss-player-header__row {
+    min-height: 28px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__summary-playing-time,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__summary-playing-time-body {
+    align-self: stretch;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__club-summary .wtss-player-header__media-value SIText,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__summary-playing-time-row .wtss-player-header__value SIText {
+    font-size: var(--typography-size-13);
+    -unity-font-style: bold;
+    -unity-text-align: middle-right;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__club-summary .wtss-player-header__label {
+    font-size: var(--typography-size-12);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__tile-scouting {
+    justify-content: flex-start;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-surface,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-button,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-button:hover,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-button:active {
+    min-height: 36px;
+    flex-shrink: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-button,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-button:hover,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-button:active {
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__tile-scouting .wtss-player-header__abilities {
+    margin-top: 4px;
+    padding-bottom: 4px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__native-report-check {
+    height: 84px;
+    min-height: 84px;
+    margin-top: 4px;
+    margin-bottom: 4px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons {
+    height: 80px;
+    min-height: 80px;
+    margin-top: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons .wtss-player-header__native-report-row {
+    height: 80px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons .wtss-player-header__native-report-item,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons .wtss-player-header__item-mode,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons .wtss-player-header__private-item {
+    height: 33px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .wtss-player-profile-portrait-width-selector {
+    flex-direction: column;
+    align-self: stretch;
+    flex-grow: 0;
+    flex-shrink: 0;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .wtss-player-profile-portrait-width-selector > .wtss-player-header__tile-portrait {
+    flex-grow: 1;
+    min-height: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-profile-header {
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__tile {
+    padding: 8px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__tile-player {
+    flex-basis: 50%;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__tile-club {
+    flex-basis: 22%;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__tile-scouting {
+    flex-basis: 28%;
+    padding: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-profile-header .wtss-player-header__tile-portrait {
+    width: 180px;
+    min-width: 180px;
+    max-width: 180px;
+    margin-right: 8px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-profile-header .wtss-player-profile-header__photo {
+    width: 113px;
+    height: 128px;
+    margin-top: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-profile-header .wtss-player-profile-header__shirt {
+    width: 120px;
+    height: 124px;
+    left: 9px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-profile-header .wtss-player-profile-header__number-panel {
+    width: 120px;
+    height: 124px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-profile-header .wtss-player-profile-header__shirt-number {
+    scale: 0.8;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__title {
+    min-height: 28px;
+    margin-top: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__name {
+    font-size: var(--typography-size-24);
+    -unity-font-style: normal;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__positions {
+    min-height: 16px;
+    margin-top: 0;
+    margin-bottom: 2px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__positions SIText {
+    font-size: var(--typography-size-12);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__row,
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__paired-cell.wtss-player-header__row-first {
+    min-height: 26px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__label {
+    font-size: var(--typography-size-11);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__tile-player .wtss-player-header__value SIText,
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__contracted-to SIText,
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__primary-nation .cell-primary-text,
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__caps-item SIText {
+    font-size: var(--typography-size-12);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__action-button {
+    min-height: 26px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__action-button SIText {
+    font-size: var(--typography-size-12);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__tile-club .wtss-player-header__club {
+    margin-top: 0;
+    margin-bottom: 0;
+    min-height: 40px;
+    flex-grow: 0;
+    flex-shrink: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__club-summary {
+    flex-grow: 0;
+    justify-content: flex-start;
+    margin-top: 4px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__club-summary .wtss-player-header__row {
+    min-height: 24px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__club-titles {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__club-name {
+    flex-basis: auto;
+    flex-grow: 0;
+    align-self: stretch;
+    width: 100%;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__club-competition {
+    flex-basis: auto;
+    align-self: stretch;
+    align-items: flex-start;
+    width: 100%;
+    margin-left: 0;
+    margin-top: 2px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__competition-text {
+    -unity-text-align: middle-left;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__parent-heading .wtss-player-header__club-competition {
+    display: none;
+    visibility: hidden;
+    height: 0;
+    min-height: 0;
+    max-height: 0;
+    flex-grow: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__parent-heading .wtss-player-header__club-competition .wtss-player-header__competition-text {
+    display: none;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__parent-name-stack {
+    flex-basis: auto;
+    flex-grow: 0;
+    flex-shrink: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__parent-caption {
+    margin-bottom: 2px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__report-details {
+    justify-content: flex-start;
+    flex-grow: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__tile-scouting .wtss-player-header__abilities {
+    flex-direction: column;
+    align-items: stretch;
+    margin-top: 8px;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding-bottom: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__ability-button {
+    flex-basis: auto;
+    align-self: stretch;
+    width: 100%;
+    margin-bottom: 8px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__interests {
+    flex-direction: row;
+    flex-basis: auto;
+    align-self: stretch;
+    width: 100%;
+    border-left-width: 0;
+    border-top-width: 1px;
+    border-top-color: var(--wtss-glass-border);
+    margin-left: 0;
+    padding-left: 0;
+    padding-top: 6px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__interest {
+    flex-basis: 0;
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-height: 22px;
+    margin-right: 8px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__interests .wtss-player-header__interest-value {
+    font-size: var(--typography-size-12);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__unscouted {
+    min-height: 0;
+    padding: 8px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__unscouted-title {
+    font-size: var(--typography-size-14);
+    margin-bottom: 4px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__unscouted-copy {
+    font-size: var(--typography-size-11);
+    margin-bottom: 6px;
+}
+
+.fm27-lab-wtss-selective-profile #PlayerReportHeaderRemapper {
+    overflow: hidden;
+}
+
+.fm27-lab-wtss-selective-profile #PlayerReportHeaderSetter {
+    visibility: visible;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header__tile-host .wtss-player-profile-header {
+    border-top-color: var(--transparent);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__native-report-check,
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__scout-divider {
+    display: flex;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-profile-header {
+    height: auto;
+    min-height: 180px;
+    max-height: none;
+}
+
+/* Portrait layer: wts-portrait-fixed is baked onto the SAME root element as fm27-lab-wtss-selective-profile. */
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-profile-header__portrait {
+    overflow: visible;
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+    border-color: transparent;
+    border-radius: 0;
+}
+
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait > BindingRemapper,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-profile-header__portrait BindingRemapper,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__squad-number-layout,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__portrait-state,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__shirt-switch,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__colour-scope {
+    overflow: visible;
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+}
+
+/* Shirt card + number/name stay in the left 52%; the enlarged free portrait sits close to the shirt card's right end without overlapping text or top/bottom borders. */
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__shirt,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .fm27-lab-header-blank-shirt-200030 {
+    position: absolute;
+    left: -16px;
+    right: 48%;
+    top: 18px;
+    bottom: 6px;
+    width: auto;
+    height: auto;
+    min-width: 0;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    translate: 0 0;
+    scale: 1 1;
+}
+
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__number-panel {
+    width: 100%;
+    height: 100%;
+    border-width: 0;
+    overflow: visible;
+}
+
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__shirt-number {
+    top: 28px;
+    bottom: 2px;
+    left: 2px;
+    right: 2px;
+    scale: 1;
+    font-size: 52px;
+    overflow: visible;
+}
+
+/* Enlarged frameless portrait: transparent frame/background, positioned close to the shirt card's right edge, balanced clear of top/bottom borders without hair clipping. */
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__photo,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-profile-header__portrait .wtss-player-profile-header__photo,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__photo-unnumbered,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-profile-header__portrait .wtss-player-profile-header__photo-unnumbered {
+    position: absolute;
+    top: 2px;
+    bottom: 6px;
+    left: 44%;
+    right: -8px;
+    width: auto;
+    height: auto;
+    min-width: 0;
+    min-height: 0;
+    max-width: none;
+    max-height: 100%;
+    align-self: stretch;
+    margin: 0;
+    padding: 0;
+    translate: 0 0;
+    scale: 1 1;
+    border-width: 0;
+    border-color: transparent;
+    border-radius: 0;
+    background-color: rgba(0, 0, 0, 0);
+    background-image: none;
+    overflow: visible;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__photo #hasImage,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__photo #hasImage > #Person,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-profile-header__portrait .wtss-player-profile-header__photo #hasImage > #Person,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__photo-unnumbered #hasImage > #Person,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-profile-header__portrait .wtss-player-profile-header__photo-unnumbered #hasImage > #Person,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__photo #DisabledImage,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__photo #Person,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__photo #person-portrait,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__photo #newgen-portrait-source,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__photo #manager-portrait,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__photo #DBSummaryPerson,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__photo #DBSummaryPersonImage,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__photo #PersonRatioFitter,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__photo #PersonImage,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-header__tile-portrait .wtss-player-profile-header__photo Image,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-profile-header__portrait .wtss-player-profile-header__photo #hasImage,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-profile-header__portrait .wtss-player-profile-header__photo #DisabledImage,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-profile-header__portrait .wtss-player-profile-header__photo #Person,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-profile-header__portrait .wtss-player-profile-header__photo #person-portrait,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-profile-header__portrait .wtss-player-profile-header__photo #newgen-portrait-source,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-profile-header__portrait .wtss-player-profile-header__photo #manager-portrait,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-profile-header__portrait .wtss-player-profile-header__photo #DBSummaryPerson,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-profile-header__portrait .wtss-player-profile-header__photo #DBSummaryPersonImage,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-profile-header__portrait .wtss-player-profile-header__photo #PersonRatioFitter,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-profile-header__portrait .wtss-player-profile-header__photo #PersonImage,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-profile-header__portrait .wtss-player-profile-header__photo Image {
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+    max-width: 100%;
+    max-height: 100%;
+    margin: 0;
+    padding: 0;
+    border-width: 0;
+    border-color: transparent;
+    border-radius: 0;
+    background-color: rgba(0, 0, 0, 0);
+    overflow: visible;
+    justify-content: flex-end;
+    align-items: center;
+    scale: 1 1;
+    translate: 0 0;
+    -unity-background-scale-mode: scale-to-fit;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__nationality-record > .wtss-player-header__label {
+    min-width: 96px;
+    flex-shrink: 0;
+    margin-right: 8px;
+    -unity-text-align: middle-left;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__wellbeing-row {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 32px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__average-row {
+    flex-direction: row;
+    align-items: center;
+    flex-grow: 1;
+    margin-right: 12px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__average-row > .wtss-player-header__label {
+    margin-right: 8px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__status-values {
+    flex-direction: row;
+    align-items: center;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__summary-playing-time .wtss-player-header__label {
+    min-width: 160px;
+    white-space: nowrap;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__wellbeing-cell {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: flex-end;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__wellbeing-cell > .wtss-player-header__summary-text {
+    flex-shrink: 1;
+    margin-left: 6px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__status-icon {
+    flex-grow: 0;
+    flex-shrink: 0;
+    align-self: center;
+    margin: 0;
+    padding: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__status-text {
+    display: none;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__status-metric {
+    width: 16px;
+    min-width: 16px;
+    max-width: 16px;
+    height: 20px;
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-left: 8px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__status-values {
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-wrap: nowrap;
+    justify-content: flex-end;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__wellbeing-row {
+    flex-wrap: nowrap;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-selective-detail-pair {
+    flex-direction: row;
+    align-items: stretch;
+    flex-shrink: 0;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-selective-detail-half .wtss-player-header__label {
+    min-width: 0;
+    width: auto;
+    flex-shrink: 1;
+    margin-right: 8px;
+    white-space: nowrap;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-selective-detail-half .wtss-player-header__summary-playing-time .wtss-player-header__label {
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-selective-detail-half > .wtss-player-header__paired-right {
+    border-left-width: 0;
+    padding-left: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-selective-detail-half {
+    width: 50%;
+    flex-basis: auto;
+    flex-grow: 0;
+    flex-shrink: 0;
+    min-width: 0;
+    padding-right: 12px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-selective-detail-half + .fm27-selective-detail-half {
+    padding-left: 12px;
+    padding-right: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-selective-inline-half {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-selective-detail-half > .wtss-player-header__summary-media-row,
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-selective-detail-half > .wtss-player-header__playing-time-slot {
+    margin-left: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__row-first > .wtss-player-header__paired-left,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__row-first > .wtss-player-header__paired-right {
+    width: 50%;
+    flex-basis: auto;
+    flex-grow: 0;
+    flex-shrink: 0;
+    min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__wellbeing-row > .wtss-player-header__average-row,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__wellbeing-row > .wtss-player-header__status-values {
+    width: 50%;
+    flex-basis: auto;
+    flex-grow: 0;
+    flex-shrink: 0;
+    min-width: 0;
+    margin-right: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__wellbeing-row > .wtss-player-header__average-row {
+    padding-right: 8px;
+    justify-content: space-between;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__wellbeing-row > .wtss-player-header__status-values {
+    padding-left: 8px;
+    justify-content: flex-end;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__wellbeing-row > .wtss-player-header__status-values > .wtss-player-header__status-values {
+    width: 100%;
+    justify-content: flex-end;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-selective-quick-stats {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+    min-height: 32px;
+    margin-bottom: 0;
+    min-width: 0;
+    padding: 0;
+    border-bottom-color: var(--colours-alpha-light-12);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-selective-happiness-row {
+    border-bottom-width: 1px;
+    border-bottom-color: var(--colours-alpha-light-12);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-selective-quick-stats .wtss-player-header__label {
+    min-width: 0;
+    width: auto;
+    white-space: nowrap;
+    margin-right: 6px;
+    flex-shrink: 1;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__action-button {
+    background-color: rgba(0, 0, 0, 0.14);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__action-button SIText {
+    -unity-font-style: bold;
+    color: rgb(255, 255, 255);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__action-button > SIGradient {
+    display: none;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__action-button .ui-concepts-person_small,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__action-button .ui-concepts-chevron-down_small {
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__value,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__value SIText,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__summary-text,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__primary-nation SIText,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__caps SIText,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__contracted-to SIText {
+    font-size: var(--typography-size-12);
+    -unity-font-style: bold;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-selective-happiness-split {
+    border-bottom-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-selective-happiness-split > .fm27-selective-split-rule {
+    flex-basis: 0;
+    width: 0;
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-height: 24px;
+    border-bottom-width: 1px;
+    border-bottom-color: var(--colours-alpha-light-12);
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-selective-happiness-split > .fm27-selective-split-rule:first-child {
+    margin-right: 6px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-selective-happiness-split > .fm27-selective-split-rule:last-child {
+    margin-left: 6px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-selective-quick-stats {
+    border-bottom-width: 0;
+}
+
+.fm27-selective-split-divider {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 1px;
+    flex-direction: row;
+}
+
+.fm27-selective-split-divider > VisualElement {
+    flex-grow: 1;
+    flex-basis: 0;
+    height: 1px;
+    background-color: var(--colours-alpha-light-12);
+}
+
+.fm27-selective-split-divider > VisualElement:first-child { margin-right: 6px; }
+
+.fm27-selective-split-divider > VisualElement:last-child { margin-left: 6px; }
+
+.fm27-lab-wtss-selective-profile .wtss-player-header__caps.fm27-selective-caps-single .wtss-player-header__caps-item,
+.fm27-lab-wtss-selective-profile .wtss-player-header__caps.fm27-selective-caps-single .wtss-player-header__caps-separator {
+    opacity: 0;
+    position: absolute;
+    width: 0;
+    min-width: 0;
+    max-width: 0;
+    height: 0;
+    min-height: 0;
+    max-height: 0;
+    overflow: hidden;
+}
+
+.fm27-selective-caps-single-value { opacity: 1; }
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons .wtss-player-header__native-report-row-pro {
+    border-color: rgb(0, 190, 65);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons .wtss-player-header__native-report-row-con {
+    border-color: rgb(210, 0, 16);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons .wtss-player-header__native-report-row-pro .wtss-player-header__native-report-title {
+    background-color: rgb(0, 190, 65);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons .wtss-player-header__native-report-row-con .wtss-player-header__native-report-title {
+    background-color: rgb(210, 0, 16);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons .wtss-player-header__native-report-title SIText {
+    color: rgb(255, 255, 255);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header,
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-profile-header {
+    height: auto;
+    min-height: 180px;
+    max-height: none;
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__title {
+    margin-top: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__row {
+    min-height: 28px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__tile-player,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__tile-club,
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__tile-player,
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__tile-club {
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__club-summary .wtss-player-header__row {
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__row-first {
+    padding-top: 4px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__tile-club .wtss-player-header__club {
+    margin-top: 0;
+    margin-bottom: 4px;
+    flex-grow: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__club-summary {
+    justify-content: flex-start;
+    flex-grow: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__report-details {
+    justify-content: flex-start;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__tile-scouting .wtss-player-header__abilities {
+    margin-top: 4px;
+    padding-bottom: 4px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__native-report-check {
+    flex-shrink: 0;
+    margin-top: 4px;
+    margin-bottom: 4px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-lab-header-transfer-media-200000,
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-lab-header-contract-playing-200006,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__nationality-full {
+    flex-direction: row; align-items: stretch; flex-shrink: 0; min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-lab-header-half-200002,
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-lab-header-half-200004,
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-lab-header-half-200008,
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-lab-header-half-200010,
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-lab-header-happiness-left-200040,
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-lab-header-happiness-right-200042 {
+    width: 50%; flex-basis: auto; flex-grow: 0; flex-shrink: 0; min-width: 0; padding-right: 12px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-lab-header-half-200004,
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-lab-header-half-200010,
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-lab-header-happiness-right-200042 {
+    padding-left: 12px; padding-right: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-lab-header-happiness-left-200040,
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-lab-header-happiness-right-200042 {
+    flex-direction: row; align-items: center; justify-content: space-between;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__paired-row { display: none; }
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__status-icon {
+    width: 16px; height: 16px; min-width: 16px; min-height: 16px; max-width: 16px; max-height: 16px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-lab-header-quick-host-200012 {
+    position: relative; height: 28px; min-height: 28px; max-height: 28px; flex-shrink: 0; width: 100%;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-lab-header-training-host-200044 {
+    width: 50%; height: 28px; min-height: 28px; flex-grow: 0; flex-shrink: 0; padding-right: 8px;
+    border-top-width: 1px;
+    border-top-color: var(--colours-alpha-light-12);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-lab-header-training-host-200044 > .fm27-selective-detail-half {
+    height: 24px; min-height: 24px;
+    margin-top: 2px;
+    align-items: center;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__tile-player,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__tile-club,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__tile-scouting {
+    border-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header {
+    background-color: var(--wtss-glass-base);
+    border-color: var(--wtss-glass-border);
+    border-width: 1px;
+    border-radius: var(--layout-modules-block-radius);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__tile {
+    background-color: transparent;
+    border-width: 0;
+    border-radius: 0;
+    overflow: visible;
+}
+
+.fm27-lab-header-inset-divider-club,
+.fm27-lab-header-inset-divider-scouting { display: none; }
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-lab-header-inset-divider-club,
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-lab-header-inset-divider-scouting {
+    display: flex;
+    position: absolute;
+    left: -10px;
+    top: 12px;
+    bottom: 12px;
+    width: 1px;
+    background-color: rgba(115,115,115,0.65);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-surface {
+    width: auto; min-width: 0; align-self: stretch;
+    margin-left: 12px; margin-right: 12px; margin-top: 6px; margin-bottom: 6px;
+    padding-left: 12px; padding-right: 12px;
+    border-radius: 8px; overflow: hidden;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-button {
+    border-radius: 8px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-badge {
+    flex-grow: 0; flex-shrink: 0;  min-width: 28px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-text,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-text SIText {
+    flex-grow: 1; min-width: 0;
+    -unity-font-style: normal;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-profile-header__portrait {
+    width: 45%; min-width: 80px; max-width: 260px; flex-grow: 0; flex-shrink: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header .wtss-player-profile-header__portrait {
+    max-width: 180px;
+}
+
+.fm27-lab-wtss-selective-profile .fm27-lab-header-blank-shirt-200030 {
+
+    position: absolute; left: -16px; right: 24px; top: 24px; bottom: 4px; min-width: 0;
+}
+
+.fm27-lab-wtss-selective-profile .fm27-lab-header-blank-panel-200032 {
+    width: 100%; height: 100%; border-radius: 6px; overflow: hidden; background-color: rgb(56,64,74);
+}
+
+.fm27-lab-wtss-selective-profile .fm27-lab-header-blank-texture-200034 {
+    position: absolute; left: 0; right: 0; top: 0; bottom: 0;
+    background-image: var(--wtss-header-shirt-texture); background-size: 100% 100%;
+    opacity: var(--wtss-header-shirt-texture-opacity);
+}
+
+.fm27-lab-wtss-selective-profile .fm27-lab-header-shirt-name-host-200020,
+.fm27-lab-wtss-selective-profile .fm27-lab-header-shirt-name-host-200022,
+.fm27-lab-wtss-selective-profile .fm27-lab-header-shirt-name-host-200036 {
+    position: absolute; left: 0; right: 0; top: 0; bottom: 0;
+}
+
+.fm27-lab-wtss-selective-profile .fm27-lab-header-half-200002 > .wtss-player-header__paired-cell,
+.fm27-lab-wtss-selective-profile .fm27-lab-header-half-200004 > .wtss-player-header__summary-media-row,
+.fm27-lab-wtss-selective-profile .fm27-lab-header-half-200008 > .wtss-player-header__paired-right,
+.fm27-lab-wtss-selective-profile .fm27-lab-header-half-200010 > .wtss-player-header__playing-time-slot {
+    width: 100%; min-width: 0; border-left-width: 0; padding-left: 0; margin-left: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-lab-header-half-200002 > .wtss-player-header__paired-cell,
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-lab-header-half-200004 > .wtss-player-header__summary-media-row,
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-lab-header-half-200008 > .wtss-player-header__paired-right,
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-lab-header-half-200010 > .wtss-player-header__playing-time-slot {
+    flex-grow: 1;
+    align-items: center;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
+
+.fm27-lab-wtss-selective-profile .fm27-lab-header-happiness-left-200040 > .wtss-player-header__average-row {
+    width: 100%; min-width: 0; flex-grow: 1; margin-right: 0; justify-content: space-between;
+    position:relative;top:-12px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__nationality-record > SIText.wtss-player-header__label {
+    width: 20%; min-width: 0; flex-basis: auto; flex-grow: 0; flex-shrink: 0; margin-right: 0;
+    -unity-text-align: middle-left;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__nationality-record > .wtss-player-header__primary-nation {
+    width: 30%; min-width: 0; flex-basis: auto; flex-grow: 0; flex-shrink: 0;
+    margin-right: 0; padding-right: 12px; overflow: hidden;
+    align-items: flex-end;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__primary-nation > #NationLink {align-self:flex-end;max-width:100%;}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__nationality-record > Label.wtss-player-header__label {
+    width: 25%; min-width: 0; flex-basis: auto; flex-grow: 0; flex-shrink: 0;
+    margin-right: 0; padding-left: 12px; -unity-text-align: middle-left;
+    overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__nationality-record > .wtss-player-header__caps {
+    width: 25%; min-width: 0; flex-basis: auto; flex-grow: 0; flex-shrink: 0;
+    margin-left: 0; padding-left: 4px; overflow: hidden;
+}
+
+.fm27-lab-wtss-selective-profile .fm27-lab-header-half-200002 > .wtss-player-header__paired-cell,
+.fm27-lab-wtss-selective-profile .fm27-lab-header-half-200008 > .wtss-player-header__paired-right {
+    padding-right: 0; margin-right: 0;
+}
+
+.fm27-selective-scouting-gate .wtss-player-header__scout-panel,
+.fm27-selective-scouting-gate .wtss-player-header__scout-content,
+.fm27-selective-scouting-gate .wtss-player-header__report-layout-switch,
+.fm27-selective-scouting-gate .wtss-player-header__scout-layout,
+.fm27-selective-scouting-gate .wtss-player-header__recommendation-switch,
+.fm27-selective-scouting-gate .wtss-player-header__report-details,
+.fm27-selective-scouting-gate .wtss-player-header__coach-recommendation {
+    width: 100%; height: 100%; min-width: 0; min-height: 0;
+    margin: 0; padding: 0; flex-grow: 1;
+}
+
+.fm27-selective-scouting-gate .wtss-player-header__unscouted {
+    width: 100%; height: 100%; min-width: 0;
+    justify-content: center; align-items: center; padding: 12px;
+}
+
+.fm27-selective-scouting-gate .wtss-player-header__unscouted-copy {
+    width: 100%; white-space: normal; -unity-text-align: middle-center;
+    margin-bottom: 12px;
+}
+
+.fm27-selective-scouting-gate .wtss-player-header__request-report-switch {
+    align-items: center; width: 100%;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header__coach-recommendation > .fm27-lab-report-ability-band-coach > .wtss-player-header__abilities {
+    width: auto; min-width: 0; flex-grow: 0; flex-shrink: 0;
+    margin-left: 12px; margin-right: 4px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header__coach-recommendation > .fm27-lab-report-ability-band-coach > .wtss-player-header__abilities > .wtss-player-header__ability-button {
+    width: 100%; min-width: 0; max-width: 100%; flex-basis: auto;
+    flex-grow: 0; flex-shrink: 0; flex-direction: row;
+    margin-left: 0; margin-right: 0; padding-left: 0; padding-right: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header__coach-recommendation > .fm27-lab-report-ability-band-coach > .wtss-player-header__abilities > .wtss-player-header__interests {
+    display: none;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header__coach-recommendation .wtss-player-header__ability-button > .wtss-player-header__ability {
+    width: 0; min-width: 0; max-width: none; flex-basis: 0;
+    flex-grow: 1; flex-shrink: 1; align-items: center;
+    margin-left: 0; margin-right: 8px; padding-left: 6px; padding-right: 6px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header__coach-recommendation .wtss-player-header__ability > .wtss-player-header__metric-heading {
+    width: 100%; min-width: 0; -unity-text-align: middle-center;
+    white-space: normal;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header__coach-recommendation .wtss-player-header__ability > .wtss-player-header__ability-description {
+    width: 100%; min-width: 0; -unity-text-align: middle-center;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header__coach-recommendation .wtss-player-header__ability > .wtss-player-header__stars {
+    align-self: center; align-items: center; justify-content: center;
+    margin-left: 0; margin-right: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .wtss-player-profile-portrait-width-selector {
+    width: 45%; min-width: 80px; max-width: 260px; margin-left: 16px; margin-right: 16px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .wtss-player-profile-portrait-width-selector > .wtss-player-header__tile-portrait {
+    width: 100%; min-width: 0; max-width: 100%; margin-left: 0; margin-right: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-profile-header .wtss-player-profile-portrait-width-selector {
+    max-width: 180px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-profile-header .wtss-player-profile-portrait-width-selector > .wtss-player-header__tile-portrait {
+    width: 100%; min-width: 0; max-width: 100%; margin-left: 0; margin-right: 0;
+}
+
+/* Free portrait layer widens slightly to 280px cap so wider surname box and enlarged cut-out face both fit cleanly. */
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .wtss-player-profile-portrait-width-selector,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-ui-large .wtss-player-profile-header .wtss-player-profile-portrait-width-selector {
+    width: 48%;
+    min-width: 180px;
+    max-width: 280px;
+    margin-left: 16px;
+    margin-right: 12px;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-badge .scaling-icons-grades-circle-regular-style-filled { opacity: 1; }
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-button {
+    position: relative; width: 100%; min-height: 36px;
+    justify-content: center; align-items: center;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-badge {
+      margin-right: 0;
+    align-items: center; justify-content: center;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-text,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-text SIText {
+    -unity-text-align: middle-center;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-content {
+    position: relative; width: 100%; min-height: 28px;
+    align-items: center; justify-content: flex-start;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-content > BindingRemapper {
+    position: relative; width: 28px; height: 28px;
+    flex-grow: 0; flex-shrink: 0; margin: 0;
+    align-items: center; justify-content: center;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-badge {
+    position: relative; left: auto; top: auto; bottom: auto;
+    width: 28px; height: 28px; align-self: center;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-button,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-button:hover,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-button:active {
+
+    padding-left: 0; padding-right: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-text {
+    position: absolute; left: 0; right: 0; top: 0; bottom: 0;
+    width: auto; padding-left: 36px; padding-right: 36px;
+    -unity-text-align: middle-center;
+}
+
+#PlayerReport .wtss-player-header .wtss-player-header__primary-nation .cell-primary-text,
+#PlayerReport .wtss-player-header .wtss-player-header__caps SIText,
+#PlayerReport .wtss-player-header .wtss-player-header__transfer-value SIText,
+#PlayerReport .wtss-player-header .wtss-player-header__compact-contract-row .wtss-player-header__contract-value SIText,
+#PlayerReport .wtss-player-header .wtss-player-header__summary-media-row .wtss-player-header__media-value .wtss-player-header__age-media-text,
+#PlayerReport .wtss-player-header .wtss-player-header__summary-playing-time-row .wtss-player-header__value SIText,
+#PlayerReport .wtss-player-header .wtss-player-header__club-summary #PersonReputationText,
+#PlayerReport .wtss-player-header .wtss-player-header__club-summary .wtss-player-header__summary-text,
+#PlayerReport .wtss-player-header .fm27-lab-header-happiness-right-200042 .wtss-player-header__wellbeing-cell > SIText.wtss-player-header__summary-text,
+.fm27-lab-wtss-selective-profile .wtss-player-header.wtss-player-header.wtss-player-header .wtss-player-header__primary-nation .cell-primary-text,
+.fm27-lab-wtss-selective-profile .wtss-player-header.wtss-player-header.wtss-player-header .wtss-player-header__caps SIText,
+.fm27-lab-wtss-selective-profile .wtss-player-header.wtss-player-header.wtss-player-header .wtss-player-header__transfer-value SIText,
+.fm27-lab-wtss-selective-profile .wtss-player-header.wtss-player-header.wtss-player-header .wtss-player-header__compact-contract-row .wtss-player-header__contract-value SIText,
+.fm27-lab-wtss-selective-profile .wtss-player-header.wtss-player-header.wtss-player-header .wtss-player-header__summary-media-row .wtss-player-header__media-value .wtss-player-header__age-media-text,
+.fm27-lab-wtss-selective-profile .wtss-player-header.wtss-player-header.wtss-player-header .wtss-player-header__summary-playing-time-row .wtss-player-header__value SIText,
+.fm27-lab-wtss-selective-profile .wtss-player-header.wtss-player-header.wtss-player-header .wtss-player-header__club-summary #PersonReputationText,
+.fm27-lab-wtss-selective-profile .wtss-player-header.wtss-player-header.wtss-player-header .wtss-player-header__club-summary .wtss-player-header__summary-text,
+.fm27-lab-wtss-selective-profile .wtss-player-header.wtss-player-header.wtss-player-header .fm27-lab-header-happiness-right-200042 .wtss-player-header__wellbeing-cell > SIText.wtss-player-header__summary-text {
+    font-size: 13px;
+    -unity-font-style: normal;
+    color: rgb(255,255,255);
+}
+
+#PlayerReport .wtss-player-header .wtss-player-header__nationality-record > SIText.wtss-player-header__label,
+.fm27-lab-wtss-selective-profile .wtss-player-header.wtss-player-header.wtss-player-header .wtss-player-header__nationality-record > SIText.wtss-player-header__label {
+    font-size: var(--typography-size-12);
+    -unity-font-style: normal;
+    color: var(--colours-base-neutral-white); opacity: 0.5;
+}
+
+#PlayerReport .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__nationality-record > SIText.wtss-player-header__label,
+.fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header.wtss-player-header.wtss-player-header .wtss-player-header__nationality-record > SIText.wtss-player-header__label {
+    font-size: var(--typography-size-11);
+}
+
+.fm27-lab-report-summary-band-coach,
+.fm27-lab-report-summary-band-scout {
+    position:relative;width:100%;min-width:0;height:40px;min-height:40px;flex-shrink:0;flex-grow:0;margin-bottom:4px;
+}
+
+.fm27-lab-report-ability-band-coach,
+.fm27-lab-report-ability-band-scout {
+    position:relative;width:100%;min-width:0;height:56px;min-height:56px;flex-shrink:0;flex-grow:0;margin-bottom:4px;
+}
+
+.fm27-lab-report-pros-band-coach,
+.fm27-lab-report-pros-band-scout {
+    position:relative;width:100%;min-width:0;min-height:80px;flex-basis:0;flex-grow:1;flex-shrink:0;
+}
+
+.fm27-lab-report-summary-band-coach > *,
+.fm27-lab-report-summary-band-scout > *,
+.fm27-lab-report-ability-band-coach > *,
+.fm27-lab-report-ability-band-scout > *,
+.fm27-lab-report-pros-band-coach > *,
+.fm27-lab-report-pros-band-scout > * {
+    position:absolute;left:0;right:0;top:0;bottom:0;width:auto;height:100%;min-width:0;min-height:0;margin:0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__tile-club > .wtss-player-header__club {
+    height:36px;min-height:36px;flex-shrink:0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__club-summary > .wtss-player-header__row {
+    min-height:28px;flex-shrink:0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__average-row > .wtss-player-header__value {
+    position:absolute;left:110px;right:auto;top:0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons #middle-column {
+    width: 100%; max-width: 100%; min-width: 0; flex-shrink: 1;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons .wtss-player-header__native-report-row {
+    width: 0; min-width: 0; flex-basis: 0; flex-grow: 1; flex-shrink: 1;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__abilities {
+    min-width: 0; max-width: 100%; flex-shrink: 1;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__abilities > .wtss-player-header__ability-button {
+    min-width: 0; flex-basis: 0; flex-grow: 1; flex-shrink: 1;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__abilities > .wtss-player-header__interests {
+    min-width: 0; flex-basis: 36%; flex-grow: 0; flex-shrink: 1;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__average-row > .wtss-player-header__label,
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-lab-header-training-host-200044 > .fm27-selective-detail-half > .wtss-player-header__label {
+    position:absolute;left:0;top:0;width:110px;min-width:0;height:24px;min-height:24px;
+    margin:0;padding:0;-unity-text-align:middle-left;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__average-row > .wtss-player-header__value {
+    height:24px;min-height:24px;justify-content:center;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__tile-portrait {overflow:visible;}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__tile-portrait > .wtss-player-header__name-status {position:absolute;left:-8px;top:24px;right:auto;bottom:auto;width:auto;height:auto;min-height:0;translate:0 -50%;margin:0;padding:0;flex-direction:row;align-items:center;flex-grow:0;flex-shrink:0;}
+
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .wtss-player-profile-portrait-width-selector {overflow:visible;}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-selective-detail-half.fm27-wts-quick-metrics {
+    position: absolute; right: 0; top: 2px; height: 24px;
+    padding-right: 0; margin-right: 0;
+    flex-direction: row; align-items: center; justify-content: flex-end;
+}
+
+.fm27-wts-tm-off > .fm27-wts-quick-metrics,
+.wts-hover-header .fm27-wts-quick-metrics { display: none; }
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-selective-detail-half.fm27-wts-quick-metrics .fm27-wts-quick-keeper-switch,
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-selective-detail-half.fm27-wts-quick-metrics .fm27-wts-quick-set {
+    flex-direction: row; align-items: center; flex-shrink: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-selective-detail-half.fm27-wts-quick-metrics .fm27-wts-quick-group {
+    flex-direction: row; align-items: center; margin-left: 8px; flex-shrink: 0;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-selective-detail-half.fm27-wts-quick-metrics .fm27-wts-quick-group .wtss-player-header__label {
+    margin-right: 3px; margin-left: 0; padding-left: 0; padding-right: 0; width: auto; min-width: 0; white-space: nowrap;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-selective-detail-half.fm27-wts-quick-metrics .fm27-wts-quick-group .wtss-leader-card-icon {
+    width: 14px; height: 14px; flex-grow: 0; flex-shrink: 0; align-self: center; margin-right: 3px;
+    -unity-background-image-tint-color: var(--colours-base-neutral-white);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .fm27-selective-detail-half.fm27-wts-quick-metrics .fm27-wts-quick-group .wtss-player-header__value {
+    flex-grow: 0; flex-shrink: 0; margin-left: 0; margin-right: 0; padding-left: 0; padding-right: 0; align-self: auto;
+    -unity-font-style: bold; -unity-text-align: middle-right;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header > .fm27-wts-club-border {
+    position: absolute; left: -1px; top: -1px; right: -1px; bottom: -1px;
+    border-width: 1px; border-radius: var(--layout-modules-block-radius);
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header > .fm27-wts-club-fade {
+    position: absolute; left: 0; right: 0; top: 0; height: 50%;
+    flex-grow: 0; flex-shrink: 0; margin: 0; padding: 0;
+    border-top-left-radius: var(--layout-modules-block-radius);
+    border-top-right-radius: var(--layout-modules-block-radius);
+    overflow: hidden;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__action-button > .fm27-wts-club-fill {
+    position: absolute; left: 0; top: 0; right: 0; bottom: 0; opacity: 0.14;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__action-button.wtss-player-header__action-button,
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__action-button.wtss-player-header__action-button:hover {
+    background-color: rgba(0, 0, 0, 0); overflow: hidden;
+}
+
+.fm27-lab-wtss-selective-profile .wtss-player-header.fm27-wts-tm-colour-off .wtss-player-header__action-button.wtss-player-header__action-button {
+    background-color: rgba(0, 0, 0, 0.14);
+}
+
+.fm27-wts-tm-colour-off > .fm27-wts-club-border,
+.fm27-wts-tm-colour-off > .fm27-wts-club-fade,
+.fm27-wts-tm-colour-off .fm27-wts-club-fill,
+.wts-hover-header .fm27-wts-club-fill { display: none; }
+
+.wts-header-rows-fixed .wtss-player-header .wtss-player-header__row {
+    max-height: 31px;
+}
+
+.wts-header-rows-fixed.wts-text-density--compact .wtss-player-header .wtss-player-header__row,
+.wts-header-rows-fixed .wtss-player-profile-ui-large .wtss-player-header .wtss-player-header__row {
+    max-height: none;
+}
+
+.wts-header-height-fixed .fm27-lab-wtss-selective-profile .wtss-player-header {
+    min-height: 200px;
+}
+
+.wts-header-height-fixed.wts-text-density--compact .fm27-lab-wtss-selective-profile .wtss-player-header,
+.wts-header-height-fixed.wts-text-density--below-4k .fm27-lab-wtss-selective-profile .wtss-player-header,
+.wts-header-height-fixed .fm27-lab-wtss-selective-profile .wtss-player-profile-ui-large .wtss-player-header {
+    min-height: 0;
+}
+
+.fm27-lab-wtss-selective-profile .fm27-wts-shirt-tint-switch,
+.fm27-lab-wtss-selective-profile .fm27-wts-shirt-tint {
+    position: absolute; left: 0; right: 0; top: 0; bottom: 0; margin: 0; padding: 0; border-width: 0;
+
+    border-radius: 6px;
+}
+
+.fm27-lab-wtss-selective-profile .fm27-lab-header-blank-panel-200032 .fm27-lab-header-blank-texture-200034 {
+    border-radius: 6px;
+}
+
+.wts-grade-surface-fixed .fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-surface {
+    background-color: rgb(32, 37, 43);
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.14);
+}
+
+.wts-grade-tint-uss .fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-surface.scaling-icon-grades-circle-filled-colour-a { border-width: 1px; border-color: rgb(78, 235, 61); background-color: rgb(38, 65, 46); }
+
+.wts-grade-tint-uss .fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-surface.scaling-icon-grades-circle-filled-colour-b { border-width: 1px; border-color: rgb(181, 237, 40); background-color: rgb(53, 65, 43); }
+
+.wts-grade-tint-uss .fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-surface.scaling-icon-grades-circle-filled-colour-c { border-width: 1px; border-color: rgb(212, 240, 33); background-color: rgb(57, 65, 42); }
+
+.wts-grade-tint-uss .fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-surface.scaling-icon-grades-circle-filled-colour-d { border-width: 1px; border-color: rgb(245, 130, 7); background-color: rgb(62, 50, 38); }
+
+.wts-grade-tint-uss .fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-surface.scaling-icon-grades-circle-filled-colour-e { border-width: 1px; border-color: rgb(249, 106, 47); background-color: rgb(62, 47, 44); }
+
+.wts-grade-tint-uss .fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-surface.scaling-icon-grades-circle-filled-colour-f { border-width: 1px; border-color: rgb(253, 83, 83); background-color: rgb(63, 43, 49); }
+
+.wts-grade-tint-uss .fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__grade-surface.scaling-icon-grades-circle-filled-colour-g { border-width: 1px; border-color: rgb(253, 83, 83); background-color: rgb(63, 43, 49); }
+
+.fm27-lab-wtss-selective-profile .wtss-player-header.wts-header-light-title {
+    background-color: var(--layout-modules-block-surface);
+}
+
+/* --- Fea Skin & Reference Image 5 Polish --- */
+.fm27-lab-wtss-selective-profile .report-player-full-header-max-type-player {
+    height: auto;
+    min-height: 200px;
+    padding: 0;
+    border-width: 0;
+    background-color: rgba(0, 0, 0, 0);
+}
+.fm27-lab-wtss-selective-profile .thumbnails-alt-person-picture-player-report,
+.fm27-lab-wtss-selective-profile .thumbnails-alt-person-picture-player-report #hasImage,
+.fm27-lab-wtss-selective-profile .thumbnails-alt-person-picture-player-report #hasImage > #Person {
+    border-width: 0;
+    border-color: transparent;
+    border-radius: 0;
+    background-color: rgba(0, 0, 0, 0);
+    overflow: visible;
+    justify-content: flex-end;
+    align-items: center;
+}
+.fm27-lab-wtss-selective-profile .thumbnails-alt-person-picture-player-report #PersonRatioFitter {
+    margin-top: 0;
+    margin-bottom: 0;
+    scale: 1 1;
+    translate: 0 0;
+    overflow: visible;
+}
+.fm27-lab-wtss-selective-profile .thumbnails-alt-person-picture-player-report #PersonImage {
+    border-width: 0;
+    border-color: transparent;
+    border-radius: 0;
+    background-color: rgba(0, 0, 0, 0);
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    padding-top: 0;
+    scale: 1 1;
+    translate: 0 0;
+    -unity-background-scale-mode: scale-to-fit;
+    background-position: center bottom;
+    overflow: visible;
+}
+
+/* Shirt number layout. Tottenham.otf font tokens are declared in root-level fea-base.uss because FM resolves url("fonts/...") relative to the USS file folder (ConfinedSkinResolver.TryConfinePath). */
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .wtss-player-profile-header__shirt-number {
+    position: absolute;
+    left: 2px;
+    right: 2px;
+    top: 28px;
+    bottom: 2px;
+    scale: 1;
+    font-size: 52px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    color: rgba(255, 255, 255, 0.92);
+    white-space: nowrap;
+    overflow: visible;
+    text-overflow: clip;
+    letter-spacing: -1px;
+}
+.fm27-lab-wtss-selective-profile .wtss-player-profile-header .fm27-shirt-player-name,
+.fm27-lab-wtss-selective-profile.wts-portrait-fixed .wtss-player-profile-header .fm27-shirt-player-name {
+    position: absolute;
+    top: 5px;
+    left: 2px;
+    right: 2px;
+    width: auto;
+    height: 22px;
+    font-size: 15px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    color: rgba(255, 255, 255, 0.94);
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    padding: 0;
+}
+
+/* Hide Transfer/Loan Interest in header so CA & PA always get 50%/50% width and Pros/Cons fit cleanly */
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__abilities > .wtss-player-header__interests {
+    display: none;
+}
+.fm27-lab-wtss-selective-profile .wtss-player-header .wtss-player-header__pros-cons .wtss-player-header__native-report-icons {
+    flex-wrap: wrap;
+    overflow: hidden;
+}

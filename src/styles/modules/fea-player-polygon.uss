@@ -1,0 +1,194 @@
+#PlayerReport .attributespiderchartplayerreport.fmspiderchartlarge {
+    background-image: none;
+    --chart-outline-colour: rgba(255, 255, 255, 0.20);
+    --chart-axis-colour: rgba(255, 255, 255, 0.08);
+    --chart-inner-ring-colour: rgba(255, 255, 255, 0.07);
+    --chart-fill-colour: rgba(0, 0, 0, 0);
+    --chart-outline-line-width: 1;
+    --chart-axis-line-width: 1;
+    --chart-inner-ring-line-width: 1;
+    --series-line-width: 2;
+    --series-fill-alpha: 0.12;
+    --series-1-stroke-colour: rgb(56, 224, 218);
+    --series-1-fill-colour: rgb(56, 224, 218);
+    --series-1-chartpoint-colour: rgb(56, 224, 218);
+    --series-1-chartpoint-radius: 3;
+    overflow: visible;
+}
+
+#PlayerReport .attributespiderchartplayerreport.fmspiderchartlarge #Label {
+    display: flex;
+    visibility: visible;
+    opacity: 1;
+    position: relative;
+    left: auto;
+    top: auto;
+    width: auto;
+    height: auto;
+    translate: 0 0;
+    margin-bottom: 1px;
+    font-size: 12px;
+    color: rgba(235, 239, 245, 0.92);
+    white-space: nowrap;
+    -unity-text-align: middle-center;
+    overflow: visible;
+}
+
+#PlayerReport .attributespiderchartplayerreport.fmspiderchartlarge #Value {
+    display: flex;
+    visibility: visible;
+    opacity: 1;
+    position: relative;
+    font-size: 13px;
+    -unity-font-style: bold;
+    color: rgb(56, 224, 218);
+    -unity-text-align: middle-center;
+}
+
+#PlayerReport .frames-player-attributes-full-block-size-max-rows {opacity:1;position:relative;}
+#PlayerReport .frames-player-attributes-full-block-size-max-rows > .player-attributes-block-min-width {position:absolute;left:20%;right:24%;top:12px;bottom:12px;width:auto;height:auto;margin-left:10px;min-width:0;padding-left:14px;padding-right:14px;}
+#PlayerReport .frames-player-attributes-full-block-size-max-rows > #InfoBlockFrame {position:absolute;left:76%;right:12px;top:12px;bottom:12px;width:auto;height:auto;min-width:0;padding-left:12px;padding-right:12px;overflow:visible;}
+#PlayerReport .frames-player-attributes-full-block-size-max-rows > #AttributeSpiderChartExpanded {position:absolute;left:76%;right:12px;top:36px;bottom:40%;width:auto;min-width:0;max-width:none;height:auto;min-height:0;max-height:none;overflow:visible;align-items:center;justify-content:center;background-color:rgba(0,0,0,0);background-image:none;border-width:0;}
+#PlayerReport #InfoBlockFrame #PlayerReputationTextFrame,
+#PlayerReport #InfoBlockFrame #PersonalityVisibleForActualPlayer,
+#PlayerReport #InfoBlockFrame #layout-divider-solid-horizontal-41,
+#PlayerReport #InfoBlockFrame #layout-divider-solid-horizontal-7 {display:none;}
+#PlayerReport #InfoBlockFrame > #PlayerReportBansBlock {display:none;}
+#PlayerReport #InfoBlockFrame > #Frame,
+#PlayerReport #InfoBlockFrame #InfoBlockHeaderFrame > SIVisible,
+#PlayerReport #InfoBlockFrame #InfoBlockHeaderFrame SICheckBox,
+#PlayerReport #InfoBlockFrame #InfoBlockHeaderFrame .buttons-button-single-toggle-default--toggle-false,
+#PlayerReport #InfoBlockFrame #InfoBlockHeaderFrame .game-concepts-attributes-medium,
+#PlayerReport #InfoBlockFrame #InfoBlockHeaderFrame #AttrubuteAnalysisTooltip {display:none;}
+#PlayerReport #InfoBlockFrame > #InfoBlockHeaderFrame {position:absolute;left:12px;right:12px;top:0;width:auto;}
+#PlayerReport #InfoBlockFrame > #InfoBlockHeaderFrame #InfoTitleText {position:relative;top:0;}
+#PlayerReport #InfoBlockFrame > #layout-divider-solid-horizontal-4 {position:absolute;left:12px;right:12px;top:24px;width:auto;height:1px;margin-top:0;margin-bottom:0;}
+
+#PlayerReport #InfoBlockFrame > #PlayerTraitsFrameList {position:absolute;left:12px;right:12px;top:64%;width:auto;height:36%;min-width:0;padding-top:14px;border-top-width:1px;border-top-color:rgba(115,115,115,0.65);}
+#PlayerReport .frames-player-attributes-full-block-size-max-rows #PersonHeightTextFrame {overflow:visible;}
+
+#PlayerReport .frames-player-attributes-full-block-size-max-rows > TemplateContainer {position:absolute;left:12px;top:12px;bottom:12px;right:80%;width:auto;height:auto;margin-right:-5px;min-width:0;}
+#PlayerReport .frames-player-attributes-full-block-size-max-rows > #layout-divider-solid-vertical-1 {left:20%;margin-left:10px;width:1px;}
+#PlayerReport .frames-player-attributes-full-block-size-max-rows > #layout-divider-solid-vertical-2 {left:76%;width:1px;}
+#PlayerReport .frames-player-attributes-full-block-size-max-rows > #layout-divider-solid-vertical-3 {display:none;}
+
+#PlayerReport .player-attributes-block-min-width #Goalkeeper .attributes-row-number {
+    height:25px;min-height:25px;align-self:stretch;min-width:0;padding-top:0;padding-bottom:0;
+}
+#PlayerReport .player-attributes-block-min-width #Goalkeeper .attributes-row-number .cell-medium.cell-button {
+    height:25px;min-height:25px;padding-top:0;padding-bottom:0;
+}
+
+#PlayerReport #InfoBlockFrame > #Frame > #Frame { display:none; }
+
+#PlayerReport .player-attributes-block-min-width .attributes-key-ip {
+    border-left-width:0;border-right-width:0;border-top-width:0;border-bottom-width:0;
+    border-top-left-radius:0;border-top-right-radius:0;border-bottom-left-radius:0;border-bottom-right-radius:0;
+}
+
+#PlayerReport .player-attributes-block-min-width > TemplateContainer.flex-grow-class.align-self-stretch {
+    height:auto;min-height:0;flex-grow:0;flex-shrink:0;
+}
+#PlayerReport .player-attributes-block-min-width > TemplateContainer.align-self-centre {
+    flex-grow:0;flex-shrink:0;margin-top:8px;
+}
+
+#PlayerReport .frames-player-attributes-full-block-size-max-rows > .player-attributes-block-min-width {padding-left:18px;padding-right:18px;}
+
+/* 3-col adjusted above */
+#PlayerReport .frames-player-attributes-full-block-size-max-rows > #AttributeSpiderChartExpanded > .fmspiderchartlarge {position:relative;left:auto;top:auto;width:240px;height:240px;min-width:0;max-width:240px;min-height:0;max-height:240px;align-self:center;}
+
+#PlayerReport .frames-player-attributes-full-block-size-max-rows {padding:12px;}
+#PlayerReport .frames-player-attributes-full-block-size-max-rows > * {margin:0;}
+#PlayerReport .frames-player-attributes-full-block-size-max-rows > TemplateContainer {left:12px;top:12px;}
+#PlayerReport .frames-player-attributes-full-block-size-max-rows > .player-attributes-block-min-width,
+#PlayerReport .frames-player-attributes-full-block-size-max-rows > #InfoBlockFrame {top:12px;}
+
+#PlayerReport .frames-player-attributes-full-block-size-max-rows #main-frame {min-width:0;max-width:100%;}
+
+#PlayerReport .fm27-lab-attributes-gk-foot-legacy { display:none; }
+#PlayerReport #InfoBlockFrame .fm27-lab-profile-info-footer-switch {
+    position:absolute;left:0;right:0;top:0;bottom:0;width:auto;height:auto;
+    min-width:0;min-height:0;overflow:visible;
+}
+#PlayerReport #InfoBlockFrame .fm27-lab-profile-info-outfield-traits {
+    position:absolute;left:12px;right:12px;top:64%;width:auto;height:36%;
+    min-width:0;padding-top:16px;border-top-width:1px;border-top-color:rgba(115,115,115,0.65);
+}
+#PlayerReport #InfoBlockFrame .fm27-lab-profile-info-gk-footer {
+    position:absolute;left:12px;right:12px;top:58%;bottom:0;width:auto;height:auto;
+    flex-direction:column;align-items:stretch;min-width:0;min-height:0;
+    padding-top:12px;border-top-width:1px;border-top-color:rgba(115,115,115,0.65);
+}
+#PlayerReport #InfoBlockFrame .fm27-lab-profile-info-gk-foot,
+#PlayerReport #InfoBlockFrame .fm27-lab-profile-info-gk-height {
+    position:relative;width:100%;height:auto;min-width:0;flex-grow:0;flex-shrink:0;margin-bottom:8px;
+}
+#PlayerReport #InfoBlockFrame .fm27-lab-profile-info-gk-traits {
+    position:relative;width:100%;height:auto;min-width:0;min-height:0;flex-grow:1;flex-basis:0;
+    padding-top:12px;border-top-width:1px;border-top-color:rgba(115,115,115,0.65);
+}
+#PlayerReport #InfoBlockFrame .fm27-lab-profile-info-outfield-height-gate {
+    height:auto;min-height:0;flex-grow:0;overflow:visible;
+}
+
+#PlayerReport #roles-and-players-list-tables-frame,
+#PlayerReport #role-list-table-frame,
+#PlayerReport #RoleTable {width:100%;min-width:0;max-width:100%;padding-right:0;margin-right:0;}
+
+#fm27-selective-native-training-context .individual-training-block {width:100%;min-width:0;max-width:100%;}
+#fm27-selective-native-training-context .individual-training-block > * > * {flex-direction:column;min-width:0;}
+#fm27-selective-native-training-context #positions,
+#fm27-selective-native-training-context #Focus,
+#fm27-selective-native-training-context #Intensity {width:100%;min-width:0;max-width:100%;margin-left:0;margin-right:0;margin-bottom:6px;}
+#PlayerReport #PlayerTraitsFrame #PlayerTraitsSwitch,
+#PlayerReport #PlayerTraitsFrame #PlayerTraitsList {
+    flex-grow: 1; flex-basis: 0; min-height: 0; min-width: 0;
+}
+#PlayerReport #PlayerTraitsFrame #TraitsExpect {
+    height: auto; min-height: 20px; flex-grow: 0; flex-shrink: 0;
+    width: 100%; min-width: 0; align-items: flex-start;
+}
+#PlayerReport #PlayerTraitsFrame #TraitsRemapper {
+    height: auto; min-height: 20px; flex-grow: 1; min-width: 0;
+}
+#PlayerReport #PlayerTraitsFrame #TraitsText {
+    height: auto; min-height: 20px; min-width: 0; flex-shrink: 0;
+    white-space: normal; overflow: visible;
+}
+
+.fm27-lab-profile-info-outfield-height > .global-text-secondary { margin-bottom: 8px; flex-shrink: 0; }
+.fm27-lab-profile-info-outfield-height > .global-text-primary { flex-shrink: 0; }
+
+#PlayerReport .player-attributes-block-min-width #Outfielder > #Frame > #Technical > #TechList {
+    min-height:280px;flex-shrink:0;
+}
+#PlayerReport .player-attributes-block-min-width #Outfielder > #Frame > #Setpieces > .virtualised-list--stretched {
+    min-height:112px;flex-shrink:0;
+}
+#PlayerReport .player-attributes-block-min-width #Outfielder > #MidStrip > #MentalsFrame > .virtualised-list--stretched {
+    min-height:392px;flex-shrink:0;
+}
+#PlayerReport .player-attributes-block-min-width #Outfielder > #Frame > #Frame > .virtualised-list--stretched {
+    min-height:224px;flex-shrink:0;
+}
+
+.fm27-lab-individual-training-feedback-host {
+    flex-direction:row;align-items:center;justify-content:flex-end;
+}
+
+#PlayerReport .attributespiderchartplayerreport.fmspiderchartlarge.wts-native-labels #Label {
+    position: initial;
+    left: initial;
+    top: initial;
+    width: initial;
+    height: initial;
+    translate: initial;
+    white-space: nowrap;
+    -unity-text-align: middle-center;
+    overflow: visible;
+}
+
+#PlayerReport #InfoBlockFrame #PersonHeightTextFrame {
+    display: none;
+}

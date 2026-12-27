@@ -1,0 +1,27 @@
+{
+  "Name": "Fea Skin",
+  "Sheets": [
+    "fea-theme.uss",
+    "fea-base.uss",
+    "fea-backdrop.uss",
+    "tactics-pitch.uss",
+    "modules/tactics-faces.uss",
+    "modules/fea-tactic-instructions.uss",
+    "modules/quick-advance.uss",
+    "modules/stadium-city.uss",
+    "fea-tv.uss",
+    "fea-museum-club.uss",
+    "modules/player-profile.uss",
+    "modules/profile-header.uss",
+    "modules/fea-player-header.uss",
+    "modules/fea-player-polygon.uss",
+    "modules/match-faces.uss",
+    "modules/portal-overview.uss",
+    "modules/obsidian-surfaces.uss",
+    "modules/obsidian-nav-portal.uss",
+    "modules/obsidian-attributes-tables.uss",
+    "modules/fea-dynamics-bento.uss",
+    "modules/save-load-dialog.uss",
+    "fea-menu-neon.uss"
+  ]
+}

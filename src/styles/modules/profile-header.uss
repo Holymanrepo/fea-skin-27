@@ -1,0 +1,45 @@
+/* Profil basligi - ayri modul
+   Yalnizca PlayerReportHeader / PlayerAttributesLargeBlock VTA'larinda
+   dogrulanmis native seciciler. Mevcut USS dosyalarina dokunmaz. */
+
+:root {
+    --fea-ph-banner-fg: var(--fea-fg-0);
+    --fea-ph-banner-bg: var(--fea-surface-panel);
+    --fea-ph-banner-padding-y: var(--fea-space-2);
+    --fea-ph-banner-padding-x: var(--fea-space-3);
+    --fea-ph-banner-radius: var(--fea-radius-card);
+    --fea-ph-banner-border-width: 1px;
+    --fea-ph-banner-border-color: var(--fea-glass-border);
+    --fea-ph-banner-height: 164px;
+    --fea-ph-portrait-radius: var(--fea-radius-m);
+    --fea-ph-portrait-border-width: 1px;
+    --fea-ph-portrait-border-color: var(--fea-glass-border);
+    --fea-ph-attr-portrait-width: 294px;
+    --fea-ph-attr-portrait-height: 348px;
+}
+
+.report-player-full-header-max-type-player {
+    color: var(--fea-ph-banner-fg);
+    background-color: var(--fea-ph-banner-bg);
+    height: var(--fea-ph-banner-height);
+    padding-top: var(--fea-ph-banner-padding-y);
+    padding-bottom: var(--fea-ph-banner-padding-y);
+    padding-left: var(--fea-ph-banner-padding-x);
+    padding-right: var(--fea-ph-banner-padding-x);
+    border-radius: var(--fea-ph-banner-radius);
+    border-width: var(--fea-ph-banner-border-width);
+    border-color: var(--fea-ph-banner-border-color);
+}
+
+.thumbnails-alt-person-picture-player-report #hasImage > #Person {
+    overflow: hidden;
+    border-radius: var(--fea-ph-portrait-radius);
+    border-width: var(--fea-ph-portrait-border-width);
+    border-color: var(--fea-ph-portrait-border-color);
+}
+
+.frames-player-attributes-full-block-size-max-rows .thumbnails-alt-person-picture-player-report {
+    width: var(--fea-ph-attr-portrait-width);
+    height: var(--fea-ph-attr-portrait-height);
+    flex-shrink: 0;
+}

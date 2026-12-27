@@ -1,0 +1,216 @@
+/* Fea Skin 27 - Main Menu Start Screen & Neon FEA Loading Brand Layer (Clean Room) */
+/* Asset paths resolve from the skin root: assets/fea/*.png */
+/* Real start screen VTA: introvisualtreeassetpreload.bundle -> MainMenu (#intro-panel) */
+/* #intro-panel backdrop (hero + base colour) lives in fea-backdrop.uss; tiles are separate */
+/* MainMenu*Tile VTAs whose root carries .startScreenTile. */
+
+/* ---- Root and real start-screen tile surfaces ---- */
+.startScreenTile .layout-tile-interaction-button {
+    border-width: 1px;
+    border-color: var(--fea-glass-border);
+    border-radius: var(--fea-radius-card);
+    background-color: var(--fea-club-scrim-primary);
+    transition-property: background-color, border-color;
+    transition-duration: 0.12s;
+}
+
+.startScreenTile .layout-tile-interaction-button:hover,
+.startScreenTile .layout-tile-interaction-button:focus {
+    border-color: var(--fea-accent);
+    background-color: var(--fea-club-scrim-secondary);
+}
+
+/* ---- Load Most Recent Career tile (Son Kariyeri Yukle) ---- */
+.startscreen-load-most-recent-opacity {
+    border-radius: var(--fea-radius-card);
+    background-color: var(--fea-club-scrim-primary);
+}
+
+.load-most-recent-tile-bottom-anchor {
+    padding-left: var(--fea-space-3);
+    padding-right: var(--fea-space-3);
+    padding-top: var(--fea-space-2);
+    padding-bottom: var(--fea-space-2);
+    border-top-width: 1px;
+    border-top-color: var(--fea-accent);
+    background-color: var(--fea-club-scrim-secondary);
+}
+
+/* ---- Start New Career & Shuffle Draft tiles (Yeni Oyun Ac / Karisik Draft) ---- */
+.startScreenTile .startnewcareer_custom_bg_tile {
+    border-width: 1px;
+    border-color: var(--fea-glass-border);
+    border-radius: var(--fea-radius-card);
+    background-color: var(--fea-club-scrim-primary);
+    transition-property: background-color, border-color;
+    transition-duration: 0.12s;
+}
+
+.startScreenTile .startnewcareer_custom_bg_tile:hover,
+.startScreenTile .startnewcareer_custom_bg_tile:focus {
+    border-color: var(--fea-accent);
+    background-color: var(--fea-club-scrim-secondary);
+}
+
+.startScreenTile .layout-tile-interaction-button-background {
+    border-radius: var(--fea-radius-card);
+    background-color: var(--fea-club-scrim-secondary);
+}
+
+.startScreenTile .layout-tile-interaction-button-background:hover {
+    border-color: var(--fea-accent);
+    background-color: var(--fea-club-surface-panel);
+}
+
+.startScreenTile .shuffle-draft-player-tile-background {
+    border-width: 1px;
+    border-color: var(--fea-accent);
+    border-radius: var(--fea-radius-card);
+    background-color: var(--fea-club-scrim-secondary);
+}
+
+.startScreenTile .start-screen-shuffle-draft-content {
+    padding-left: var(--fea-space-3);
+    padding-right: var(--fea-space-3);
+    padding-top: var(--fea-space-2);
+    padding-bottom: var(--fea-space-2);
+}
+
+.startScreenTile .start-screen-shuffle-draft-content:hover {
+    background-color: var(--fea-club-primary-a16);
+}
+
+/* ---- Main menu brand/banner emphasis layer (token-driven) ---- */
+.fea-mainmenu-brand {
+    position: absolute;
+    left: 44px;
+    bottom: 36px;
+    width: 300px;
+    height: 62px;
+    padding-left: var(--fea-space-2);
+    padding-right: var(--fea-space-2);
+    border-width: 1px;
+    border-color: var(--fea-glass-border);
+    border-radius: var(--fea-radius-card);
+    background-color: var(--fea-club-surface-panel);
+    background-image: url("assets/fea/fea-skin-wordmark.png");
+    background-position-x: center;
+    background-position-y: center;
+    -unity-background-scale-mode: scale-to-fit;
+    -unity-background-image-tint-color: var(--fea-accent);
+}
+
+/* ---- Loading screen brand overlay (LoadingScreen VTA node) ---- */
+.fea-loading-brand {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 34px;
+    height: 58px;
+    width: 100%;
+    background-color: var(--fea-club-scrim-primary);
+    background-image: url("assets/fea/fea-skin-wordmark.png");
+    background-position-x: center;
+    background-position-y: center;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+/* Loading/transition screen bottom bar FEA SKIN logo gizle */
+.fea-loading-brand {
+    display: none;
+}
+
+/* ---- Neon FEA ring: LoadingScreen / PortalScreen spinner ---- */
+.fm27-spinner-loading-gif {
+    width: 132px;
+    height: 124px;
+    min-width: 132px;
+    min-height: 124px;
+    max-width: 132px;
+    max-height: 124px;
+    background-color: rgba(0, 0, 0, 0);
+    background-image: url("assets/fea/fea-logo-stacked.png");
+    background-position-x: center;
+    background-position-y: center;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.fm27-spinner-loading-gif > * {
+    opacity: 0;
+}
+
+/* ---- Neon FEA ring: Ilerliyor / processing / save-load spinners ---- */
+.special-icons-spinner-spinner {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    min-height: 30px;
+    max-width: 30px;
+    max-height: 30px;
+    background-color: rgba(0, 0, 0, 0);
+    background-image: url("assets/fea/fea-logo-ring.png");
+    background-position-x: center;
+    background-position-y: center;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+/* ---- Main menu grid/layout offset & background visibility (test) ---- */
+#intro-panel #DemoSwitch {
+    flex-grow: 1;
+}
+
+#intro-panel #last-save-switch,
+#intro-panel #first-boot-switch {
+    margin-left: 0;
+    padding-left: 0;
+}
+
+.manager-framing-obstruction {
+    scale: 0.931 0.931;
+    translate: 0 0;
+    max-height: none;
+    overflow: visible;
+}
+
+#MainMenuBackgroundVisible .startScreen_background_texuture {
+    opacity: 0;
+}
+
+/* ---- Main menu MarketingBanner / Video Rehberleri tile (token-driven) ---- */
+/* RenderTexture tabanli SIImage dugumlerini gizle (VTA: rid 1007/1009 SimpleBanner + banner) */
+#SimpleBanner,
+#SimpleBanner.start-screen-marketing-banner-image,
+#banner.start-screen-marketing-banner-image {
+    display: none;
+}
+
+/* FEA SKIN banner, tiklanabilir kapsayici uzerinde gosterilir */
+#ClickableBannerButton.no_margin.no_padding {
+    margin: 0;
+    padding: 4px;
+    min-height: 130px;
+    height: 130px;
+    border-width: 2px;
+    border-color: var(--fea-accent);
+    border-radius: var(--fea-radius-card);
+    background-color: var(--fea-club-surface-panel);
+    background-image: url("assets/fea/fea-skin-banner.png");
+    background-position-x: center;
+    background-position-y: center;
+    -unity-background-scale-mode: scale-to-fit;
+    -unity-background-image-tint-color: rgba(255, 255, 255, 1);
+    transition-property: background-color, border-color;
+    transition-duration: 0.12s;
+    overflow: hidden;
+}
+
+#ClickableBannerButton.no_margin.no_padding > * {
+    background-color: rgba(0, 0, 0, 0);
+    background-image: none;
+}
+
+#ClickableBannerButton.no_margin.no_padding:hover,
+#ClickableBannerButton.no_margin.no_padding:focus {
+    border-color: var(--fea-accent);
+    background-color: var(--fea-club-surface-hover);
+}
