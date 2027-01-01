@@ -161,7 +161,7 @@ foreach ($rn in $releaseNotesCandidates) {
 }
 
 # --- create zip -------------------------------------------------------------
-[System.IO.Compression.ZipFile]::CreateFromDirectory($stageRoot, $outZip, [System.IO.Compression.CompressionLevel]::Optimal, $true)
+[System.IO.Compression.ZipFile]::CreateFromDirectory($stageRoot, $outZip, [System.IO.Compression.CompressionLevel]::Optimal, $false)
 
 # --- verify ----------------------------------------------------------------
 if (-not (Test-Path -LiteralPath $outZip)) { throw "ZIP not created: $outZip" }
