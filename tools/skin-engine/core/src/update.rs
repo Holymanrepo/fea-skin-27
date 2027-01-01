@@ -92,7 +92,7 @@ pub fn asset_name(platform: Platform, version: &str) -> String {
     let suffix = match platform {
         Platform::Win => "windows-x64",
         Platform::Linux => "linux-x64",
-        Platform::Mac => "macos-universal",
+        Platform::Mac => "macos",
     };
     format!("FEA-27-Companion-v{}-{suffix}.zip", normalize_version(version))
 }
@@ -177,7 +177,10 @@ pub fn extract_short_summary(body: &str) -> String {
 
 /// Normalizes asset names so `v0.3.5` and `0.3.5` forms compare equal.
 fn normalize_asset_name(name: &str) -> String {
-    name.trim().replace("Companion-v", "Companion-").replace("Companion-V", "Companion-")
+    name.trim()
+        .replace("macos-universal", "macos")
+        .replace("Companion-v", "Companion-")
+        .replace("Companion-V", "Companion-")
 }
 
 /// Reads the expected hash of `asset_name` from a `SHA256SUMS.txt` text.
@@ -618,6 +621,70 @@ pub fn download_path(dirs: &AppDirs, asset_name: &str) -> PathBuf {
     dirs.downloads().join(asset_name)
 }
 
+/// Validates that a file is a non-empty Windows PE executable.
+pub fn validate_windows_executable(path: &Path) -> Result<()> {
+    let metadata = fs::metadata(path)
+        .ctx(|| format!("Could not stat {}", path.display()))?;
+    if metadata.len() == 0 {
+        return Err(Error::other(format!(
+            "{} is empty (0 bytes).",
+            path.display()
+        )));
+    }
+    let mut file = fs::File::open(path)
+        .ctx(|| format!("Could not open {}", path.display()))?;
+    let mut header = [0u8; 2];
+    file.read_exact(&mut header)
+        .ctx(|| format!("Could not read PE header from {}", path.display()))?;
+    if header != [0x4D, 0x5A] {
+        return Err(Error::other(format!(
+            "{} is not a valid Windows executable (missing MZ header).",
+            path.display()
+        )));
+    }
+    Ok(())
+}
+
+/// Extracts the first `.exe` entry from a Companion zip into a temp file and
+/// validates it as a Windows PE executable.
+pub fn extract_windows_exe_from_zip(zip_path: &Path) -> Result<PathBuf> {
+    let file = fs::File::open(zip_path)
+        .ctx(|| format!("Could not open {}", zip_path.display()))?;
+    let mut archive = zip::ZipArchive::new(file)
+        .map_err(|e| Error::other(format!("{} is not a valid zip archive: {e}", zip_path.display())))?;
+    let mut exe_index: Option<usize> = None;
+    for i in 0..archive.len() {
+        let entry = archive
+            .by_index(i)
+            .map_err(|e| Error::other(format!("Could not read zip entry {i}: {e}")))?;
+        if entry.name().to_ascii_lowercase().ends_with(".exe") {
+            exe_index = Some(i);
+            break;
+        }
+    }
+    let idx = exe_index.ok_or_else(|| {
+        Error::other(format!(
+            "No .exe entry found inside {}.",
+            zip_path.display()
+        ))
+    })?;
+    let mut entry = archive
+        .by_index(idx)
+        .map_err(|e| Error::other(format!("Could not read zip entry {idx}: {e}")))?;
+    let out_path = std::env::temp_dir().join("fea-companion-update.exe");
+    if out_path.exists() {
+        let _ = fs::remove_file(&out_path);
+    }
+    let mut out_file = fs::File::create(&out_path)
+        .ctx(|| format!("Could not create {}", out_path.display()))?;
+    std::io::copy(&mut entry, &mut out_file)
+        .ctx(|| format!("Could not extract {}", entry.name()))?;
+    out_file.flush().ctx(|| format!("Could not flush {}", out_path.display()))?;
+    drop(out_file);
+    validate_windows_executable(&out_path)?;
+    Ok(out_path)
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -627,7 +694,7 @@ mod tests {
     #[test]
     fn asset_names_match_platform_spec() {
         assert_eq!(asset_name(Platform::Win, "v0.3.4"), "FEA-27-Companion-v0.3.4-windows-x64.zip");
-        assert_eq!(asset_name(Platform::Mac, "0.3.4"), "FEA-27-Companion-v0.3.4-macos-universal.zip");
+        assert_eq!(asset_name(Platform::Mac, "0.3.4"), "FEA-27-Companion-v0.3.4-macos.zip");
         assert_eq!(asset_name(Platform::Linux, "v0.3.4"), "FEA-27-Companion-v0.3.4-linux-x64.zip");
     }
 
@@ -641,6 +708,20 @@ mod tests {
         );
         assert_eq!(
             parse_sha256sums(&text, "FEA-27-Companion-v0.3.5-windows-x64.zip"),
+            Some(hash)
+        );
+    }
+
+    #[test]
+    fn checksum_parser_accepts_macos_aliases() {
+        let hash = "b".repeat(64);
+        let text = format!("{hash} *FEA-27-Companion-v0.3.5-macos-universal.zip\n", );
+        assert_eq!(
+            parse_sha256sums(&text, "FEA-27-Companion-v0.3.5-macos.zip"),
+            Some(hash.clone())
+        );
+        assert_eq!(
+            parse_sha256sums(&text, "FEA-27-Companion-0.3.5-macos-universal.zip"),
             Some(hash)
         );
     }
@@ -676,6 +757,46 @@ mod tests {
             Some(hash)
         );
         assert_eq!(parse_sha256sums(&text, "missing.zip"), None);
+    }
+
+    #[test]
+    fn validate_windows_executable_accepts_mz_header() {
+        let dir = tempfile::tempdir().unwrap();
+        let path = dir.path().join("ok.exe");
+        std::fs::write(&path, b"MZrest").unwrap();
+        assert!(validate_windows_executable(&path).is_ok());
+    }
+
+    #[test]
+    fn validate_windows_executable_rejects_empty_and_non_pe() {
+        let dir = tempfile::tempdir().unwrap();
+        let empty = dir.path().join("empty.exe");
+        std::fs::write(&empty, b"").unwrap();
+        assert!(validate_windows_executable(&empty).is_err());
+
+        let bad = dir.path().join("bad.exe");
+        std::fs::write(&bad, b"XXrest").unwrap();
+        assert!(validate_windows_executable(&bad).is_err());
+    }
+
+    #[test]
+    fn extract_windows_exe_from_zip_finds_exe_entry() {
+        let dir = tempfile::tempdir().unwrap();
+        let zip_path = dir.path().join("companion.zip");
+        {
+            let file = std::fs::File::create(&zip_path).unwrap();
+            let mut zip = zip::ZipWriter::new(file);
+            let opts = zip::write::SimpleFileOptions::default();
+            zip.start_file("README.md", opts).unwrap();
+            zip.write_all(b"# readme").unwrap();
+            zip.start_file("FEA-27-Companion-v0.3.5-windows-x64.exe", opts).unwrap();
+            zip.write_all(b"MZbinary").unwrap();
+            zip.finish().unwrap();
+        }
+        let extracted = extract_windows_exe_from_zip(&zip_path).unwrap();
+        assert!(extracted.exists());
+        let bytes = std::fs::read(&extracted).unwrap();
+        assert_eq!(&bytes[..2], b"MZ");
     }
 
     #[test]

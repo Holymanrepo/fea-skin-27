@@ -475,40 +475,98 @@ async fn apply_downloaded_update(app: AppHandle, path: String) -> UiResult<()> {
     let staged = std::path::PathBuf::from(path);
     #[cfg(not(windows))]
     let app_for_open = app.clone();
-    blocking(move || {
+
+    #[cfg(windows)]
+    {
+        use fea_core::update::{extract_windows_exe_from_zip, validate_windows_executable};
+
         if !staged.is_file() {
             return Err(UiError::other("The staged update file does not exist."));
         }
-        #[cfg(windows)]
+
+        // Resolve the actual runnable .exe: extract from a .zip, validate a
+        // bare .exe, or hand off to a -setup.exe installer.
+        let staged_exe = if staged
+            .extension()
+            .and_then(|e| e.to_str())
+            .map(|e| e.eq_ignore_ascii_case("zip"))
+            .unwrap_or(false)
         {
-            let current = std::env::current_exe()
-                .map_err(|e| UiError::other(format!("Could not locate executable: {e}")))?;
-            let script = std::env::temp_dir().join("fea-companion-update.ps1");
-            let parent_pid = std::process::id();
-            let script_text = format!(
-                "$parent = {parent}\nwhile (Get-Process -Id $parent -ErrorAction SilentlyContinue) {{ Start-Sleep -Milliseconds 500 }}\nCopy-Item -LiteralPath '{staged}' -Destination '{current}' -Force\nStart-Process -FilePath '{current}'\n",
-                parent = parent_pid,
-                staged = staged.display().to_string().replace("'", "''"),
-                current = current.display().to_string().replace("'", "''"),
-            );
-            std::fs::write(&script, script_text)
-                .map_err(|e| UiError::other(format!("Could not write updater script: {e}")))?;
-            std::process::Command::new("powershell")
-                .args(["-NoProfile", "-ExecutionPolicy", "Bypass", "-WindowStyle", "Hidden", "-File"])
-                .arg(&script)
+            extract_windows_exe_from_zip(&staged)
+                .map_err(|e| UiError::other(format!("Could not extract update: {e}")))?
+        } else {
+            validate_windows_executable(&staged).map_err(|e| {
+                UiError::other(format!("Downloaded update is not a valid executable: {e}"))
+            })?;
+            staged.clone()
+        };
+
+        let is_installer = staged_exe
+            .file_name()
+            .and_then(|n| n.to_str())
+            .map(|n| n.to_ascii_lowercase().contains("setup"))
+            .unwrap_or(false);
+
+        if is_installer {
+            std::process::Command::new(&staged_exe)
                 .spawn()
-                .map_err(|e| UiError::other(format!("Could not start updater: {e}")))?;
+                .map_err(|e| UiError::other(format!("Could not start installer: {e}")))?;
+            app.exit(0);
+            return Ok(());
         }
-        #[cfg(not(windows))]
-        {
-            // Platform-safe fallback: open the staged file for the user/OS to apply.
-            let _ = app_for_open.opener().open_path(staged.to_string_lossy(), None::<&str>);
+
+        validate_windows_executable(&staged_exe).map_err(|e| {
+            UiError::other(format!("Downloaded update failed validation: {e}"))
+        })?;
+
+        let current = std::env::current_exe()
+            .map_err(|e| UiError::other(format!("Could not locate executable: {e}")))?;
+        let script = std::env::temp_dir().join("fea-companion-update.ps1");
+        let parent_pid = std::process::id();
+        let staged_str = staged_exe.display().to_string().replace("'", "''");
+        let current_str = current.display().to_string().replace("'", "''");
+        let script_text = format!(
+            "$parent = {parent}\n\
+             while (Get-Process -Id $parent -ErrorAction SilentlyContinue) {{ Start-Sleep -Milliseconds 500 }}\n\
+             $backup = '{current}.bak'\n\
+             if (Test-Path -LiteralPath '{current}') {{ Copy-Item -LiteralPath '{current}' -Destination $backup -Force }}\n\
+             try {{\n\
+                 Copy-Item -LiteralPath '{staged}' -Destination '{current}' -Force\n\
+                 if (-not (Test-Path -LiteralPath '{current}')) {{ throw 'replace failed' }}\n\
+                 $bytes = [System.IO.File]::ReadAllBytes('{current}')\n\
+                 if ($bytes.Length -eq 0 -or $bytes[0] -ne 0x4D -or $bytes[1] -ne 0x5A) {{ throw 'invalid PE header after replace' }}\n\
+                 if (Test-Path -LiteralPath $backup) {{ Remove-Item -LiteralPath $backup -Force }}\n\
+                 Start-Process -FilePath '{current}'\n\
+             }} catch {{\n\
+                 if (Test-Path -LiteralPath $backup) {{ Copy-Item -LiteralPath $backup -Destination '{current}' -Force }}\n\
+                 throw\n\
+             }}\n",
+            parent = parent_pid,
+            staged = staged_str,
+            current = current_str,
+        );
+        std::fs::write(&script, script_text)
+            .map_err(|e| UiError::other(format!("Could not write updater script: {e}")))?;
+        std::process::Command::new("powershell")
+            .args(["-NoProfile", "-ExecutionPolicy", "Bypass", "-WindowStyle", "Hidden", "-File"])
+            .arg(&script)
+            .spawn()
+            .map_err(|e| UiError::other(format!("Could not start updater: {e}")))?;
+
+        // Exit after handing off so the sidecar can replace this executable.
+        app.exit(0);
+        return Ok(());
+    }
+
+    #[cfg(not(windows))]
+    {
+        if !staged.is_file() {
+            return Err(UiError::other("The staged update file does not exist."));
         }
-        Ok(())
-    })
-    .await?;
-    // Exit after handing off so the sidecar can replace this executable.
-    app.exit(0);
+        // Platform-safe fallback: open the staged file for the user/OS to apply.
+        let _ = app_for_open.opener().open_path(staged.to_string_lossy(), None::<&str>);
+    }
+
     Ok(())
 }
 
