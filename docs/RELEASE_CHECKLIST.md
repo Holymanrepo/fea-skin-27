@@ -28,6 +28,17 @@ The ZIP contains the clean-room skin payload + `README.md` and MUST NOT contain
 
 `README.md` MUST include the Zeus69 credit: https://sortitoutsi.net
 
+The ZIP MUST NOT contain any `.exe`.
+
+## Companion artifacts (MANDATORY — all platforms)
+Every release MUST attach all 4 assets:
+1. `FEA-Skin-27-<ver>.zip` (clean-room skin + README.md)
+2. `FEA-27-Companion-<ver>-windows-x64.exe` (from `tools/skin-engine/target/release/fea-companion.exe`, backed up first)
+3. `FEA-27-Companion-<ver>-linux-x64.tar.gz`
+4. `FEA-27-Companion-<ver>-macos.tar.gz`
+
+Upload via `gh release upload <ver> ... --clobber`.
+
 ## Report (MANDATORY)
 After the archive step, report:
 - Windows / Linux / macOS Downloads paths
@@ -37,5 +48,5 @@ After the archive step, report:
 
 ## GitHub
 - Commit, tag `v<ver>`, push.
-- Create GitHub release and upload `FEA-Skin-27-<ver>.zip`.
-- Release notes MUST mention Zeus69 credit and the guard hashes.
+- Create GitHub release and upload all 4 assets.
+- Release notes MUST mention Zeus69 credit, the separate bundle warning, and the guard hashes.
