@@ -1,15 +1,19 @@
 name: FEA-27 Companion Cross-Platform
 
 on:
+  push:
+    tags: ["companion-v*"]
   workflow_dispatch:
     inputs:
       version:
         description: Companion version (without leading v)
         required: true
+        type: string
         default: "0.3.5"
       tag:
         description: Release tag to attach assets to
         required: true
+        type: string
         default: "v0.3.5"
 
 permissions:
