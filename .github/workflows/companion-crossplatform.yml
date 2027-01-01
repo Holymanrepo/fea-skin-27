@@ -119,17 +119,7 @@ jobs:
           mkdir -p "$STAGE"
           cp "$BIN" "$STAGE/fea-companion"
           chmod +x "$STAGE/fea-companion"
-          cat > "$STAGE/README.md" <<'EOF'
-# FEA-27 Companion
-
-Cross-platform Companion for FEA Skin 27.
-
-## Credits
-- Zeus69 — https://sortitoutsi.net
-
-## Note
-The binary game bundle `ui-visualtreeassets_assets_matchvisualtreeassetpreload.bundle` is intentionally NOT included in this archive. Keep it outside and apply it separately per the deployment guide.
-EOF
+          printf '%s\n' '# FEA-27 Companion' '' 'Cross-platform Companion for FEA Skin 27.' '' '## Credits' '- Zeus69 - https://sortitoutsi.net' '' '## Note' 'The binary game bundle ui-visualtreeassets_assets_matchvisualtreeassetpreload.bundle is intentionally NOT included in this archive. Keep it outside and apply it separately per the deployment guide.' > "$STAGE/README.md"
           (cd "$STAGE" && sha256sum fea-companion > SHA256SUMS.txt)
           tar -czf "${{ matrix.asset }}" -C "$STAGE" .
           sha256sum "${{ matrix.asset }}"
