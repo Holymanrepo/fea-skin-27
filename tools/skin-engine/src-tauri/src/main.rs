@@ -525,26 +525,49 @@ async fn apply_downloaded_update(app: AppHandle, path: String) -> UiResult<()> {
         let parent_pid = std::process::id();
         let staged_str = staged_exe.display().to_string().replace("'", "''");
         let current_str = current.display().to_string().replace("'", "''");
-        let script_text = format!(
-            "$parent = {parent}\n\
-             while (Get-Process -Id $parent -ErrorAction SilentlyContinue) {{ Start-Sleep -Milliseconds 500 }}\n\
-             $backup = '{current}.bak'\n\
-             if (Test-Path -LiteralPath '{current}') {{ Copy-Item -LiteralPath '{current}' -Destination $backup -Force }}\n\
-             try {{\n\
-                 Copy-Item -LiteralPath '{staged}' -Destination '{current}' -Force\n\
-                 if (-not (Test-Path -LiteralPath '{current}')) {{ throw 'replace failed' }}\n\
-                 $bytes = [System.IO.File]::ReadAllBytes('{current}')\n\
-                 if ($bytes.Length -eq 0 -or $bytes[0] -ne 0x4D -or $bytes[1] -ne 0x5A) {{ throw 'invalid PE header after replace' }}\n\
-                 if (Test-Path -LiteralPath $backup) {{ Remove-Item -LiteralPath $backup -Force }}\n\
-                 Start-Process -FilePath '{current}'\n\
-             }} catch {{\n\
-                 if (Test-Path -LiteralPath $backup) {{ Copy-Item -LiteralPath $backup -Destination '{current}' -Force }}\n\
-                 throw\n\
-             }}\n",
-            parent = parent_pid,
-            staged = staged_str,
-            current = current_str,
-        );
+                      let script_text = format!(
+                "$log = Join-Path $env:TEMP 'fea-companion-update.log'\n\
+                 function Write-Log($msg) {{ Add-Content -LiteralPath $log -Value ('{{0:yyyy-MM-dd HH:mm:ss}} {{1}}' -f (Get-Date), $msg) }}\n\
+                 Write-Log '=== update start ==='\n\
+                 Write-Log 'destination={current}'\n\
+                 Write-Log 'staged={staged}'\n\
+                 $parent = {parent}\n\
+                 while (Get-Process -Id $parent -ErrorAction SilentlyContinue) {{ Start-Sleep -Milliseconds 500 }}\n\
+                 Write-Log 'parent process exited'\n\
+                 $backup = '{current}.bak'\n\
+                 if (Test-Path -LiteralPath '{current}') {{\n\
+                     $pre = (Get-FileHash -LiteralPath '{current}' -Algorithm SHA256).Hash\n\
+                     Write-Log ('pre-sha256=' + $pre)\n\
+                     Copy-Item -LiteralPath '{current}' -Destination $backup -Force\n\
+                 }}\n\
+                 try {{\n\
+                     Copy-Item -LiteralPath '{staged}' -Destination '{current}' -Force\n\
+                     if (-not (Test-Path -LiteralPath '{current}')) {{ throw 'replace failed' }}\n\
+                     $bytes = [System.IO.File]::ReadAllBytes('{current}')\n\
+                     if ($bytes.Length -eq 0 -or $bytes[0] -ne 0x4D -or $bytes[1] -ne 0x5A) {{ throw 'invalid PE header after replace' }}\n\
+                     $post = (Get-FileHash -LiteralPath '{current}' -Algorithm SHA256).Hash\n\
+                     Write-Log ('post-sha256=' + $post)\n\
+                     Write-Log ('size=' + $bytes.Length)\n\
+                     Write-Log 'MZ header check: PASS'\n\
+                     if (Test-Path -LiteralPath $backup) {{ Remove-Item -LiteralPath $backup -Force }}\n\
+                     Write-Log 'update succeeded'\n\
+                     Start-Process -FilePath '{current}'\n\
+                 }} catch {{\n\
+                     Write-Log ('update failed: ' + $_.Exception.Message)\n\
+                     if (Test-Path -LiteralPath $backup) {{\n\
+                         Write-Log 'rollback triggered'\n\
+                         Copy-Item -LiteralPath $backup -Destination '{current}' -Force\n\
+                         if (Test-Path -LiteralPath '{current}') {{\n\
+                             $rb = (Get-FileHash -LiteralPath '{current}' -Algorithm SHA256).Hash\n\
+                             Write-Log ('rollback-sha256=' + $rb)\n\
+                         }}\n\
+                     }}\n\
+                     throw\n\
+                 }}\n",
+                parent = parent_pid,
+                staged = staged_str,
+                current = current_str,
+            );
         std::fs::write(&script, script_text)
             .map_err(|e| UiError::other(format!("Could not write updater script: {e}")))?;
         std::process::Command::new("powershell")
