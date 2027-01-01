@@ -37,6 +37,23 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
+      - name: Resolve version and tag
+        id: resolve
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            V="${{ github.event.inputs.version }}"
+            T="${{ github.event.inputs.tag }}"
+          else
+            V="${GITHUB_REF_NAME#companion-v}"
+            T="v$V"
+          fi
+          [ -z "$V" ] && V="0.3.5"
+          [ -z "$T" ] && T="v0.3.5"
+          echo "version=$V" >> $GITHUB_OUTPUT
+          echo "tag=$T" >> $GITHUB_OUTPUT
+          echo "VERSION=$V TAG=$T"
+
       - name: Verify guard
         shell: bash
         run: |
@@ -65,12 +82,11 @@ jobs:
       - name: Stage payload
         shell: pwsh
         run: |
-          $ver = "${{ github.event.inputs.version }}"
-          if (-not $ver) { $ver = "0.3.5" }
-          & ./scripts/build/Build-Skin.ps1 -ProjectRoot (Get-Location).Path -Version $ver
-          $payload = "dist/fea-companion-payload-$ver"
+          $v = "${{ steps.resolve.outputs.version }}"
+          & ./scripts/build/Build-Skin.ps1 -ProjectRoot (Get-Location).Path -Version $v
+          $payload = "dist/fea-companion-payload-$v"
           New-Item -ItemType Directory -Force -Path "$payload/skin/fea-27" | Out-Null
-          Copy-Item -Path "dist/fea-skin-$ver/skin/fea-27/*" -Destination "$payload/skin/fea-27" -Recurse -Force
+          Copy-Item -Path "dist/fea-skin-$v/skin/fea-27/*" -Destination "$payload/skin/fea-27" -Recurse -Force
           Copy-Item -LiteralPath "src/config/club-profiles.json" -Destination "$payload/club-profiles.json" -Force
 
       - name: Build
@@ -80,7 +96,7 @@ jobs:
           npx tsc --noEmit
           npm run build
           if [ "${{ matrix.os }}" = "macos-latest" ]; then
-            cargo build --release --target universal-apple-darwin -p fea-companion 2>/dev/null || cargo build --release --target universal-apple-darwin
+            cargo build --release --target universal-apple-darwin
           else
             cargo build --release
           fi
@@ -89,9 +105,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          VER="${{ github.event.inputs.version }}"
-          [ -z "$VER" ] && VER="0.3.5"
-          TARGET="${{ matrix.target }}"
+          V="${{ steps.resolve.outputs.version }}"
           SUBDIR="${{ matrix.bin_subdir }}"
           if [ -n "$SUBDIR" ]; then
             BIN="tools/skin-engine/target/${SUBDIR}release/fea-companion"
@@ -125,4 +139,4 @@ EOF
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release upload "${{ github.event.inputs.tag }}" "${{ matrix.asset }}" --repo "${{ github.repository }}" --clobber
+          gh release upload "${{ steps.resolve.outputs.tag }}" "${{ matrix.asset }}" --repo "${{ github.repository }}" --clobber
