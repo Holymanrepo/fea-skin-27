@@ -19,7 +19,8 @@ $gtaStagedInSkin = Join-Path $skin 'assets\gta-skin-staging'
 $gtaFinalInSkin  = Join-Path $skin 'assets\gta-skin'
 if (Test-Path -LiteralPath $gtaStagedInSkin) {
     if (Test-Path -LiteralPath $gtaFinalInSkin) { Remove-Item -LiteralPath $gtaFinalInSkin -Recurse -Force }
-    Move-Item -LiteralPath $gtaStagedInSkin -Destination $gtaFinalInSkin -Force
+    Copy-Item -LiteralPath $gtaStagedInSkin -Destination $gtaFinalInSkin -Recurse -Force
+    Remove-Item -LiteralPath $gtaStagedInSkin -Recurse -Force
     $gtaManifestSrc = Join-Path $src 'config\gta-skin-manifest.json'
     if (Test-Path -LiteralPath $gtaManifestSrc) {
         Copy-Item -LiteralPath $gtaManifestSrc -Destination (Join-Path $gtaFinalInSkin 'gta-skin-manifest.json') -Force
