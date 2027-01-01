@@ -1,0 +1,124 @@
+name: FEA-27 Companion Cross-Platform
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Companion version (without leading v)
+        required: true
+        default: "0.3.5"
+      tag:
+        description: Release tag to attach assets to
+        required: true
+        default: "v0.3.5"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-22.04
+            target: x86_64-unknown-linux-gnu
+            asset: FEA-27-Companion-v0.3.5-linux-x64.tar.gz
+            bin_subdir: ""
+          - os: macos-latest
+            target: universal-apple-darwin
+            asset: FEA-27-Companion-v0.3.5-macos.tar.gz
+            bin_subdir: "universal-apple-darwin/"
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Verify guard
+        shell: bash
+        run: |
+          EXPECTED="65962528c19937bfe28886e691e85c68dd180de603dcce71dbba79f31c4529e6"
+          ACTUAL=$(sha256sum src/styles/modules/stadium-city.uss | awk '{print $1}')
+          test "$ACTUAL" = "$EXPECTED"
+
+      - name: Install Linux deps
+        if: matrix.os == 'ubuntu-22.04'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential curl wget file libwebkit2gtk-4.1-dev libxdo-dev libssl-dev libayatana-appindicator3-dev librsvg2-dev
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.os == 'macos-latest' && 'aarch64-apple-darwin,x86_64-apple-darwin' || '' }}
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: tools/skin-engine
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: Stage payload
+        shell: pwsh
+        run: |
+          $ver = "${{ github.event.inputs.version }}"
+          if (-not $ver) { $ver = "0.3.5" }
+          & ./scripts/build/Build-Skin.ps1 -ProjectRoot (Get-Location).Path -Version $ver
+          $payload = "dist/fea-companion-payload-$ver"
+          New-Item -ItemType Directory -Force -Path "$payload/skin/fea-27" | Out-Null
+          Copy-Item -Path "dist/fea-skin-$ver/skin/fea-27/*" -Destination "$payload/skin/fea-27" -Recurse -Force
+          Copy-Item -LiteralPath "src/config/club-profiles.json" -Destination "$payload/club-profiles.json" -Force
+
+      - name: Build
+        working-directory: tools/skin-engine
+        run: |
+          npm install
+          npx tsc --noEmit
+          npm run build
+          if [ "${{ matrix.os }}" = "macos-latest" ]; then
+            cargo build --release --target universal-apple-darwin -p fea-companion 2>/dev/null || cargo build --release --target universal-apple-darwin
+          else
+            cargo build --release
+          fi
+
+      - name: Package tar.gz
+        shell: bash
+        run: |
+          set -euo pipefail
+          VER="${{ github.event.inputs.version }}"
+          [ -z "$VER" ] && VER="0.3.5"
+          TARGET="${{ matrix.target }}"
+          SUBDIR="${{ matrix.bin_subdir }}"
+          if [ -n "$SUBDIR" ]; then
+            BIN="tools/skin-engine/target/${SUBDIR}release/fea-companion"
+          else
+            BIN="tools/skin-engine/target/release/fea-companion"
+          fi
+          echo "Binary: $BIN"
+          ls -l "$BIN"
+          STAGE="companion-stage"
+          rm -rf "$STAGE"
+          mkdir -p "$STAGE"
+          cp "$BIN" "$STAGE/fea-companion"
+          chmod +x "$STAGE/fea-companion"
+          cat > "$STAGE/README.md" <<'EOF'
+# FEA-27 Companion
+
+Cross-platform Companion for FEA Skin 27.
+
+## Credits
+- Zeus69 — https://sortitoutsi.net
+
+## Note
+The binary game bundle `ui-visualtreeassets_assets_matchvisualtreeassetpreload.bundle` is intentionally NOT included in this archive. Keep it outside and apply it separately per the deployment guide.
+EOF
+          (cd "$STAGE" && sha256sum fea-companion > SHA256SUMS.txt)
+          tar -czf "${{ matrix.asset }}" -C "$STAGE" .
+          sha256sum "${{ matrix.asset }}"
+
+      - name: Upload to release
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release upload "${{ github.event.inputs.tag }}" "${{ matrix.asset }}" --repo "${{ github.repository }}" --clobber
