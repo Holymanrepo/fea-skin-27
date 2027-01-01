@@ -94,7 +94,7 @@ pub fn asset_name(platform: Platform, version: &str) -> String {
         Platform::Linux => "linux-x64",
         Platform::Mac => "macos-universal",
     };
-    format!("FEA-27-Companion-{}-{suffix}.zip", normalize_version(version))
+    format!("FEA-27-Companion-v{}-{suffix}.zip", normalize_version(version))
 }
 
 /// `v0.3.3` -> `0.3.3`.
@@ -175,10 +175,18 @@ pub fn extract_short_summary(body: &str) -> String {
     shorten(&lines.join(" "), 320)
 }
 
+/// Normalizes asset names so `v0.3.5` and `0.3.5` forms compare equal.
+fn normalize_asset_name(name: &str) -> String {
+    name.trim().replace("Companion-v", "Companion-").replace("Companion-V", "Companion-")
+}
+
 /// Reads the expected hash of `asset_name` from a `SHA256SUMS.txt` text.
 /// Accepts `hash *name`, `hash  name` and `hash name`.
+/// Asset names are matched case-insensitively on the `v` prefix so that
+/// `FEA-27-Companion-v0.3.5-...zip` and `FEA-27-Companion-0.3.5-...zip`
+/// are treated as the same key.
 pub fn parse_sha256sums(text: &str, asset_name: &str) -> Option<String> {
-    let wanted = asset_name.trim();
+    let wanted = normalize_asset_name(asset_name);
     for line in text.lines() {
         let trimmed = line.trim();
         if trimmed.is_empty() || trimmed.starts_with('#') {
@@ -191,7 +199,7 @@ pub fn parse_sha256sums(text: &str, asset_name: &str) -> Option<String> {
         }
         let Some(name) = parts.next() else { continue };
         let name = name.trim_start_matches('*');
-        if name == wanted {
+        if normalize_asset_name(name) == wanted {
             return Some(hash.to_ascii_lowercase());
         }
     }
@@ -205,9 +213,17 @@ fn release_asset_url(tag: &str, asset: &str) -> String {
 }
 
 fn pick_asset_url(assets: &[serde_json::Value], name: &str, tag: &str) -> String {
+    let wanted = normalize_asset_name(name);
     assets
         .iter()
-        .find(|asset| asset.get("name").and_then(|v| v.as_str()) == Some(name))
+        .find(|asset| {
+            asset
+                .get("name")
+                .and_then(|v| v.as_str())
+                .map(normalize_asset_name)
+                .as_deref()
+                == Some(wanted.as_str())
+        })
         .and_then(|asset| asset.get("browser_download_url").and_then(|v| v.as_str()))
         .map(|v| v.to_string())
         .unwrap_or_else(|| release_asset_url(tag, name))
@@ -610,9 +626,23 @@ mod tests {
 
     #[test]
     fn asset_names_match_platform_spec() {
-        assert_eq!(asset_name(Platform::Win, "v0.3.4"), "FEA-27-Companion-0.3.4-windows-x64.zip");
-        assert_eq!(asset_name(Platform::Mac, "0.3.4"), "FEA-27-Companion-0.3.4-macos-universal.zip");
-        assert_eq!(asset_name(Platform::Linux, "v0.3.4"), "FEA-27-Companion-0.3.4-linux-x64.zip");
+        assert_eq!(asset_name(Platform::Win, "v0.3.4"), "FEA-27-Companion-v0.3.4-windows-x64.zip");
+        assert_eq!(asset_name(Platform::Mac, "0.3.4"), "FEA-27-Companion-v0.3.4-macos-universal.zip");
+        assert_eq!(asset_name(Platform::Linux, "v0.3.4"), "FEA-27-Companion-v0.3.4-linux-x64.zip");
+    }
+
+    #[test]
+    fn checksum_parser_accepts_v_and_non_v_asset_names() {
+        let hash = "a".repeat(64);
+        let text = format!("{hash} *FEA-27-Companion-v0.3.5-windows-x64.zip\n", );
+        assert_eq!(
+            parse_sha256sums(&text, "FEA-27-Companion-0.3.5-windows-x64.zip"),
+            Some(hash.clone())
+        );
+        assert_eq!(
+            parse_sha256sums(&text, "FEA-27-Companion-v0.3.5-windows-x64.zip"),
+            Some(hash)
+        );
     }
 
     #[test]
@@ -636,7 +666,11 @@ mod tests {
     #[test]
     fn checksum_lines_parse_in_both_formats() {
         let hash = "a".repeat(64);
-        let text = format!("{hash} *FEA-27-Companion-0.3.4-windows-x64.zip\n{}  other.zip\n", "b".repeat(64));
+        let text = format!("{hash} *FEA-27-Companion-v0.3.4-windows-x64.zip\n{}  other.zip\n", "b".repeat(64));
+        assert_eq!(
+            parse_sha256sums(&text, "FEA-27-Companion-v0.3.4-windows-x64.zip"),
+            Some(hash.clone())
+        );
         assert_eq!(
             parse_sha256sums(&text, "FEA-27-Companion-0.3.4-windows-x64.zip"),
             Some(hash)
@@ -652,7 +686,7 @@ mod tests {
             "html_url": "https://github.com/Holymanrepo/fea-skin-27/releases/tag/v0.3.4",
             "body": SAMPLE_BODY,
             "assets": [
-                {"name": "FEA-27-Companion-0.3.4-windows-x64.zip", "browser_download_url": "https://github.com/Holymanrepo/fea-skin-27/releases/download/v0.3.4/FEA-27-Companion-0.3.4-windows-x64.zip"},
+                {"name": "FEA-27-Companion-v0.3.4-windows-x64.zip", "browser_download_url": "https://github.com/Holymanrepo/fea-skin-27/releases/download/v0.3.4/FEA-27-Companion-v0.3.4-windows-x64.zip"},
                 {"name": "SHA256SUMS.txt", "browser_download_url": "https://github.com/Holymanrepo/fea-skin-27/releases/download/v0.3.4/SHA256SUMS.txt"}
             ]
         })
@@ -662,8 +696,8 @@ mod tests {
         let release = result.release.expect("release info");
         assert_eq!(release.version, "0.3.4");
         assert_eq!(release.title, "FEA Skin 27 v0.3.4");
-        assert_eq!(release.asset_name, "FEA-27-Companion-0.3.4-windows-x64.zip");
-        assert!(release.download_url.ends_with("FEA-27-Companion-0.3.4-windows-x64.zip"));
+        assert_eq!(release.asset_name, "FEA-27-Companion-v0.3.4-windows-x64.zip");
+        assert!(release.download_url.ends_with("FEA-27-Companion-v0.3.4-windows-x64.zip"));
         assert!(release.sha256sums_url.ends_with("SHA256SUMS.txt"));
         assert!(!release.short_summary.is_empty());
 

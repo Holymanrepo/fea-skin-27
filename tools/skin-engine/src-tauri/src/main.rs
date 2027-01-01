@@ -473,6 +473,7 @@ async fn download_stadium_pack(
 #[tauri::command]
 async fn apply_downloaded_update(app: AppHandle, path: String) -> UiResult<()> {
     let staged = std::path::PathBuf::from(path);
+    #[cfg(not(windows))]
     let app_for_open = app.clone();
     blocking(move || {
         if !staged.is_file() {
