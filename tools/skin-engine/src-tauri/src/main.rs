@@ -473,6 +473,7 @@ async fn download_stadium_pack(
 #[tauri::command]
 async fn apply_downloaded_update(app: AppHandle, path: String) -> UiResult<()> {
     let staged = std::path::PathBuf::from(path);
+    let app_for_open = app.clone();
     blocking(move || {
         if !staged.is_file() {
             return Err(UiError::other("The staged update file does not exist."));
@@ -500,7 +501,7 @@ async fn apply_downloaded_update(app: AppHandle, path: String) -> UiResult<()> {
         #[cfg(not(windows))]
         {
             // Platform-safe fallback: open the staged file for the user/OS to apply.
-            let _ = app.opener().open_path(staged.to_string_lossy(), None::<&str>);
+            let _ = app_for_open.opener().open_path(staged.to_string_lossy(), None::<&str>);
         }
         Ok(())
     })
