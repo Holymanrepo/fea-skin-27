@@ -25,14 +25,21 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          - os: windows-latest
+            target: x86_64-pc-windows-msvc
+            suffix: windows-x64
+            bin_name: fea-companion.exe
+            build_cmd: cargo
           - os: ubuntu-22.04
             target: x86_64-unknown-linux-gnu
-            asset: FEA-27-Companion-v0.3.5-linux-x64.tar.gz
-            bin_subdir: ""
+            suffix: linux-x64
+            bin_name: fea-companion
+            build_cmd: cargo
           - os: macos-latest
             target: x86_64-apple-darwin,aarch64-apple-darwin
-            asset: FEA-27-Companion-v0.3.5-macos.tar.gz
-            bin_subdir: ""
+            suffix: macos
+            bin_name: fea-companion
+            build_cmd: cargo
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v5
@@ -107,32 +114,57 @@ jobs:
             cargo build --release
           fi
 
-      - name: Package tar.gz
+      - name: Stage companion archive
         shell: bash
         run: |
           set -euo pipefail
-          V="${{ steps.resolve.outputs.version }}"
-          SUBDIR="${{ matrix.bin_subdir }}"
-          if [ -n "$SUBDIR" ]; then
-            BIN="tools/skin-engine/target/${SUBDIR}release/fea-companion"
-          else
-            BIN="tools/skin-engine/target/release/fea-companion"
-          fi
-          echo "Binary: $BIN"
-          ls -l "$BIN"
+          OS="${{ matrix.os }}"
+          BINNAME="${{ matrix.bin_name }}"
           STAGE="companion-stage"
           rm -rf "$STAGE"
           mkdir -p "$STAGE"
-          cp "$BIN" "$STAGE/fea-companion"
-          chmod +x "$STAGE/fea-companion"
-          printf '%s\n' '# FEA-27 Companion' '' 'Cross-platform Companion for FEA Skin 27.' '' '## Credits' '- Zeus69 - https://sortitoutsi.net' '' '## Note' 'The binary game bundle ui-visualtreeassets_assets_matchvisualtreeassetpreload.bundle is intentionally NOT included in this archive. Keep it outside and apply it separately per the deployment guide.' > "$STAGE/README.md"
-          (cd "$STAGE" && sha256sum fea-companion > SHA256SUMS.txt)
-          tar -czf "${{ matrix.asset }}" -C "$STAGE" .
-          sha256sum "${{ matrix.asset }}"
+          if [ "$OS" = "macos-latest" ]; then
+            cp "tools/skin-engine/target/release/fea-companion" "$STAGE/fea-companion"
+          elif [ "$OS" = "windows-latest" ]; then
+            cp "tools/skin-engine/target/release/fea-companion.exe" "$STAGE/fea-companion.exe"
+          else
+            cp "tools/skin-engine/target/release/fea-companion" "$STAGE/fea-companion"
+          fi
+          chmod +x "$STAGE"/* 2>/dev/null || true
+
+      - name: Write README
+        shell: python
+        run: |
+          import os
+          stage = "companion-stage"
+          os.makedirs(stage, exist_ok=True)
+          content = "# FEA-27 Companion\n\nCross-platform Companion for FEA Skin 27.\n\n## Credits\n- Zeus69 - https://sortitoutsi.net\n\n## Note\nThe binary game bundle ui-visualtreeassets_assets_matchvisualtreeassetpreload.bundle is intentionally NOT included in this archive. Keep it outside and apply it separately per the deployment guide.\n"
+          with open(os.path.join(stage, "README.md"), "w", encoding="utf-8") as f:
+              f.write(content)
+
+      - name: Package zip
+        shell: python
+        env:
+          VERSION: ${{ steps.resolve.outputs.version }}
+          SUFFIX: ${{ matrix.suffix }}
+        run: |
+          import os, zipfile
+          version = os.environ["VERSION"]
+          suffix = os.environ["SUFFIX"]
+          stage = "companion-stage"
+          zip_name = f"FEA-27-Companion-v{version}-{suffix}.zip"
+          with zipfile.ZipFile(zip_name, "w", zipfile.ZIP_DEFLATED) as z:
+              for name in os.listdir(stage):
+                  z.write(os.path.join(stage, name), name)
+          print("Created", zip_name)
+          os.environ["ASSET"] = zip_name
 
       - name: Upload to release
         shell: bash
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERSION: ${{ steps.resolve.outputs.version }}
+          SUFFIX: ${{ matrix.suffix }}
         run: |
-          gh release upload "${{ steps.resolve.outputs.tag }}" "${{ matrix.asset }}" --repo "${{ github.repository }}" --clobber
+          ASSET="FEA-27-Companion-v${VERSION}-${SUFFIX}.zip"
+          gh release upload "${{ steps.resolve.outputs.tag }}" "$ASSET" --repo "${{ github.repository }}" --clobber
