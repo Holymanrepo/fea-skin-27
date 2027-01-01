@@ -1,0 +1,62 @@
+/* Modul 3 - Canli Mac Ekrani Oyuncu Yuzleri
+   Yontem: USS boyut/cerceve override. Bundle patch yok.
+   Yuz gorseli tasinmaz. */
+
+.fm27-native-big-portrait {
+    width: 72px;
+    height: 80px;
+}
+
+.fm27-native-small-portrait {
+    width: 22px;
+    height: 26px;
+}
+
+.tactics-collapsable-pitch-container {
+    background-color: var(--fea-bg-1);
+}
+
+.tactics-subs-block-cell {
+    border-radius: var(--fea-radius-s);
+}
+
+/* Canli mac alt kadro / yedek seridi yuz kutusu (v0.2.4)
+   FM27 yerel PersonPicture sablonu; ust sinif kisitlamasi yok. */
+.fea-subs-face-slot {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+    max-width: 44px;
+    max-height: 44px;
+    flex-shrink: 0;
+    overflow: visible;
+    align-items: center;
+    justify-content: center;
+}
+
+.fea-subs-face-slot .fea-match-face,
+.fea-subs-face-slot #PersonImage {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+    max-width: 44px;
+    max-height: 44px;
+    display: flex;
+    visibility: visible;
+    opacity: 1;
+    overflow: hidden;
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    scale: 1 1;
+    -unity-background-scale-mode: scale-and-crop;
+}
+
+/* 2D forma katmani alt kadro baglaminda gizli kalir */
+#SubsShirt,
+.base-template-grow.margin-global-gap-extra-small FMTacticsShirt {
+    display: none;
+}

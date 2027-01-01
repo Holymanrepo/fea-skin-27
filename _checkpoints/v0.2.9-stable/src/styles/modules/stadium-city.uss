@@ -1,0 +1,19 @@
+/* Modul 1 - Stadyum & Sehir
+   Yontem: harici grafik + config.xml + team-map.txt
+   Bundle patch yok. */
+
+#MainTeamStadiumDetailsFrame {
+    min-width: 0;
+}
+
+#single-stadium-container {
+    min-width: 0;
+}
+
+#container-main {
+    min-height: 0;
+}
+
+.facilities-stadium-entry-container {
+    min-height: 0;
+}

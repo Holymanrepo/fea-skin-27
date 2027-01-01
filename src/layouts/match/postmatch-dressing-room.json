@@ -1,0 +1,1197 @@
+{
+  "schemaVersion": 1,
+  "id": "fea-postmatch-dressing-room",
+  "version": "0.3.5-draft",
+  "kind": "declarative-layout-skeleton",
+  "platforms": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "styleSheet": "modules/postmatch-dressing-room.uss",
+  "runtime": {
+    "liveEventBinding": "non-functional",
+    "postMatchFeedBinding": "non-functional",
+    "playerRatingBinding": "non-functional",
+    "functional": false,
+    "externalHookRequired": true,
+    "externalHookIncluded": false,
+    "reason": "USS and JSON cannot acquire the post-match feed, scorer minutes, venue attendance, manager reactions, player ratings, statistics, league standings, story copy, or celebration media. An external runtime must create the visual tree and populate every slot."
+  },
+  "tokenHooks": {
+    "surface": "--fea-ft-surface",
+    "surfaceRaised": "--fea-ft-surface-raised",
+    "border": "--fea-ft-border",
+    "text": "--fea-ft-text",
+    "textMuted": "--fea-ft-text-muted",
+    "teamPrimary": "--fea-ft-team-primary",
+    "teamSecondary": "--fea-ft-team-secondary"
+  },
+  "dataSlots": [
+    {
+      "id": "feed.scoreHeader",
+      "target": "post-match-summary.header",
+      "value": null,
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "feed.managerSummary",
+      "target": "post-match-summary.columns.left.manager.copy",
+      "value": null,
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "feed.teamTalkReaction",
+      "target": "post-match-summary.columns.left.teamTalk.track",
+      "value": null,
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "ratings.playerRows",
+      "target": "post-match-summary.columns.left.players.table",
+      "value": null,
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "feed.leadStory",
+      "target": "post-match-summary.columns.center.story",
+      "value": null,
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "feed.celebrationPhoto",
+      "target": "post-match-summary.columns.center.story.photo.image",
+      "value": null,
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "feed.comparisonStats",
+      "target": "post-match-summary.columns.right.stats.rows",
+      "value": null,
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "feed.leagueStandings",
+      "target": "post-match-summary.columns.right.standings.table",
+      "value": null,
+      "binding": "external-hook-required"
+    }
+  ],
+  "regions": [
+    {
+      "id": "post-match-summary",
+      "type": "VisualElement",
+      "classes": [
+        "fea-ft-shell"
+      ],
+      "children": [
+        {
+          "id": "header",
+          "type": "VisualElement",
+          "classes": [
+            "fea-ft-score-header"
+          ],
+          "children": [
+            {
+              "id": "main",
+              "type": "VisualElement",
+              "classes": [
+                "fea-ft-score-main"
+              ],
+              "children": [
+                {
+                  "id": "home",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-ft-team"
+                  ],
+                  "children": [
+                    {
+                      "id": "crest",
+                      "type": "Image",
+                      "classes": [
+                        "fea-ft-team-crest"
+                      ],
+                      "scaleMode": "scale-to-fit"
+                    },
+                    {
+                      "id": "content",
+                      "type": "VisualElement",
+                      "classes": [
+                        "fea-ft-team-content"
+                      ],
+                      "children": [
+                        {
+                          "id": "name",
+                          "type": "Label",
+                          "classes": [
+                            "fea-ft-team-name"
+                          ],
+                          "placeholder": "HOME"
+                        },
+                        {
+                          "id": "scorers",
+                          "type": "Label",
+                          "classes": [
+                            "fea-ft-team-scorers"
+                          ],
+                          "placeholder": "Scorer --'"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "scoreline",
+                  "type": "Label",
+                  "classes": [
+                    "fea-ft-scoreline"
+                  ],
+                  "placeholder": "0 - 0"
+                },
+                {
+                  "id": "away",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-ft-team",
+                    "fea-ft-team--away"
+                  ],
+                  "children": [
+                    {
+                      "id": "content",
+                      "type": "VisualElement",
+                      "classes": [
+                        "fea-ft-team-content"
+                      ],
+                      "children": [
+                        {
+                          "id": "name",
+                          "type": "Label",
+                          "classes": [
+                            "fea-ft-team-name"
+                          ],
+                          "placeholder": "AWAY"
+                        },
+                        {
+                          "id": "scorers",
+                          "type": "Label",
+                          "classes": [
+                            "fea-ft-team-scorers"
+                          ],
+                          "placeholder": "Scorer --'"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "crest",
+                      "type": "Image",
+                      "classes": [
+                        "fea-ft-team-crest"
+                      ],
+                      "scaleMode": "scale-to-fit"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "meta",
+              "type": "VisualElement",
+              "classes": [
+                "fea-ft-meta-strip"
+              ],
+              "children": [
+                {
+                  "id": "competition",
+                  "type": "Label",
+                  "classes": [
+                    "fea-ft-meta-item"
+                  ],
+                  "placeholder": "COMPETITION"
+                },
+                {
+                  "id": "venue",
+                  "type": "Label",
+                  "classes": [
+                    "fea-ft-meta-item"
+                  ],
+                  "placeholder": "VENUE"
+                },
+                {
+                  "id": "attendance",
+                  "type": "Label",
+                  "classes": [
+                    "fea-ft-meta-item"
+                  ],
+                  "placeholder": "ATTENDANCE --"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "columns",
+          "type": "VisualElement",
+          "classes": [
+            "fea-ft-columns"
+          ],
+          "children": [
+            {
+              "id": "left",
+              "type": "VisualElement",
+              "classes": [
+                "fea-ft-left-column"
+              ],
+              "children": [
+                {
+                  "id": "manager",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-ft-card"
+                  ],
+                  "children": [
+                    {
+                      "id": "title",
+                      "type": "Label",
+                      "classes": [
+                        "fea-ft-card-title"
+                      ],
+                      "placeholder": "DRESSING ROOM"
+                    },
+                    {
+                      "id": "name",
+                      "type": "Label",
+                      "classes": [
+                        "fea-ft-manager-name"
+                      ],
+                      "placeholder": "MANAGER"
+                    },
+                    {
+                      "id": "copy",
+                      "type": "Label",
+                      "classes": [
+                        "fea-ft-manager-copy"
+                      ],
+                      "placeholder": "Manager summary unavailable without external data."
+                    }
+                  ]
+                },
+                {
+                  "id": "teamTalk",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-ft-card"
+                  ],
+                  "children": [
+                    {
+                      "id": "title",
+                      "type": "Label",
+                      "classes": [
+                        "fea-ft-card-title"
+                      ],
+                      "placeholder": "TEAM-TALK REACTION"
+                    },
+                    {
+                      "id": "track",
+                      "type": "VisualElement",
+                      "classes": [
+                        "fea-ft-talk-reaction-track"
+                      ],
+                      "children": [
+                        {
+                          "id": "positive",
+                          "type": "VisualElement",
+                          "classes": [
+                            "fea-ft-talk-reaction-positive"
+                          ]
+                        },
+                        {
+                          "id": "neutral",
+                          "type": "VisualElement",
+                          "classes": [
+                            "fea-ft-talk-reaction-neutral"
+                          ]
+                        },
+                        {
+                          "id": "negative",
+                          "type": "VisualElement",
+                          "classes": [
+                            "fea-ft-talk-reaction-negative"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "legend",
+                      "type": "VisualElement",
+                      "classes": [
+                        "fea-ft-talk-reaction-legend"
+                      ],
+                      "children": [
+                        {
+                          "id": "positive",
+                          "type": "Label",
+                          "classes": [
+                            "fea-ft-caption"
+                          ],
+                          "placeholder": "POSITIVE --"
+                        },
+                        {
+                          "id": "neutral",
+                          "type": "Label",
+                          "classes": [
+                            "fea-ft-caption"
+                          ],
+                          "placeholder": "NEUTRAL --"
+                        },
+                        {
+                          "id": "negative",
+                          "type": "Label",
+                          "classes": [
+                            "fea-ft-caption"
+                          ],
+                          "placeholder": "NEGATIVE --"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "players",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-ft-card"
+                  ],
+                  "children": [
+                    {
+                      "id": "title",
+                      "type": "Label",
+                      "classes": [
+                        "fea-ft-card-title"
+                      ],
+                      "placeholder": "PLAYER RATINGS / REACTIONS"
+                    },
+                    {
+                      "id": "table",
+                      "type": "VisualElement",
+                      "classes": [
+                        "fea-ft-player-table"
+                      ],
+                      "children": [
+                        {
+                          "id": "header",
+                          "type": "VisualElement",
+                          "classes": [
+                            "fea-ft-player-row",
+                            "fea-ft-player-row--header"
+                          ],
+                          "children": [
+                            {
+                              "id": "name",
+                              "type": "Label",
+                              "classes": [
+                                "fea-ft-player-name"
+                              ],
+                              "placeholder": "PLAYER"
+                            },
+                            {
+                              "id": "rating",
+                              "type": "Label",
+                              "classes": [
+                                "fea-ft-player-rating"
+                              ],
+                              "placeholder": "RAT"
+                            },
+                            {
+                              "id": "stats",
+                              "type": "Label",
+                              "classes": [
+                                "fea-ft-player-stats"
+                              ],
+                              "placeholder": "STATS"
+                            },
+                            {
+                              "id": "reaction",
+                              "type": "Label",
+                              "classes": [
+                                "fea-ft-player-reaction"
+                              ],
+                              "placeholder": "REACTION"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "rows",
+                          "type": "VisualElement",
+                          "repeat": {
+                            "count": 11,
+                            "binding": "external-hook-required"
+                          },
+                          "template": {
+                            "type": "VisualElement",
+                            "classes": [
+                              "fea-ft-player-row"
+                            ],
+                            "children": [
+                              {
+                                "id": "name",
+                                "type": "Label",
+                                "classes": [
+                                  "fea-ft-player-name"
+                                ],
+                                "placeholder": "PLAYER"
+                              },
+                              {
+                                "id": "rating",
+                                "type": "Label",
+                                "classes": [
+                                  "fea-ft-player-rating"
+                                ],
+                                "placeholder": "--"
+                              },
+                              {
+                                "id": "stats",
+                                "type": "Label",
+                                "classes": [
+                                  "fea-ft-player-stats"
+                                ],
+                                "placeholder": "--"
+                              },
+                              {
+                                "id": "reaction",
+                                "type": "Label",
+                                "classes": [
+                                  "fea-ft-player-reaction"
+                                ],
+                                "placeholder": "--"
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "center",
+              "type": "VisualElement",
+              "classes": [
+                "fea-ft-center-column"
+              ],
+              "children": [
+                {
+                  "id": "story",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-ft-story-card"
+                  ],
+                  "children": [
+                    {
+                      "id": "kicker",
+                      "type": "Label",
+                      "classes": [
+                        "fea-ft-story-kicker"
+                      ],
+                      "placeholder": "POST-MATCH LEAD STORY"
+                    },
+                    {
+                      "id": "headline",
+                      "type": "Label",
+                      "classes": [
+                        "fea-ft-story-headline"
+                      ],
+                      "placeholder": "MATCH HEADLINE"
+                    },
+                    {
+                      "id": "summary",
+                      "type": "Label",
+                      "classes": [
+                        "fea-ft-story-summary"
+                      ],
+                      "placeholder": "Post-match summary unavailable without external data."
+                    },
+                    {
+                      "id": "photo",
+                      "type": "VisualElement",
+                      "classes": [
+                        "fea-ft-story-photo"
+                      ],
+                      "size": {
+                        "width": 640,
+                        "height": 360,
+                        "unit": "px"
+                      },
+                      "aspectRatio": "16:9",
+                      "children": [
+                        {
+                          "id": "image",
+                          "type": "Image",
+                          "classes": [
+                            "fea-ft-story-photo-image"
+                          ],
+                          "scaleMode": "scale-and-crop"
+                        },
+                        {
+                          "id": "caption",
+                          "type": "Label",
+                          "classes": [
+                            "fea-ft-story-photo-caption"
+                          ],
+                          "placeholder": "POTM / CELEBRATION"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "right",
+              "type": "VisualElement",
+              "classes": [
+                "fea-ft-right-column"
+              ],
+              "children": [
+                {
+                  "id": "stats",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-ft-card"
+                  ],
+                  "children": [
+                    {
+                      "id": "title",
+                      "type": "Label",
+                      "classes": [
+                        "fea-ft-card-title"
+                      ],
+                      "placeholder": "MATCH COMPARISON"
+                    },
+                    {
+                      "id": "rows",
+                      "type": "VisualElement",
+                      "children": [
+                        {
+                          "id": "xg",
+                          "type": "VisualElement",
+                          "classes": [
+                            "fea-ft-stat-row"
+                          ],
+                          "metric": "xG",
+                          "children": [
+                            {
+                              "id": "values",
+                              "type": "VisualElement",
+                              "classes": [
+                                "fea-ft-stat-values"
+                              ],
+                              "children": [
+                                {
+                                  "id": "home",
+                                  "type": "Label",
+                                  "classes": [
+                                    "fea-ft-stat-value"
+                                  ],
+                                  "placeholder": "--"
+                                },
+                                {
+                                  "id": "label",
+                                  "type": "Label",
+                                  "classes": [
+                                    "fea-ft-stat-label"
+                                  ],
+                                  "placeholder": "xG"
+                                },
+                                {
+                                  "id": "away",
+                                  "type": "Label",
+                                  "classes": [
+                                    "fea-ft-stat-value",
+                                    "fea-ft-stat-value--away"
+                                  ],
+                                  "placeholder": "--"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "bars",
+                              "type": "VisualElement",
+                              "classes": [
+                                "fea-ft-stat-bars"
+                              ],
+                              "children": [
+                                {
+                                  "id": "homeTrack",
+                                  "type": "VisualElement",
+                                  "classes": [
+                                    "fea-ft-stat-track",
+                                    "fea-ft-stat-track--home"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "fill",
+                                      "type": "VisualElement",
+                                      "classes": [
+                                        "fea-ft-stat-fill--home"
+                                      ],
+                                      "placeholderPercent": 0
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "awayTrack",
+                                  "type": "VisualElement",
+                                  "classes": [
+                                    "fea-ft-stat-track",
+                                    "fea-ft-stat-track--away"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "fill",
+                                      "type": "VisualElement",
+                                      "classes": [
+                                        "fea-ft-stat-fill--away"
+                                      ],
+                                      "placeholderPercent": 0
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "possession",
+                          "type": "VisualElement",
+                          "classes": [
+                            "fea-ft-stat-row"
+                          ],
+                          "metric": "possession",
+                          "children": [
+                            {
+                              "id": "values",
+                              "type": "VisualElement",
+                              "classes": [
+                                "fea-ft-stat-values"
+                              ],
+                              "children": [
+                                {
+                                  "id": "home",
+                                  "type": "Label",
+                                  "classes": [
+                                    "fea-ft-stat-value"
+                                  ],
+                                  "placeholder": "--%"
+                                },
+                                {
+                                  "id": "label",
+                                  "type": "Label",
+                                  "classes": [
+                                    "fea-ft-stat-label"
+                                  ],
+                                  "placeholder": "POSSESSION"
+                                },
+                                {
+                                  "id": "away",
+                                  "type": "Label",
+                                  "classes": [
+                                    "fea-ft-stat-value",
+                                    "fea-ft-stat-value--away"
+                                  ],
+                                  "placeholder": "--%"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "bars",
+                              "type": "VisualElement",
+                              "classes": [
+                                "fea-ft-stat-bars"
+                              ],
+                              "children": [
+                                {
+                                  "id": "homeTrack",
+                                  "type": "VisualElement",
+                                  "classes": [
+                                    "fea-ft-stat-track",
+                                    "fea-ft-stat-track--home"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "fill",
+                                      "type": "VisualElement",
+                                      "classes": [
+                                        "fea-ft-stat-fill--home"
+                                      ],
+                                      "placeholderPercent": 0
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "awayTrack",
+                                  "type": "VisualElement",
+                                  "classes": [
+                                    "fea-ft-stat-track",
+                                    "fea-ft-stat-track--away"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "fill",
+                                      "type": "VisualElement",
+                                      "classes": [
+                                        "fea-ft-stat-fill--away"
+                                      ],
+                                      "placeholderPercent": 0
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "shotsOnTarget",
+                          "type": "VisualElement",
+                          "classes": [
+                            "fea-ft-stat-row"
+                          ],
+                          "metric": "shotsOnTarget",
+                          "children": [
+                            {
+                              "id": "values",
+                              "type": "VisualElement",
+                              "classes": [
+                                "fea-ft-stat-values"
+                              ],
+                              "children": [
+                                {
+                                  "id": "home",
+                                  "type": "Label",
+                                  "classes": [
+                                    "fea-ft-stat-value"
+                                  ],
+                                  "placeholder": "--"
+                                },
+                                {
+                                  "id": "label",
+                                  "type": "Label",
+                                  "classes": [
+                                    "fea-ft-stat-label"
+                                  ],
+                                  "placeholder": "SHOTS ON TARGET"
+                                },
+                                {
+                                  "id": "away",
+                                  "type": "Label",
+                                  "classes": [
+                                    "fea-ft-stat-value",
+                                    "fea-ft-stat-value--away"
+                                  ],
+                                  "placeholder": "--"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "bars",
+                              "type": "VisualElement",
+                              "classes": [
+                                "fea-ft-stat-bars"
+                              ],
+                              "children": [
+                                {
+                                  "id": "homeTrack",
+                                  "type": "VisualElement",
+                                  "classes": [
+                                    "fea-ft-stat-track",
+                                    "fea-ft-stat-track--home"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "fill",
+                                      "type": "VisualElement",
+                                      "classes": [
+                                        "fea-ft-stat-fill--home"
+                                      ],
+                                      "placeholderPercent": 0
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "awayTrack",
+                                  "type": "VisualElement",
+                                  "classes": [
+                                    "fea-ft-stat-track",
+                                    "fea-ft-stat-track--away"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "fill",
+                                      "type": "VisualElement",
+                                      "classes": [
+                                        "fea-ft-stat-fill--away"
+                                      ],
+                                      "placeholderPercent": 0
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "passAccuracy",
+                          "type": "VisualElement",
+                          "classes": [
+                            "fea-ft-stat-row"
+                          ],
+                          "metric": "passAccuracy",
+                          "children": [
+                            {
+                              "id": "values",
+                              "type": "VisualElement",
+                              "classes": [
+                                "fea-ft-stat-values"
+                              ],
+                              "children": [
+                                {
+                                  "id": "home",
+                                  "type": "Label",
+                                  "classes": [
+                                    "fea-ft-stat-value"
+                                  ],
+                                  "placeholder": "--%"
+                                },
+                                {
+                                  "id": "label",
+                                  "type": "Label",
+                                  "classes": [
+                                    "fea-ft-stat-label"
+                                  ],
+                                  "placeholder": "PASS ACCURACY"
+                                },
+                                {
+                                  "id": "away",
+                                  "type": "Label",
+                                  "classes": [
+                                    "fea-ft-stat-value",
+                                    "fea-ft-stat-value--away"
+                                  ],
+                                  "placeholder": "--%"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "bars",
+                              "type": "VisualElement",
+                              "classes": [
+                                "fea-ft-stat-bars"
+                              ],
+                              "children": [
+                                {
+                                  "id": "homeTrack",
+                                  "type": "VisualElement",
+                                  "classes": [
+                                    "fea-ft-stat-track",
+                                    "fea-ft-stat-track--home"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "fill",
+                                      "type": "VisualElement",
+                                      "classes": [
+                                        "fea-ft-stat-fill--home"
+                                      ],
+                                      "placeholderPercent": 0
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "awayTrack",
+                                  "type": "VisualElement",
+                                  "classes": [
+                                    "fea-ft-stat-track",
+                                    "fea-ft-stat-track--away"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "fill",
+                                      "type": "VisualElement",
+                                      "classes": [
+                                        "fea-ft-stat-fill--away"
+                                      ],
+                                      "placeholderPercent": 0
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "fouls",
+                          "type": "VisualElement",
+                          "classes": [
+                            "fea-ft-stat-row"
+                          ],
+                          "metric": "fouls",
+                          "children": [
+                            {
+                              "id": "values",
+                              "type": "VisualElement",
+                              "classes": [
+                                "fea-ft-stat-values"
+                              ],
+                              "children": [
+                                {
+                                  "id": "home",
+                                  "type": "Label",
+                                  "classes": [
+                                    "fea-ft-stat-value"
+                                  ],
+                                  "placeholder": "--"
+                                },
+                                {
+                                  "id": "label",
+                                  "type": "Label",
+                                  "classes": [
+                                    "fea-ft-stat-label"
+                                  ],
+                                  "placeholder": "FOULS"
+                                },
+                                {
+                                  "id": "away",
+                                  "type": "Label",
+                                  "classes": [
+                                    "fea-ft-stat-value",
+                                    "fea-ft-stat-value--away"
+                                  ],
+                                  "placeholder": "--"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "bars",
+                              "type": "VisualElement",
+                              "classes": [
+                                "fea-ft-stat-bars"
+                              ],
+                              "children": [
+                                {
+                                  "id": "homeTrack",
+                                  "type": "VisualElement",
+                                  "classes": [
+                                    "fea-ft-stat-track",
+                                    "fea-ft-stat-track--home"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "fill",
+                                      "type": "VisualElement",
+                                      "classes": [
+                                        "fea-ft-stat-fill--home"
+                                      ],
+                                      "placeholderPercent": 0
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "awayTrack",
+                                  "type": "VisualElement",
+                                  "classes": [
+                                    "fea-ft-stat-track",
+                                    "fea-ft-stat-track--away"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "fill",
+                                      "type": "VisualElement",
+                                      "classes": [
+                                        "fea-ft-stat-fill--away"
+                                      ],
+                                      "placeholderPercent": 0
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "cards",
+                          "type": "VisualElement",
+                          "classes": [
+                            "fea-ft-stat-row"
+                          ],
+                          "metric": "cards",
+                          "children": [
+                            {
+                              "id": "values",
+                              "type": "VisualElement",
+                              "classes": [
+                                "fea-ft-stat-values"
+                              ],
+                              "children": [
+                                {
+                                  "id": "home",
+                                  "type": "Label",
+                                  "classes": [
+                                    "fea-ft-stat-value"
+                                  ],
+                                  "placeholder": "--"
+                                },
+                                {
+                                  "id": "label",
+                                  "type": "Label",
+                                  "classes": [
+                                    "fea-ft-stat-label"
+                                  ],
+                                  "placeholder": "CARDS"
+                                },
+                                {
+                                  "id": "away",
+                                  "type": "Label",
+                                  "classes": [
+                                    "fea-ft-stat-value",
+                                    "fea-ft-stat-value--away"
+                                  ],
+                                  "placeholder": "--"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "bars",
+                              "type": "VisualElement",
+                              "classes": [
+                                "fea-ft-stat-bars"
+                              ],
+                              "children": [
+                                {
+                                  "id": "homeTrack",
+                                  "type": "VisualElement",
+                                  "classes": [
+                                    "fea-ft-stat-track",
+                                    "fea-ft-stat-track--home"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "fill",
+                                      "type": "VisualElement",
+                                      "classes": [
+                                        "fea-ft-stat-fill--home"
+                                      ],
+                                      "placeholderPercent": 0
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "awayTrack",
+                                  "type": "VisualElement",
+                                  "classes": [
+                                    "fea-ft-stat-track",
+                                    "fea-ft-stat-track--away"
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "fill",
+                                      "type": "VisualElement",
+                                      "classes": [
+                                        "fea-ft-stat-fill--away"
+                                      ],
+                                      "placeholderPercent": 0
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "standings",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-ft-card"
+                  ],
+                  "children": [
+                    {
+                      "id": "title",
+                      "type": "Label",
+                      "classes": [
+                        "fea-ft-card-title"
+                      ],
+                      "placeholder": "LEAGUE STANDINGS"
+                    },
+                    {
+                      "id": "table",
+                      "type": "VisualElement",
+                      "classes": [
+                        "fea-ft-standings"
+                      ],
+                      "repeat": {
+                        "count": 5,
+                        "binding": "external-hook-required"
+                      },
+                      "template": {
+                        "type": "VisualElement",
+                        "classes": [
+                          "fea-ft-standings-row"
+                        ],
+                        "activeClass": "fea-ft-standings-row--active",
+                        "children": [
+                          {
+                            "id": "position",
+                            "type": "Label",
+                            "classes": [
+                              "fea-ft-standings-position"
+                            ],
+                            "placeholder": "1"
+                          },
+                          {
+                            "id": "crest",
+                            "type": "Image",
+                            "classes": [
+                              "fea-ft-standings-crest"
+                            ]
+                          },
+                          {
+                            "id": "club",
+                            "type": "Label",
+                            "classes": [
+                              "fea-ft-standings-club"
+                            ],
+                            "placeholder": "CLUB"
+                          },
+                          {
+                            "id": "played",
+                            "type": "Label",
+                            "classes": [
+                              "fea-ft-standings-played"
+                            ],
+                            "placeholder": "--"
+                          },
+                          {
+                            "id": "points",
+                            "type": "Label",
+                            "classes": [
+                              "fea-ft-standings-points"
+                            ],
+                            "placeholder": "--"
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,483 @@
+/* Fea Skin 27 - Matchday Goal Detail Card & Broadcast HUD
+   Clean-room USS/layout skeleton. All selectors are isolated under .fea-md-*.
+   Live event binding is NON-FUNCTIONAL without an external runtime hook.
+   This sheet supplies layout, slots and club-driven tokens only. */
+
+:root {
+    /* Dark club surfaces inherit the deterministic active-profile button tokens. */
+    --fea-md-surface: var(--fea-btn-bg);
+    --fea-md-surface-raised: var(--fea-btn-bg-hover);
+    --fea-md-surface-muted: var(--fea-club-bg);
+    --fea-md-border: var(--fea-btn-border);
+    --fea-md-border-subtle: rgba(203, 213, 225, 0.22);
+    --fea-md-text: var(--fea-btn-text);
+    --fea-md-text-muted: #cbd5e1;
+    --fea-md-scrim: var(--fea-club-scrim-secondary);
+
+    /* External team renderers may map these hooks to home/away club palettes. */
+    --fea-md-team-primary: var(--fea-club-primary);
+    --fea-md-team-secondary: var(--fea-club-secondary);
+    --fea-md-badge-text: var(--fea-btn-text);
+
+    --fea-md-portrait-width: 294px;
+    --fea-md-portrait-height: 348px;
+    --fea-md-goal-crest-size: 56px;
+    --fea-md-score-strip-height: 64px;
+    --fea-md-table-row-height: 28px;
+}
+
+/* Goal detail card --------------------------------------------------------- */
+
+.fea-md-goal-card {
+    position: relative;
+    flex-direction: row;
+    flex-grow: 0;
+    flex-shrink: 0;
+    min-width: 660px;
+    max-width: 760px;
+    min-height: 396px;
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    background-color: var(--fea-md-surface);
+    border-width: 1px;
+    border-color: var(--fea-md-border-subtle);
+    border-left-width: 4px;
+    border-left-color: var(--fea-md-team-primary);
+    border-bottom-color: var(--fea-md-team-secondary);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.fea-md-goal-portrait {
+    position: relative;
+    width: var(--fea-md-portrait-width);
+    height: var(--fea-md-portrait-height);
+    min-width: var(--fea-md-portrait-width);
+    min-height: var(--fea-md-portrait-height);
+    max-width: var(--fea-md-portrait-width);
+    max-height: var(--fea-md-portrait-height);
+    margin-right: 20px;
+    flex-shrink: 0;
+    background-color: var(--fea-club-bg-dark);
+    border-width: 1px;
+    border-color: var(--fea-md-border);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.fea-md-goal-portrait-image {
+    width: 100%;
+    height: 100%;
+    min-width: 100%;
+    min-height: 100%;
+    flex-grow: 1;
+    flex-shrink: 0;
+    background-color: var(--fea-club-bg-dark);
+    -unity-background-scale-mode: scale-and-crop;
+    -unity-background-image-tint-color: rgba(255, 255, 255, 1);
+}
+
+.fea-md-goal-portrait-scrim {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 64px;
+    background-color: var(--fea-md-scrim);
+    border-top-width: 1px;
+    border-top-color: var(--fea-md-border-subtle);
+}
+
+.fea-md-goal-minute-badge {
+    position: absolute;
+    left: 12px;
+    top: 12px;
+    width: 64px;
+    height: 64px;
+    min-width: 64px;
+    min-height: 64px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background-color: var(--fea-md-surface-muted);
+    border-width: 2px;
+    border-color: var(--fea-md-team-primary);
+    border-bottom-color: var(--fea-md-team-secondary);
+    border-radius: 8px;
+}
+
+.fea-md-goal-minute {
+    color: var(--fea-md-badge-text);
+    font-size: 23px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+}
+
+.fea-md-goal-event {
+    margin-top: 1px;
+    color: var(--fea-md-badge-text);
+    font-size: 10px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+}
+
+.fea-md-goal-content {
+    flex-direction: column;
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    background-color: rgba(0, 0, 0, 0);
+    overflow: hidden;
+}
+
+.fea-md-goal-header {
+    flex-direction: row;
+    align-items: center;
+    min-height: 64px;
+    padding-bottom: 10px;
+    border-bottom-width: 1px;
+    border-bottom-color: var(--fea-md-border-subtle);
+}
+
+.fea-md-goal-heading {
+    flex-direction: column;
+    justify-content: center;
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    margin-right: 12px;
+}
+
+.fea-md-goal-kicker {
+    padding-left: 6px;
+    border-left-width: 2px;
+    border-left-color: var(--fea-md-team-primary);
+    color: var(--fea-md-text-muted);
+    font-size: 11px;
+    -unity-font-style: bold;
+    white-space: nowrap;
+}
+
+.fea-md-goal-club-name {
+    margin-top: 3px;
+    color: var(--fea-md-text);
+    font-size: 16px;
+    -unity-font-style: bold;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.fea-md-goal-crest {
+    width: var(--fea-md-goal-crest-size);
+    height: var(--fea-md-goal-crest-size);
+    min-width: var(--fea-md-goal-crest-size);
+    min-height: var(--fea-md-goal-crest-size);
+    max-width: var(--fea-md-goal-crest-size);
+    max-height: var(--fea-md-goal-crest-size);
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background-color: var(--fea-md-surface-raised);
+    border-width: 1px;
+    border-color: var(--fea-md-border);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.fea-md-goal-crest-image {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    min-height: 48px;
+    flex-shrink: 0;
+    -unity-background-scale-mode: scale-to-fit;
+    -unity-background-image-tint-color: rgba(255, 255, 255, 1);
+}
+
+.fea-md-goal-body {
+    flex-direction: column;
+    justify-content: center;
+    flex-grow: 1;
+    min-width: 0;
+    padding-top: 18px;
+    padding-bottom: 14px;
+}
+
+.fea-md-goal-scorer-label,
+.fea-md-goal-assist-label {
+    color: var(--fea-md-text-muted);
+    font-size: 11px;
+    -unity-font-style: bold;
+    white-space: nowrap;
+}
+
+.fea-md-goal-scorer {
+    min-height: 40px;
+    margin-top: 3px;
+    color: var(--fea-md-text);
+    font-size: 28px;
+    -unity-font-style: bold;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.fea-md-goal-assist-row {
+    flex-direction: row;
+    align-items: center;
+    min-width: 0;
+    min-height: 28px;
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top-width: 1px;
+    border-top-color: var(--fea-md-border-subtle);
+}
+
+.fea-md-goal-assist-label {
+    margin-right: 8px;
+    flex-shrink: 0;
+}
+
+.fea-md-goal-assist {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    color: var(--fea-md-text);
+    font-size: 15px;
+    -unity-font-style: bold;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.fea-md-goal-team-tint {
+    flex-direction: row;
+    height: 4px;
+    min-height: 4px;
+    max-height: 4px;
+    flex-shrink: 0;
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.fea-md-goal-team-primary,
+.fea-md-score-team-primary {
+    flex-grow: 2;
+    background-color: var(--fea-md-team-primary);
+}
+
+.fea-md-goal-team-secondary,
+.fea-md-score-team-secondary {
+    flex-grow: 1;
+    background-color: var(--fea-md-team-secondary);
+}
+
+/* Top broadcast score strip ---------------------------------------------- */
+
+.fea-md-broadcast-score-strip {
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    height: var(--fea-md-score-strip-height);
+    min-height: var(--fea-md-score-strip-height);
+    max-height: var(--fea-md-score-strip-height);
+    padding-left: 12px;
+    padding-right: 12px;
+    background-color: var(--fea-md-surface);
+    border-width: 1px;
+    border-color: var(--fea-md-border-subtle);
+    border-top-width: 2px;
+    border-top-color: var(--fea-md-team-primary);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.fea-md-score-competition {
+    width: 180px;
+    min-width: 180px;
+    max-width: 180px;
+    margin-right: 16px;
+    color: var(--fea-md-text-muted);
+    font-size: 12px;
+    -unity-font-style: bold;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.fea-md-score-team {
+    flex-direction: row;
+    align-items: center;
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+}
+
+.fea-md-score-team--away {
+    justify-content: flex-end;
+    margin-left: 12px;
+}
+
+.fea-md-score-team-crest {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    min-height: 36px;
+    margin-right: 9px;
+    flex-shrink: 0;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.fea-md-score-team--away .fea-md-score-team-crest {
+    margin-left: 9px;
+    margin-right: 0;
+}
+
+.fea-md-score-team-name {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    color: var(--fea-md-text);
+    font-size: 16px;
+    -unity-font-style: bold;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.fea-md-score-team--away .fea-md-score-team-name {
+    -unity-text-align: middle-right;
+}
+
+.fea-md-score-value {
+    width: 44px;
+    height: 40px;
+    min-width: 44px;
+    min-height: 40px;
+    margin-left: 8px;
+    margin-right: 8px;
+    flex-shrink: 0;
+    background-color: var(--fea-md-surface-raised);
+    border-width: 1px;
+    border-color: var(--fea-md-border);
+    border-radius: 6px;
+    color: var(--fea-md-text);
+    font-size: 24px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}
+
+.fea-md-score-clock {
+    min-width: 58px;
+    margin-left: 8px;
+    padding-left: 8px;
+    padding-right: 8px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    background-color: var(--fea-md-surface-raised);
+    border-width: 1px;
+    border-color: var(--fea-md-team-primary);
+    border-radius: 5px;
+    color: var(--fea-md-badge-text);
+    font-size: 13px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+}
+
+/* Compact live-table strip ------------------------------------------------ */
+
+.fea-md-live-table-strip {
+    flex-direction: column;
+    width: 420px;
+    min-width: 420px;
+    max-width: 420px;
+    background-color: var(--fea-md-surface);
+    border-width: 1px;
+    border-color: var(--fea-md-border-subtle);
+    border-top-width: 2px;
+    border-top-color: var(--fea-md-team-secondary);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.fea-md-live-table-header {
+    flex-direction: row;
+    align-items: center;
+    min-height: 32px;
+    padding-left: 10px;
+    padding-right: 10px;
+    background-color: var(--fea-md-surface-raised);
+    color: var(--fea-md-text);
+    font-size: 12px;
+    -unity-font-style: bold;
+}
+
+.fea-md-live-table-row {
+    flex-direction: row;
+    align-items: center;
+    height: var(--fea-md-table-row-height);
+    min-height: var(--fea-md-table-row-height);
+    max-height: var(--fea-md-table-row-height);
+    padding-left: 8px;
+    padding-right: 8px;
+    border-top-width: 1px;
+    border-top-color: var(--fea-md-border-subtle);
+    color: var(--fea-md-text-muted);
+    font-size: 12px;
+}
+
+.fea-md-live-table-row--active {
+    background-color: var(--fea-club-primary-a16);
+    border-left-width: 2px;
+    border-left-color: var(--fea-md-team-primary);
+    color: var(--fea-md-text);
+}
+
+.fea-md-live-table-position {
+    width: 28px;
+    min-width: 28px;
+    flex-shrink: 0;
+    -unity-text-align: middle-center;
+}
+
+.fea-md-live-table-crest {
+    width: 20px;
+    height: 20px;
+    min-width: 20px;
+    min-height: 20px;
+    margin-right: 8px;
+    flex-shrink: 0;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.fea-md-live-table-club {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.fea-md-live-table-played {
+    width: 36px;
+    min-width: 36px;
+    flex-shrink: 0;
+    -unity-text-align: middle-right;
+}
+
+.fea-md-live-table-points {
+    width: 42px;
+    min-width: 42px;
+    flex-shrink: 0;
+    color: var(--fea-md-text);
+    -unity-font-style: bold;
+    -unity-text-align: middle-right;
+}

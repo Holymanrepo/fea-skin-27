@@ -1,0 +1,28 @@
+[UnityEngine.UIElements.UXML] name='None' id=-795257943 classes='' rid=1000
+  [SI.UI.ComponentElement] name='None' id=1796252690 classes='base-template-grow' rid=1001
+    [SI.Bindable.BindingExpectComponent] name='None' id=-1428338268 classes='' rid=1002
+    [SI.Bindable.BindingVariablesComponent] name='None' id=1345494733 classes='' rid=1003
+    [FM.UI.SIDelayEvent] name='None' id=-175639562 classes='' rid=1004
+      [SI.Bindable.SIStyleSetter] name='None' id=626301187 classes='' rid=1006
+        [SI.Bindable.BindingRemapper] name='None' id=-92892359 classes='' rid=1010
+          [SI.Bindable.SIAspectRatioFitter] name='None' id=1961747096 classes='base-template-grow' rid=1012
+            [SI.Bindable.SIAnimation] name='None' id=-1799715040 classes='' rid=1014
+              [SI.Bindable.SIAnimation] name='None' id=1507623121 classes='' rid=1016
+                [SI.Bindable.SIImage] name='None' id=-1001140309 classes='row-direction-always-normal prematch-lineup-premier-league' rid=1018
+                  [SI.Bindable.SIImage] name='None' id=-736070738 classes='' rid=1020
+                  [UnityEngine.UIElements.VisualElement] name='None' id=2037762263 classes='row-direction-always-normal' rid=1021
+                    [UnityEngine.UIElements.VisualElement] name='None' id=-739436756 classes='' rid=1026
+                    [FM.UI.FMTacticsPanel] name='None' id=2034396245 classes='team-lineup-epl-tactics' rid=1027
+                    [UnityEngine.UIElements.VisualElement] name='None' id=513261950 classes='' rid=1028
+                  [UnityEngine.UIElements.VisualElement] name='None' id=248192379 classes='row-direction-always-normal' rid=1022
+                    [UnityEngine.UIElements.VisualElement] name='None' id=-23609228 classes='' rid=1030
+                    [UnityEngine.UIElements.VisualElement] name='None' id=-1544743523 classes='' rid=1031
+                      [TemplateAsset] name='None' id=-563846424 classes='' rid=1041
+                    [UnityEngine.UIElements.VisualElement] name='None' id=-292044817 classes='' rid=1032
+                  [UnityEngine.UIElements.VisualElement] name='None' id=1232455496 classes='row-direction-always-normal' rid=1023
+                    [UnityEngine.UIElements.VisualElement] name='None' id=1944917006 classes='' rid=1034
+                    [UnityEngine.UIElements.VisualElement] name='None' id=423782711 classes='padding-right-global-padding-huge' rid=1035
+                      [SI.Bindable.SIStyleSetter] name='None' id=-1906024369 classes='' rid=1045
+                        [SI.Bindable.SIText] name='None' id=-1461998448 classes='fm-club-secondary-color white content-ellipsis margin-left-global-gap-huge' rid=1048
+                        [SI.Bindable.BindingSetter] name='None' id=1311834553 classes='' rid=1049
+                          [SI.Bindable.StreamedObjectList] name='None' id=-1286408116 classes='' rid=1052

@@ -1,0 +1,677 @@
+/* Fea Skin 27 - Pre-Match Briefing & Tactical Telemetry
+   Clean-room USS/layout skeleton. All component selectors use .fea-pm-*.
+   Live telemetry and AI-prediction bindings are NON-FUNCTIONAL without an
+   external runtime hook. This module provides frames, slots and tokens only. */
+
+:root {
+    --fea-pm-surface: var(--fea-btn-bg);
+    --fea-pm-surface-raised: var(--fea-btn-bg-hover);
+    --fea-pm-surface-muted: var(--fea-club-bg);
+    --fea-pm-border: var(--fea-btn-border);
+    --fea-pm-border-subtle: rgba(203, 213, 225, 0.22);
+    --fea-pm-text: var(--fea-btn-text);
+    --fea-pm-text-muted: #cbd5e1;
+    --fea-pm-team-primary: var(--fea-club-primary);
+    --fea-pm-team-secondary: var(--fea-club-secondary);
+    --fea-pm-pitch: #102a24;
+    --fea-pm-pitch-line: rgba(203, 213, 225, 0.34);
+    --fea-pm-radar-size: 220px;
+}
+
+.fea-pm-shell {
+    flex-direction: row;
+    width: 100%;
+    min-height: 720px;
+    padding: 12px;
+    background-color: var(--fea-pm-surface-muted);
+}
+
+.fea-pm-left-column,
+.fea-pm-right-column {
+    flex-direction: column;
+    width: 300px;
+    min-width: 300px;
+    max-width: 300px;
+    flex-shrink: 0;
+}
+
+.fea-pm-left-column {
+    margin-right: 12px;
+}
+
+.fea-pm-right-column {
+    margin-left: 12px;
+}
+
+.fea-pm-center-column {
+    flex-direction: column;
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 520px;
+}
+
+.fea-pm-card {
+    flex-direction: column;
+    margin-bottom: 10px;
+    padding: 12px;
+    background-color: var(--fea-pm-surface);
+    border-width: 1px;
+    border-color: var(--fea-pm-border-subtle);
+    border-top-color: var(--fea-pm-team-primary);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.fea-pm-card-title {
+    margin-bottom: 10px;
+    color: var(--fea-pm-text);
+    font-size: 13px;
+    -unity-font-style: bold;
+    white-space: nowrap;
+}
+
+.fea-pm-caption {
+    color: var(--fea-pm-text-muted);
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.fea-pm-value {
+    color: var(--fea-pm-text);
+    font-size: 13px;
+    -unity-font-style: bold;
+    white-space: nowrap;
+}
+
+/* Win probability --------------------------------------------------------- */
+
+.fea-pm-probability-values {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.fea-pm-probability-value {
+    color: var(--fea-pm-text);
+    font-size: 15px;
+    -unity-font-style: bold;
+}
+
+.fea-pm-probability-track {
+    flex-direction: row;
+    height: 10px;
+    min-height: 10px;
+    max-height: 10px;
+    margin-bottom: 8px;
+    background-color: var(--fea-pm-surface-raised);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.fea-pm-probability-home {
+    flex-grow: 45;
+    background-color: var(--fea-pm-team-primary);
+}
+
+.fea-pm-probability-draw {
+    flex-grow: 25;
+    background-color: var(--fea-pm-surface-raised);
+}
+
+.fea-pm-probability-away {
+    flex-grow: 30;
+    background-color: var(--fea-pm-team-secondary);
+}
+
+/* Weather and surface telemetry ------------------------------------------ */
+
+.fea-pm-weather-strip {
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-left: -4px;
+    margin-right: -4px;
+}
+
+.fea-pm-weather-cell {
+    flex-direction: column;
+    width: 50%;
+    min-height: 48px;
+    padding: 8px;
+    justify-content: center;
+}
+
+.fea-pm-weather-icon {
+    width: 22px;
+    height: 22px;
+    min-width: 22px;
+    min-height: 22px;
+    margin-bottom: 4px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+/* Opposition summary ------------------------------------------------------ */
+
+.fea-pm-opposition-formation {
+    margin-bottom: 6px;
+    color: var(--fea-pm-text);
+    font-size: 24px;
+    -unity-font-style: bold;
+}
+
+.fea-pm-opposition-summary {
+    min-height: 64px;
+    margin-top: 8px;
+    color: var(--fea-pm-text-muted);
+    font-size: 12px;
+    white-space: normal;
+}
+
+.fea-pm-opposition-tag-row {
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-top: 8px;
+}
+
+.fea-pm-opposition-tag {
+    margin-right: 6px;
+    margin-bottom: 6px;
+    padding-left: 7px;
+    padding-right: 7px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    background-color: var(--fea-pm-surface-raised);
+    border-left-width: 2px;
+    border-left-color: var(--fea-pm-team-secondary);
+    border-radius: 4px;
+    color: var(--fea-pm-text);
+    font-size: 11px;
+}
+
+/* Readiness and pressing radar ------------------------------------------- */
+
+.fea-pm-radar-frame {
+    position: relative;
+    width: var(--fea-pm-radar-size);
+    height: var(--fea-pm-radar-size);
+    min-width: var(--fea-pm-radar-size);
+    min-height: var(--fea-pm-radar-size);
+    max-width: var(--fea-pm-radar-size);
+    max-height: var(--fea-pm-radar-size);
+    align-self: center;
+    margin-top: 4px;
+    margin-bottom: 10px;
+    background-color: var(--fea-pm-surface-muted);
+    border-width: 1px;
+    border-color: var(--fea-pm-pitch-line);
+    border-radius: 110px;
+    overflow: hidden;
+}
+
+.fea-pm-radar-ring {
+    position: absolute;
+    left: 36px;
+    top: 36px;
+    width: 148px;
+    height: 148px;
+    border-width: 1px;
+    border-color: var(--fea-pm-border-subtle);
+    border-radius: 74px;
+}
+
+.fea-pm-radar-axis {
+    position: absolute;
+    left: 109px;
+    top: 12px;
+    width: 1px;
+    height: 196px;
+    background-color: var(--fea-pm-border-subtle);
+}
+
+.fea-pm-radar-axis--horizontal {
+    left: 12px;
+    top: 109px;
+    width: 196px;
+    height: 1px;
+}
+
+.fea-pm-radar-shape {
+    position: absolute;
+    left: 50px;
+    top: 44px;
+    width: 120px;
+    height: 132px;
+    background-color: var(--fea-club-primary-a16);
+    border-width: 2px;
+    border-color: var(--fea-pm-team-primary);
+    border-radius: 48px;
+}
+
+.fea-pm-radar-point {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    min-width: 8px;
+    min-height: 8px;
+    background-color: var(--fea-pm-team-secondary);
+    border-radius: 4px;
+}
+
+.fea-pm-radar-legend {
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 6px;
+}
+
+/* Tactical pitch ---------------------------------------------------------- */
+
+.fea-pm-pitch-card {
+    padding: 14px;
+    background-color: var(--fea-pm-surface);
+    border-width: 1px;
+    border-color: var(--fea-pm-border-subtle);
+    border-top-width: 2px;
+    border-top-color: var(--fea-pm-team-primary);
+    border-radius: 8px;
+}
+
+.fea-pm-pitch-header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 32px;
+    margin-bottom: 10px;
+}
+
+.fea-pm-pitch-title {
+    color: var(--fea-pm-text);
+    font-size: 15px;
+    -unity-font-style: bold;
+}
+
+.fea-pm-pitch-formation {
+    padding-left: 8px;
+    padding-right: 8px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    background-color: var(--fea-pm-surface-raised);
+    border-width: 1px;
+    border-color: var(--fea-pm-border);
+    border-radius: 4px;
+    color: var(--fea-pm-text);
+    font-size: 12px;
+    -unity-font-style: bold;
+}
+
+.fea-pm-pitch-canvas {
+    position: relative;
+    width: 100%;
+    height: 590px;
+    min-height: 590px;
+    max-height: 590px;
+    background-color: var(--fea-pm-pitch);
+    border-width: 2px;
+    border-color: var(--fea-pm-pitch-line);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.fea-pm-pitch-halfway {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 294px;
+    height: 1px;
+    background-color: var(--fea-pm-pitch-line);
+}
+
+.fea-pm-pitch-circle {
+    position: absolute;
+    left: 50%;
+    top: 245px;
+    width: 100px;
+    height: 100px;
+    margin-left: -50px;
+    border-width: 1px;
+    border-color: var(--fea-pm-pitch-line);
+    border-radius: 50px;
+}
+
+.fea-pm-pitch-box {
+    position: absolute;
+    left: 25%;
+    top: 0;
+    width: 50%;
+    height: 88px;
+    border-width: 1px;
+    border-color: var(--fea-pm-pitch-line);
+}
+
+.fea-pm-pitch-box--bottom {
+    top: 502px;
+}
+
+.fea-pm-pitch-role-badge {
+    position: absolute;
+    min-width: 52px;
+    height: 26px;
+    min-height: 26px;
+    padding-left: 7px;
+    padding-right: 7px;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--fea-pm-surface-raised);
+    border-width: 1px;
+    border-color: var(--fea-pm-team-primary);
+    border-radius: 5px;
+    color: var(--fea-pm-text);
+    font-size: 11px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}
+
+.fea-pm-overload-zone {
+    position: absolute;
+    width: 32%;
+    height: 120px;
+    background-color: var(--fea-club-primary-a16);
+    border-width: 1px;
+    border-color: var(--fea-pm-team-primary);
+    border-radius: 8px;
+}
+
+.fea-pm-trigger-zone {
+    position: absolute;
+    width: 28%;
+    height: 96px;
+    background-color: var(--fea-highlight-danger);
+    border-width: 1px;
+    border-color: var(--fea-pm-team-secondary);
+    border-radius: 8px;
+}
+
+.fea-pm-passing-lane {
+    position: absolute;
+    width: 120px;
+    height: 2px;
+    min-height: 2px;
+    background-color: var(--fea-pm-team-secondary);
+    transform-origin: left center;
+}
+
+.fea-pm-passing-lane-arrow {
+    position: absolute;
+    right: 0;
+    top: -3px;
+    width: 8px;
+    height: 8px;
+    background-color: var(--fea-pm-team-secondary);
+    border-radius: 4px;
+}
+
+.fea-pm-defensive-line {
+    position: absolute;
+    left: 8%;
+    right: 8%;
+    height: 2px;
+    min-height: 2px;
+    background-color: var(--fea-pm-team-primary);
+}
+
+.fea-pm-zone-label {
+    position: absolute;
+    left: 6px;
+    top: 6px;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    background-color: var(--fea-pm-surface);
+    border-radius: 3px;
+    color: var(--fea-pm-text);
+    font-size: 10px;
+    -unity-font-style: bold;
+}
+
+/* Role list and instructions --------------------------------------------- */
+
+.fea-pm-role-list,
+.fea-pm-instruction-list {
+    flex-direction: column;
+}
+
+.fea-pm-role-row {
+    flex-direction: row;
+    align-items: center;
+    min-height: 34px;
+    border-top-width: 1px;
+    border-top-color: var(--fea-pm-border-subtle);
+}
+
+.fea-pm-role-badge {
+    width: 48px;
+    min-width: 48px;
+    margin-right: 8px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    background-color: var(--fea-pm-surface-raised);
+    border-left-width: 2px;
+    border-left-color: var(--fea-pm-team-primary);
+    border-radius: 4px;
+    color: var(--fea-pm-text);
+    font-size: 10px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}
+
+.fea-pm-role-player {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    color: var(--fea-pm-text);
+    font-size: 12px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.fea-pm-role-duty {
+    width: 62px;
+    min-width: 62px;
+    color: var(--fea-pm-text-muted);
+    font-size: 10px;
+    -unity-text-align: middle-right;
+}
+
+.fea-pm-instruction-row {
+    flex-direction: row;
+    align-items: center;
+    min-height: 32px;
+    border-top-width: 1px;
+    border-top-color: var(--fea-pm-border-subtle);
+}
+
+.fea-pm-instruction-marker {
+    width: 5px;
+    height: 16px;
+    min-width: 5px;
+    margin-right: 8px;
+    background-color: var(--fea-pm-team-secondary);
+    border-radius: 2px;
+}
+
+.fea-pm-instruction-text {
+    flex-grow: 1;
+    color: var(--fea-pm-text);
+    font-size: 12px;
+    white-space: normal;
+}
+
+/* Expected match-flow chart ---------------------------------------------- */
+
+.fea-pm-flow-chart {
+    position: relative;
+    width: 100%;
+    height: 180px;
+    min-height: 180px;
+    max-height: 180px;
+    background-color: var(--fea-pm-surface-muted);
+    border-width: 1px;
+    border-color: var(--fea-pm-border-subtle);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.fea-pm-flow-grid {
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background-color: var(--fea-pm-border-subtle);
+}
+
+.fea-pm-flow-momentum {
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    height: 2px;
+    background-color: var(--fea-pm-team-primary);
+}
+
+.fea-pm-flow-event {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    min-width: 8px;
+    min-height: 8px;
+    background-color: var(--fea-pm-team-secondary);
+    border-radius: 4px;
+}
+
+.fea-pm-flow-axis {
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 6px;
+}
+
+
+/* Visual defect overrides (v0.3.5-draft) ---------------------------------- */
+/* Team News / pre-match center lineup card: replace the native white
+   .me-team-sheet-body-licensed surface with deterministic dark club tokens. */
+.me-team-sheet-licensed-default {
+    background-color: var(--fea-pm-surface);
+    border-color: var(--fea-pm-border);
+}
+
+.me-team-sheet-licensed-default .me-team-sheet-body-licensed {
+    background-color: var(--fea-pm-surface);
+    border-color: var(--fea-pm-border-subtle);
+}
+
+.me-team-sheet-licensed-default .text-neutral-black {
+    color: var(--fea-pm-text);
+}
+
+
+/* ============================================================================
+   FEA-owned scoped pre-match lineup overrides (clean room)
+   Mapped to --fea-pm-* tokens. No ASF classes/bundles.
+   Hide form row, align Set For row & subs list, dark FEA surface.
+   ============================================================================ */
+
+/* Hide form row (team-lineup-sitv-form) */
+.team-lineup-sitv-form,
+.team-lineup-sitv-form-text {
+    display: none;
+}
+
+/* Set For row alignment */
+.team-lineup-sitv-contents {
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    padding: 0;
+    margin: 0;
+    background-color: var(--fea-pm-surface-muted);
+}
+
+.team-lineup-sitv-header,
+.team-lineup-sitv-header-text,
+.team-lineup-sitv-header-subtext {
+    color: var(--fea-pm-text);
+    margin: 0;
+    padding: 0 8px;
+}
+
+/* Subs list alignment */
+.team-lineup-sitv-subs-container,
+.team-lineup-sitv-subs-list {
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    padding: 0 8px;
+    margin: 0;
+    background-color: var(--fea-pm-surface);
+}
+
+.team-lineup-sitv-subs-title {
+    color: var(--fea-pm-text-muted);
+    font-size: 11px;
+    -unity-font-style: bold;
+    margin: 4px 0 2px 0;
+    padding: 0;
+}
+
+.team-lineup-sitv-sub-item-body,
+.team-lineup-sitv-sub-item-name,
+.team-lineup-sitv-sub-item-number {
+    color: var(--fea-pm-text);
+    margin: 0;
+    padding: 2px 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Dark FEA surface instead of TNT image (no background-image) */
+.prematch-lineup-premier-league,
+.prematch-lineup-bundesliga,
+.prematch-lineup-champions-league,
+.prematch-lineup-default {
+    background-color: var(--fea-pm-surface-muted);
+    background-image: none;
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+/* Pitch tactics container dark surface */
+.team-lineup-epl-tactics,
+.team-lineup-sitv-pitchplacement {
+    background-color: var(--fea-pm-surface);
+    border-color: var(--fea-pm-border-subtle);
+}
+
+
+/* ============================================================================
+   Pre-match lineup polish (clean room) - contrast + breathing room
+   ============================================================================ */
+
+/* Sub-item numbers (12-17) readable against dark panel */
+.team-lineup-sitv-sub-item-number {
+    color: var(--fea-pm-text);
+    font-size: 14px;
+    -unity-font-style: bold;
+    margin: 0 4px 0 0;
+    padding: 0;
+    white-space: nowrap;
+}
+
+.team-lineup-sitv-subs-list .team-lineup-sitv-sub-item-number {
+    color: var(--fea-pm-text);
+}
+
+/* Captain badge / portrait top breathing room */
+.team-lineup-sitv-item-player-picture,
+.team-lineup-sitv-item-captain-container,
+.team-lineup-sitv-item-captain-image-phone {
+    margin-top: 4px;
+}

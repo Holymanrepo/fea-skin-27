@@ -17,11 +17,11 @@ if (Test-Path $work) { Remove-Item $work -Recurse -Force }
 New-Item -ItemType Directory -Force -Path $work | Out-Null
 
 Push-Location $work
-& gh release download $Tag --repo $Repo --pattern '*.zip'
+& gh release download $Tag --repo $Repo
 Pop-Location
 
 $lines = @()
-Get-ChildItem $work -Filter '*.zip' | Sort-Object Name | ForEach-Object {
+Get-ChildItem $work -File | Where-Object { $_.Name -ne 'SHA256SUMS.txt' } | Sort-Object Name | ForEach-Object {
     $hash = (Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
     $lines += "$hash  $($_.Name)"
 }

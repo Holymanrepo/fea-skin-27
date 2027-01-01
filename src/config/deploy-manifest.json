@@ -36,6 +36,13 @@
       "target": "{{userDataRoot}}\\graphics\\cities",
       "mode": "tree",
       "addedBySkin": true
+    },
+    {
+      "id": "gta-skin",
+      "source": "dist\\gta-skin-0.1.0",
+      "target": "{{userDataRoot}}\\graphics\\gta-skin",
+      "mode": "tree",
+      "addedBySkin": true
     }
   ]
 }

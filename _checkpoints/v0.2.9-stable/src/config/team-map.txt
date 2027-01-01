@@ -1,0 +1,2 @@
+# Fea Skin 27 - takim/stadyum/sehir eslemesi
+# team_uid|team_name|stadium_id|city_id

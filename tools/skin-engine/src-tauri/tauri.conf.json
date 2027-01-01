@@ -2,7 +2,7 @@
   "$schema": "https://schema.tauri.app/config/2",
   "productName": "FEA-27 Companion",
   "mainBinaryName": "fea-companion",
-  "version": "0.3.5",
+  "version": "0.3.6",
   "identifier": "com.feaskin.companion",
   "build": {
     "beforeDevCommand": "npm run dev",
@@ -47,7 +47,7 @@
       "icons/icon.ico"
     ],
     "resources": {
-      "../../../dist/fea-companion-payload-0.3.5/": "payload/"
+      "../../../dist/fea-companion-payload-0.3.6/": "payload/"
     },
     "windows": {
       "webviewInstallMode": { "type": "downloadBootstrapper" },

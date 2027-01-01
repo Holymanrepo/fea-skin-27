@@ -1,34 +1,34 @@
-slug,name,category,league,clubId,stadiumId,aliases,heroAsset,bgDark,bg,surfaceDark,surface,surfaceRaised,surfaceLight,surfaceHover,primary,secondary,onPrimary
-ankara-keciorengucu,Ankara Keciorengucu,club,trendyol-1-lig,,,,assets/clubs/ankara-keciorengucu.jpg,#1a0a0a,#2a1010,#3a1818,#4a2020,#5a2828,#6a3030,#7a3838,#dc2626,#f8fafc,#0a0505
-antalyaspor,Antalyaspor,club,trendyol-1-lig,,,,assets/clubs/antalyaspor.jpg,#0a1a0a,#102a10,#183a18,#204a20,#285a28,#306a30,#387a38,#e11d48,#f8fafc,#050a05
-bandirmaspor,Bandirmaspor,club,trendyol-1-lig,,,,assets/clubs/bandirmaspor.jpg,#0a0a1a,#10102a,#18183a,#20204a,#28285a,#30306a,#38387a,#dc2626,#f8fafc,#05050a
-batman-petrolspor,Batman Petrolspor,club,trendyol-1-lig,,,,assets/clubs/batman-petrolspor.jpg,#1a1a04,#2a2a07,#3a3a0c,#4a4a12,#5a5a18,#6a6a21,#7a7a2b,#eab308,#1a1a04,#0a0a02
-bodrum-fk,Bodrum FK,club,trendyol-1-lig,,,,assets/clubs/bodrum-fk.jpg,#04121a,#071c2b,#0c2636,#12304a,#183a59,#21426b,#2b5480,#0ea5e9,#f8fafc,#02090d
-boluspor,Boluspor,club,trendyol-1-lig,,,,assets/clubs/boluspor.jpg,#1a0a0a,#2a1010,#3a1818,#4a2020,#5a2828,#6a3030,#7a3838,#dc2626,#f8fafc,#0a0505
-bursaspor,Bursaspor,club,trendyol-1-lig,,,,assets/clubs/bursaspor.jpg,#041a0a,#072a10,#0c3a18,#124a20,#185a28,#216a30,#2b7a38,#22c55e,#f8fafc,#020d05
-esenler-erokspor,Esenler Erokspor,club,trendyol-1-lig,,,,assets/clubs/esenler-erokspor.jpg,#04101a,#07182b,#0c2436,#122e4a,#183a59,#21426b,#2b5480,#2563eb,#f8fafc,#02080d
-fatih-karagumruk,Fatih Karagumruk,club,trendyol-1-lig,,,,assets/clubs/fatih-karagumruk.jpg,#1a0a0a,#2a1010,#3a1818,#4a2020,#5a2828,#6a3030,#7a3838,#dc2626,#1a1a1a,#0a0505
-igdir-fk,Igdir FK,club,trendyol-1-lig,,,,assets/clubs/igdir-fk.jpg,#04121a,#071c2b,#0c2636,#12304a,#183a59,#21426b,#2b5480,#0ea5e9,#f8fafc,#02090d
-istanbulspor,Istanbulspor,club,trendyol-1-lig,,,,assets/clubs/istanbulspor.jpg,#1a1a04,#2a2a07,#3a3a0c,#4a4a12,#5a5a18,#6a6a21,#7a7a2b,#eab308,#1a1a04,#0a0a02
-kayserispor,Kayserispor,club,trendyol-1-lig,,,,assets/clubs/kayserispor.jpg,#1a0a04,#2a1007,#3a180c,#4a2012,#5a2818,#6a3021,#7a382b,#eab308,#dc2626,#0a0502
-manisa-fk,Manisa FK,club,trendyol-1-lig,,,,assets/clubs/manisa-fk.jpg,#1a0a0a,#2a1010,#3a1818,#4a2020,#5a2828,#6a3030,#7a3838,#dc2626,#f8fafc,#0a0505
-mardin-1969-spor,Mardin 1969 Spor,club,trendyol-1-lig,,,,assets/clubs/mardin-1969-spor.jpg,#1a0a0a,#2a1010,#3a1818,#4a2020,#5a2828,#6a3030,#7a3838,#dc2626,#f8fafc,#0a0505
-muglaspor,Muglaspor,club,trendyol-1-lig,,,,assets/clubs/muglaspor.jpg,#041a0a,#072a10,#0c3a18,#124a20,#185a28,#216a30,#2b7a38,#22c55e,#f8fafc,#020d05
-pendikspor,Pendikspor,club,trendyol-1-lig,,,,assets/clubs/pendikspor.jpg,#04101a,#07182b,#0c2436,#122e4a,#183a59,#21426b,#2b5480,#2563eb,#f8fafc,#02080d
-sariyer,Sariyer,club,trendyol-1-lig,,,,assets/clubs/sariyer.jpg,#1a1a04,#2a2a07,#3a3a0c,#4a4a12,#5a5a18,#6a6a21,#7a7a2b,#eab308,#1a1a04,#0a0a02
-sivasspor,Sivasspor,club,trendyol-1-lig,,,,assets/clubs/sivasspor.jpg,#1a0a0a,#2a1010,#3a1818,#4a2020,#5a2828,#6a3030,#7a3838,#dc2626,#f8fafc,#0a0505
-umraniyespor,Umraniyespor,club,trendyol-1-lig,,,,assets/clubs/umraniyespor.jpg,#04101a,#07182b,#0c2436,#122e4a,#183a59,#21426b,#2b5480,#2563eb,#f8fafc,#02080d
-vanspor-fk,Vanspor FK,club,trendyol-1-lig,,,,assets/clubs/vanspor-fk.jpg,#1a0a0a,#2a1010,#3a1818,#4a2020,#5a2828,#6a3030,#7a3838,#dc2626,#f8fafc,#0a0505
-millwall,Millwall,club,championship,,,,assets/clubs/millwall.jpg,#04101a,#07182b,#0c2436,#122e4a,#183a59,#21426b,#2b5480,#2563eb,#f8fafc,#02080d
-norwich-city,Norwich City,club,championship,,,,assets/clubs/norwich-city.jpg,#1a1a04,#2a2a07,#3a3a0c,#4a4a12,#5a5a18,#6a6a21,#7a7a2b,#eab308,#22c55e,#0a0a02
-portsmouth,Portsmouth,club,championship,,,,assets/clubs/portsmouth.jpg,#04101a,#07182b,#0c2436,#122e4a,#183a59,#21426b,#2b5480,#2563eb,#f8fafc,#02080d
-preston-north-end,Preston North End,club,championship,,,,assets/clubs/preston-north-end.jpg,#0a0a1a,#10102a,#18183a,#20204a,#28285a,#30306a,#38387a,#2563eb,#f8fafc,#05050a
-qpr,QPR,club,championship,,,,assets/clubs/qpr.jpg,#04101a,#07182b,#0c2436,#122e4a,#183a59,#21426b,#2b5480,#2563eb,#f8fafc,#02080d
-sheffield-united,Sheffield United,club,championship,,,,assets/clubs/sheffield-united.jpg,#1a0a0a,#2a1010,#3a1818,#4a2020,#5a2828,#6a3030,#7a3838,#dc2626,#f8fafc,#0a0505
-southampton,Southampton,club,championship,,,,assets/clubs/southampton.jpg,#1a0a0a,#2a1010,#3a1818,#4a2020,#5a2828,#6a3030,#7a3838,#dc2626,#f8fafc,#0a0505
-stoke-city,Stoke City,club,championship,,,,assets/clubs/stoke-city.jpg,#1a0a0a,#2a1010,#3a1818,#4a2020,#5a2828,#6a3030,#7a3838,#dc2626,#f8fafc,#0a0505
-swansea-city,Swansea City,club,championship,,,,assets/clubs/swansea-city.jpg,#f8fafc,#e2e8f0,#cbd5e1,#94a3b8,#64748b,#475569,#334155,#f8fafc,#0f172a,#0f172a
-watford,Watford,club,championship,,,,assets/clubs/watford.jpg,#1a1a04,#2a2a07,#3a3a0c,#4a4a12,#5a5a18,#6a6a21,#7a7a2b,#eab308,#1a1a04,#0a0a02
-west-bromwich,West Bromwich,club,championship,,,,assets/clubs/west-bromwich.jpg,#04101a,#07182b,#0c2436,#122e4a,#183a59,#21426b,#2b5480,#2563eb,#f8fafc,#02080d
-wolves,Wolves,club,championship,,,,assets/clubs/wolves.jpg,#1a1004,#2a1807,#3a200c,#4a2812,#5a3018,#6a3821,#7a402b,#f97316,#1a1004,#0a0802
-wrexham,Wrexham,club,championship,,,,assets/clubs/wrexham.jpg,#1a0a0a,#2a1010,#3a1818,#4a2020,#5a2828,#6a3030,#7a3838,#dc2626,#f8fafc,#0a0505
+slug,name,league,clubId,stadiumId,primary,secondary,bg
+ankara-keciorengucu,Ankara Keçiörengücü,trendyol-1-lig,454840,130401,#c084fc,#f8fafc,#160a29
+antalyaspor,Antalyaspor,trendyol-1-lig,1865,70081852,#ef4444,#f8fafc,#21080c
+bandirmaspor,Bandırmaspor,trendyol-1-lig,130304,453171,#fb7185,#f8fafc,#210912
+batman-petrolspor,Batman Petrolspor,trendyol-1-lig,130375,70099989,#ef4444,#f8fafc,#1f090c
+bodrum-fk,Bodrum FK,trendyol-1-lig,70016859,70087383,#22c55e,#f8fafc,#071a0e
+boluspor,Boluspor,trendyol-1-lig,130354,130400,#ef4444,#f8fafc,#20080c
+bursaspor,Bursaspor,trendyol-1-lig,1867,70061165,#22c55e,#ffffff,#071c0f
+esenler-erokspor,Esenler Erokspor,trendyol-1-lig,70095984,70087057,#facc15,#22c55e,#0a1c0d
+fatih-karagumruk,Fatih Karagümrük,trendyol-1-lig,458631,450553,#ef4444,#f4f4f5,#15080b
+igdir-fk,Iğdır FK,trendyol-1-lig,70108557,462445,#10b981,#f8fafc,#071b11
+istanbulspor,İstanbulspor,trendyol-1-lig,1874,70087408,#facc15,#f8fafc,#131108
+kayserispor,Kayserispor,trendyol-1-lig,1875,70014610,#facc15,#ef4444,#210a08
+manisa-fk,Manisa FK,trendyol-1-lig,70042969,462452,#f8fafc,#94a3b8,#0d0f14
+mardin-1969-spor,Mardin 1969 Spor,trendyol-1-lig,70108691,70064114,#ef4444,#38bdf8,#160a22
+muglaspor,Muğlaspor,trendyol-1-lig,456063,465793,#22c55e,#ffffff,#071b0e
+pendikspor,Pendikspor,trendyol-1-lig,130362,130407,#ef4444,#ffffff,#21090d
+sariyer,Sarıyer,trendyol-1-lig,1301254,1301255,#f8fafc,#38bdf8,#081229
+sivasspor,Sivasspor,trendyol-1-lig,130382,70080939,#ef4444,#ffffff,#21080c
+umraniyespor,Ümraniyespor,trendyol-1-lig,453567,70042938,#ef4444,#f8fafc,#20080c
+vanspor-fk,Vanspor FK,trendyol-1-lig,1881,1301250,#ef4444,#f4f4f5,#14080a
+millwall,Millwall,championship,686,686,#60a5fa,#ffffff,#071126
+norwich-city,Norwich City,championship,691,691,#facc15,#22c55e,#091c0f
+portsmouth,Portsmouth,championship,699,699,#3b82f6,#facc15,#07122b
+preston-north-end,Preston North End,championship,700,700,#f8fafc,#60a5fa,#091124
+qpr,QPR,championship,701,701,#38bdf8,#ffffff,#07142b
+sheffield-united,Sheffield United,championship,708,708,#ef4444,#f8fafc,#1f080c
+southampton,Southampton,championship,713,5102453,#ef4444,#ffffff,#21080d
+stoke-city,Stoke City,championship,721,100076,#ef4444,#f8fafc,#20090d
+swansea-city,Swansea City,championship,724,4000723,#f8fafc,#d4af37,#0c1017
+watford,Watford,championship,732,732,#facc15,#ef4444,#180a0a
+west-bromwich,West Bromwich Albion,championship,734,734,#f8fafc,#60a5fa,#081024
+wolves,Wolves,championship,740,740,#fdb913,#f8fafc,#171006
+wrexham,Wrexham,championship,741,741,#ef4444,#22c55e,#20080b

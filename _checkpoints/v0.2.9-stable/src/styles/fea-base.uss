@@ -1,0 +1,14 @@
+/* Fea Skin 27 - ortak taban
+   Kural 1: .person-picture-circle-frame ve
+   .thumbnails-alt-person-picture #hasImage > #Person
+   yalnizca bu dosyada tanimlidir. */
+
+.person-picture-circle-frame {
+    overflow: hidden;
+    border-radius: 50%;
+}
+
+.thumbnails-alt-person-picture #hasImage > #Person {
+    overflow: hidden;
+    border-radius: var(--fea-radius-m);
+}

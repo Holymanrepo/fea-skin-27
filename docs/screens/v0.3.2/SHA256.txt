@@ -1,0 +1,3 @@
+7ac4a80500cef4f65fd1a2f9900405af40c014a75ccbaf91ee0be9897aea2eb0 *01-companion-profiles.png
+002773c3b5ce1eb5c064a660b91e9baf7814d84a4c46c24afd894db221770a25 *02-companion-leagues.png
+99c1d28766e173bfbb951d67fc95f6ed8dbd0cf846c15fdbe15eb62c13901771 *03-fm27-load-game-fixed.png

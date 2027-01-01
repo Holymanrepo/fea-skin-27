@@ -22,6 +22,12 @@
     "modules/obsidian-attributes-tables.uss",
     "modules/fea-dynamics-bento.uss",
     "modules/save-load-dialog.uss",
-    "fea-menu-neon.uss"
+    "fea-menu-neon.uss",
+    "modules/match-goal-cleanwhite.uss",
+    "modules/matchday-goal-detail.uss",
+    "modules/prematch-tactical-telemetry.uss",
+    "modules/postmatch-dressing-room.uss",
+    "modules/fea-scoreboard.uss",
+    "modules/match-scoreboard.uss"
   ]
 }

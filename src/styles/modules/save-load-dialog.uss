@@ -1,23 +1,745 @@
-/* Fea Skin 27 - Kayit/Yukleme Modal Genisletme (USS-only, 35 VTA/5 bundle korunur) */
-/* Tum kurallar .report-states-card-states-fm-menu_load-game kokune sinirlidir. */
+/* Fea Skin 27 - Kayit/Yukleme Modal Okunakligi & Isleniyor (ProcessingCard) Dinamik Tema Yamasi */
+/* Clean-Room USS-only: 35 VTA / 5 bundle, 93 profil ve stadium-city.uss guard korunur. */
 
-.report-states-card-states-fm-menu_load-game .layout-block-base-container-compact {
+/* ==========================================================================
+   0. EKSIK VANILYA TOKEN KOPRUSU (fea-theme.uss deterministik hash bozulmadan)
+   ========================================================================== */
+:root {
+    --layout-modules-tiles-title-color: var(--fea-club-primary);
+    --layout-modules-tiles-heading: var(--fea-club-primary);
+    --layout-modules-tiles-interaction-border-color: var(--fea-club-primary-a16);
+    --brand-theme-primary-08: var(--fea-club-primary-a16);
+    --brand-theme-primary-16: var(--fea-club-primary-a16);
+    --colours-brand-primary-08: var(--fea-club-primary-a16);
+    --colours-brand-foundation-horizon-base: var(--fea-club-primary);
+    --colours-brand-foundation-horizon-base-20: var(--fea-club-primary-a16);
+    --colours-brand-foundation-horizon-base-8: var(--fea-club-primary-a16);
+    --colours-brand-tints-horizon-alpha-8: var(--fea-club-primary-a16);
+    --colours-brand-tints-horizon-alpha-20: var(--fea-club-primary-a16);
+    --colours-brand-tints-horizon-alpha-30: var(--fea-club-primary-a16);
+    --colours-brand-tints-twilight-120: var(--fea-club-secondary);
+    --calendar-surface-present: var(--fea-club-primary-a16);
+    --calendar-surface-future: rgba(22, 31, 48, 0.82);
+    --calendar-surface-past: rgba(11, 16, 26, 0.58);
+    --midnight-alpha-65: rgba(7, 11, 19, 0.74);
+    --midnight-alpha-80: rgba(7, 11, 19, 0.84);
+}
+
+/* ==========================================================================
+   1. KAYITLI OYUN YUKLE / KAYDET MODALI (LoadGameBody, SaveGameBody, Landscape)
+   ========================================================================== */
+#FigmaBaseCardNoGridTemplate,
+#FigmaBaseCardNoGridTemplate .layout-card-default-default,
+#FigmaBaseCardNoGridTemplate .figma-base-card-template-inner-frame {
+    min-width: 1000px;
+    max-width: 1280px;
+    overflow: hidden;
+}
+
+.report-states-card-states-fm-menu_load-game,
+#frame-states-fm-menu_load-game.report-states-card-states-fm-menu_load-game {
+    width: 1060px;
+    min-width: 980px;
+    max-width: 1240px;
+    min-height: 560px;
+    overflow: hidden;
+}
+
+.report-states-card-states-fm-menu_load-game .layout-block-base-container-compact,
+.report-states-card-states-fm-menu_load-game > #Frame.border-all-12px,
+.report-states-card-states-fm-menu_load-game > #Frame.border-radius-global-border-large {
     width: 100%;
-    min-width: 960px;
+    min-width: 940px;
     max-width: 1220px;
-    background-color: var(--fea-club-surface-panel);
+    background-color: rgba(15, 22, 35, 0.94);
     border-width: 1px;
     border-color: var(--fea-glass-border);
+    border-top-width: 2px;
+    border-top-color: var(--fea-club-primary);
     border-radius: var(--fea-radius-card);
+    min-height: 0;
+    flex-shrink: 1;
+    overflow: hidden;
 }
 
-.report-states-card-states-fm-menu_load-game .layout-block-base-container-compact > .row-direction-normal > .margin-right-global-gap-large.height-100-percent {
-    min-width: 440px;
-    flex-basis: 48%;
+/* Satir: modal govdesi icindeki satirlar modal icinde kalir, cocuklar daralabilir.
+   Not: Alt bar satirlari (.row-direction-normal) bu kapsamin DISINDA tutulur; aksi halde
+   alt bardaki sol/sag gruplar %100 genisleyip butonlar kliplenir. */
+.report-states-card-states-fm-menu_load-game .border-all-12px .row-direction-normal,
+.report-states-card-states-fm-menu_load-game .layout-block-base-container-compact .row-direction-normal {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    overflow: hidden;
 }
 
-.report-states-card-states-fm-menu_load-game .row-direction-normal > #HasSave {
+/* Sol kayit listesi: okunabilir pay (%60), orta bosluk daraltilir */
+.report-states-card-states-fm-menu_load-game .row-direction-normal > .margin-right-global-gap-large.height-100-percent,
+.report-states-card-states-fm-menu_load-game #Frame.row-direction-normal > #Frame.margin-right-global-gap-large {
     flex-grow: 1;
-    flex-basis: 0;
-    min-width: 360px;
+    flex-shrink: 1;
+    flex-basis: 60%;
+    min-width: 520px;
+    max-width: 100%;
+    margin-right: 8px;
+    overflow: hidden;
+}
+
+/* Orta ayirici: gereksiz buyuk bosluk payini azalt */
+.report-states-card-states-fm-menu_load-game .row-direction-normal > .margin-right-global-gap-large {
+    margin-right: 8px;
+}
+
+/* Sag kayit ozeti (#HasSave): modal icinde kalir, kaydirilabilir */
+.report-states-card-states-fm-menu_load-game .row-direction-normal > #HasSave,
+.report-states-card-states-fm-menu_load-game #HasSave {
+    width: auto;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 34%;
+    min-width: 300px;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+.report-states-card-states-fm-menu_load-game #HasSave > *,
+.report-states-card-states-fm-menu_load-game #FileSummaryDetails,
+.report-states-card-states-fm-menu_load-game #FileSummaryContainer,
+.report-states-card-states-fm-menu_load-game #FileNameContainer {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+/* Sol liste ic zinciri: tab ve tablo kapsayicilari sutunu tam doldurur */
+.report-states-card-states-fm-menu_load-game #reports-focus-header-tabs-3-unpacked,
+.report-states-card-states-fm-menu_load-game #reports-focus-header-tabs,
+.report-states-card-states-fm-menu_load-game #content-1,
+.report-states-card-states-fm-menu_load-game #ShowLimitedOrDefaultTablesSwitch,
+.report-states-card-states-fm-menu_load-game #PhoneOrNonPhoneSwitch,
+.report-states-card-states-fm-menu_load-game #TabButtons,
+.report-states-card-states-fm-menu_load-game #local-cloud-load-files-fm-menu,
+.report-states-card-states-fm-menu_load-game #local-cloud-save-files-fm-menu {
+    width: 100%;
+    min-width: 0;
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+/* FM27 / FM26 / FM24 sekmeleri sifira cokmesin */
+.report-states-card-states-fm-menu_load-game #TabButtons > * {
+    min-width: 56px;
+    flex-shrink: 0;
+}
+
+#local-cloud-load-files-fm-menu,
+#local-cloud-save-files-fm-menu,
+#load-browse-files-fm-menu,
+#save-browse-files-fm-menu,
+.report-states-card-states-fm-menu_load-game #NonPhoneTable,
+.report-states-card-states-fm-menu_load-game #StreamedTable,
+.report-states-card-states-fm-menu_load-game #LimitedTable {
+    width: 100%;
+    min-width: 0;
+    flex-grow: 1;
+}
+
+/* Sol liste tablolari: isim ve tarih sutunlari sifira cokmesin */
+#local-cloud-load-files-fm-menu #NonPhoneTable,
+#local-cloud-load-files-fm-menu #StreamedTable,
+#local-cloud-load-files-fm-menu #LimitedTable,
+#local-cloud-save-files-fm-menu #NonPhoneTable,
+#local-cloud-save-files-fm-menu #StreamedTable,
+#local-cloud-save-files-fm-menu #LimitedTable {
+    min-width: 420px;
+}
+
+/* Sag panel metinleri: uzun kayit adi/tur/tarih/lig ellipsis ile modal icinde kalir */
+.report-states-card-states-fm-menu_load-game #HasSave .sitext,
+.report-states-card-states-fm-menu_load-game #HasSave Label,
+.report-states-card-states-fm-menu_load-game #FileSummaryDetails .sitext,
+.report-states-card-states-fm-menu_load-game #FileSummaryDetails Label,
+.report-states-card-states-fm-menu_load-game #FileSummaryDetails .body-md-strong,
+.report-states-card-states-fm-menu_load-game #FileSummaryDetails .heading-xl,
+.report-states-card-states-fm-menu_load-game #FileNameContainer .sitext,
+.report-states-card-states-fm-menu_load-game #FileNameContainer Label,
+.report-states-card-states-fm-menu_load-game #SaveName,
+.report-states-card-states-fm-menu_load-game #GameTypeLabel,
+.report-states-card-states-fm-menu_load-game #SaveDateLabel,
+.report-states-card-states-fm-menu_load-game #LeaguesLabel {
+    min-width: 0;
+    max-width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    -unity-text-align: middle-left;
+}
+/* Sol liste satirlari: uzun kayit adi/tarih tek satir + ellipsis */
+.report-states-card-states-fm-menu_load-game #NonPhoneTable .sitext,
+.report-states-card-states-fm-menu_load-game #StreamedTable .sitext,
+.report-states-card-states-fm-menu_load-game #LimitedTable .sitext,
+.report-states-card-states-fm-menu_load-game #NonPhoneTable Label,
+.report-states-card-states-fm-menu_load-game #StreamedTable Label {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    -unity-text-align: middle-left;
+    color: var(--fea-fg-0);
+}
+
+/* ==========================================================================
+   1B. SAG ONIZLEME PANELI (LoadGameDetailsFloatingBlock - ayri ModalDialog katmani)
+   UXML: global bundle 3683343276374423280; sinif koku .notifications--notifications-modal-dialog-default-default
+   ========================================================================== */
+#LoadGameDetailsFloatingBlock,
+#LoadGameDetailsFloatingBlock .notifications--notifications-modal-dialog-default-default {
+    max-width: 100%;
+    overflow: hidden;
+}
+
+#LoadGameDetailsFloatingBlock {
+    max-width: 420px;
+    min-width: 0;
+    width: 100%;
+    margin-right: 16px;
+    overflow: hidden;
+}
+
+#LoadGameDetailsFloatingBlock .notifications--notifications-modal-dialog-default-default {
+    width: 100%;
+    max-width: 420px;
+    min-width: 0;
+    overflow: hidden;
+}
+
+#LoadGameDetailsFloatingBlock .row-direction-normal,
+#LoadGameDetailsFloatingBlock .align-items-start,
+#LoadGameDetailsFloatingBlock .align-items-end,
+#NationsStreamedTable,
+#ManagersStreamedTable {
+    min-width: 0;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+#LoadGameDetailsFloatingBlock .heading-xl,
+#LoadGameDetailsFloatingBlock .body-md,
+#LoadGameDetailsFloatingBlock .body-md-strong,
+#NationsStreamedTable .sitext,
+#NationsStreamedTable Label,
+#ManagersStreamedTable .sitext,
+#ManagersStreamedTable Label {
+    min-width: 0;
+    max-width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.report-states-card-states-fm-menu_load-game #NonPhoneTable .global-text-secondary,
+.report-states-card-states-fm-menu_load-game #StreamedTable .global-text-secondary,
+.report-states-card-states-fm-menu_load-game #LimitedTable .global-text-secondary,
+.report-states-card-states-fm-menu_load-game #available-space-text,
+.report-states-card-states-fm-menu_load-game #total-space-text,
+.report-states-card-states-fm-menu_load-game #FileSummaryDetails .global-text-secondary {
+    color: var(--fea-tier-slate);
+}
+
+.report-states-card-states-fm-menu_load-game #FileSummaryDetails .body-md-strong,
+.report-states-card-states-fm-menu_load-game #FileSummaryDetails .heading-xl {
+    color: var(--fea-fg-0);
+}
+
+/* Sekme ve alt bar aksiyon chipleri / buton kontrasti */
+.report-states-card-states-fm-menu_load-game #TabButtons .navigation-tab-default-default--active-true {
+    border-bottom-width: 2px;
+    border-bottom-color: var(--fea-club-primary);
+    color: var(--fea-fg-0);
+}
+
+.report-states-card-states-fm-menu_load-game #LoadGameBottomBar .buttons-button-primary-default,
+.report-states-card-states-fm-menu_load-game #SaveGameBottomBar .buttons-button-primary-default,
+.notifications-modal-dialog-actions-default-type-confirm .buttons-button-primary-default {
+    background-color: var(--fea-btn-bg);
+    border-width: 1px;
+    border-color: var(--fea-btn-border);
+    color: var(--fea-btn-text);
+}
+
+.report-states-card-states-fm-menu_load-game #LoadGameBottomBar .buttons-button-primary-default:hover,
+.report-states-card-states-fm-menu_load-game #SaveGameBottomBar .buttons-button-primary-default:hover,
+.notifications-modal-dialog-actions-default-type-confirm .buttons-button-primary-default:hover {
+    background-color: var(--fea-btn-bg-hover);
+    border-color: var(--fea-btn-border-hover);
+}
+
+.report-states-card-states-fm-menu_load-game #LoadGameBottomBar .buttons-button-primary-default .sitext,
+.report-states-card-states-fm-menu_load-game #SaveGameBottomBar .buttons-button-primary-default .sitext,
+.notifications-modal-dialog-actions-default-type-confirm .buttons-button-primary-default .sitext {
+    color: var(--fea-btn-text);
+    -unity-font-style: bold;
+}
+
+.report-states-card-states-fm-menu_load-game #LoadGameBottomBar .buttons-button-secondary-default,
+.report-states-card-states-fm-menu_load-game #SaveGameBottomBar .buttons-button-secondary-default,
+.report-states-card-states-fm-menu_load-game #BrowseFilesSearchAndTypeElement .buttons-dropdown-icon-base-default {
+    background-color: rgba(24, 34, 52, 0.88);
+    border-width: 1px;
+    border-color: var(--fea-glass-border);
+    color: var(--fea-fg-0);
+}
+
+/* Alt bar: her zaman gorunur kalir (kayit listesi yerine 56px ayirir), butonlar kirpilmaz */
+.report-states-card-states-fm-menu_load-game #LoadGameBottomBar,
+.report-states-card-states-fm-menu_load-game #SaveGameBottomBar {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    min-height: 56px;
+    flex-shrink: 0;
+    flex-wrap: nowrap;
+    overflow: visible;
+}
+
+/* Alt bar ic gruplari (Sil/Kaydet gruplari) otomatik genislikte kalir */
+.report-states-card-states-fm-menu_load-game #LoadGameBottomBar > *,
+.report-states-card-states-fm-menu_load-game #SaveGameBottomBar > * {
+    width: auto;
+    min-width: 0;
+    max-width: 100%;
+    flex-shrink: 1;
+    overflow: visible;
+}
+
+/* Kayit listesi kapsayicilari alt bara yer birakmak icin daralabilir */
+.report-states-card-states-fm-menu_load-game #local-cloud-load-files-fm-menu,
+.report-states-card-states-fm-menu_load-game #local-cloud-save-files-fm-menu,
+.report-states-card-states-fm-menu_load-game #load-browse-files-fm-menu,
+.report-states-card-states-fm-menu_load-game #save-browse-files-fm-menu,
+.report-states-card-states-fm-menu_load-game #NonPhoneTable,
+.report-states-card-states-fm-menu_load-game #StreamedTable,
+.report-states-card-states-fm-menu_load-game #LimitedTable {
+    min-height: 0;
+    flex-shrink: 1;
+}
+
+.report-states-card-states-fm-menu_load-game #LoadGameBottomBar .buttons-button-primary-default,
+.report-states-card-states-fm-menu_load-game #LoadGameBottomBar .buttons-button-secondary-default,
+.report-states-card-states-fm-menu_load-game #SaveGameBottomBar .buttons-button-primary-default,
+.report-states-card-states-fm-menu_load-game #SaveGameBottomBar .buttons-button-secondary-default {
+    flex-shrink: 0;
+    min-width: 96px;
+    max-width: 100%;
+    overflow: visible;
+}
+
+.report-states-card-states-fm-menu_load-game #LoadGameBottomBar .buttons-button-primary-default,
+.report-states-card-states-fm-menu_load-game #SaveGameBottomBar .buttons-button-primary-default {
+    min-width: 120px;
+}
+
+.report-states-card-states-fm-menu_load-game #LoadGameBottomBar .sitext,
+.report-states-card-states-fm-menu_load-game #SaveGameBottomBar .sitext {
+    min-width: 0;
+    max-width: 100%;
+    overflow: visible;
+    text-overflow: clip;
+}
+
+/* ==========================================================================
+   2. ARKA PLAN STADYUM DOKU GECISI & TAM EKRAN POPUP SCRIM KATMANI
+   ========================================================================== */
+#intro-panel,
+.startScreen_background_texuture,
+.modal-sheet-background,
+.panel-fade #Background.modal-sheet-background,
+#fullscreen-center.panel-fade,
+BindingRoot.panel-fade > .row-direction-normal {
+    background-repeat: no-repeat;
+    background-position-x: center;
+    background-position-y: center;
+    -unity-background-scale-mode: scale-and-crop;
+    border-width: 0;
+}
+
+/* GameWorld koku: koyu-bordo (#300d15) tint ezilmesini kaldir, yumusak stadyum doku gecisi ver */
+#GameWorldBackground {
+    background-color: #0b111c;
+    background-repeat: no-repeat;
+    background-position-x: center;
+    background-position-y: center;
+    -unity-background-scale-mode: scale-and-crop;
+    -unity-background-image-tint-color: rgba(196, 208, 226, 0.44);
+    border-width: 0;
+}
+
+.modal-sheet-background > .menu-tile-background,
+.rectangle-925 {
+    background-color: rgba(0, 0, 0, 0);
+    background-image: none;
+    border-width: 0;
+    opacity: 0;
+}
+
+/* Tam ekran popup / ProcessingCard dis karartma scrim'i (ProcessingCard kapsayicisi) */
+.sicard-container-large,
+.sipopup-container,
+.sipopup-container.sipopup-container--dimmed {
+    background-color: rgba(7, 12, 20, 0.74);
+}
+
+/* ==========================================================================
+   3. ISLENIYOR MODALI (ProcessingCard -> #ElementBindingRoot -> #FigmaBaseCardTemplate-99)
+   ========================================================================== */
+/* Sabit koyu-kirmizi/bordo (--layout-surfaces-modules-modal) kabugu koyu arduvaz-cam + kulup vurgusuna cevir */
+#ElementBindingRoot #FigmaBaseCardTemplate-99 .figma-base-card-modal-surface.figma-base-card-template-inner-frame,
+#ElementBindingRoot #FigmaBaseCardTemplate-99 .figma-base-card-modal-surface .figma-base-card-template-inner-frame,
+#FigmaBaseCardTemplate-99 .figma-base-card-modal-surface.figma-base-card-template-inner-frame,
+#FigmaBaseCardTemplate-99 .figma-base-card-modal-surface .figma-base-card-template-inner-frame,
+#FigmaBaseCardTemplate-99 .figma-base-card-template-inner-frame,
+#FigmaBaseCardTemplate-99 .card-template-inner-frame {
+    background-color: rgba(14, 20, 32, 0.94);
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.14);
+    border-top-width: 2px;
+    border-top-color: var(--fea-club-primary);
+    border-radius: 14px;
+}
+
+#FigmaBaseCardTemplate-99 .layout-card-default-default {
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+}
+
+#FigmaBaseCardTemplate-99 #Border.surfaces-card-block-border {
+    border-width: 0;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+#FigmaBaseCardTemplate-99 #reports-header-navigation-default-type-card-header,
+#FigmaBaseCardTemplate-99 #CardTitleBar {
+    border-bottom-width: 1px;
+    border-bottom-color: rgba(255, 255, 255, 0.10);
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+#FigmaBaseCardTemplate-99 #CardTitleBar #StaticTitle,
+#FigmaBaseCardTemplate-99 #TitleHeader .sitext {
+    color: #f8fafc;
+    -unity-font-style: bold;
+}
+
+/* --------------------------------------------------------------------------
+   3A. SOL KART: CAR 6 KAS + Sonraki Mac + Gelen Mesajlar (PortalIncomingMessagesTile)
+   -------------------------------------------------------------------------- */
+#FigmaBaseCardTemplate-99 #MainFrame.siblock-border,
+#MainFrame.siblock-border {
+    background-color: rgba(19, 27, 42, 0.90);
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+}
+
+#ProcessingHeader,
+#MainFrame .processingpanelheader,
+#MainFrame .processingpanelheader.sigradient,
+.processingpanelheader,
+.processingpanelheader.sigradient {
+    background-color: var(--fea-club-primary-a16);
+    --start-colour: var(--fea-club-primary);
+    --end-colour: var(--fea-club-secondary);
+    border-bottom-width: 1px;
+    border-bottom-color: var(--fea-club-primary);
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+
+#ProcessingHeader #CurrentDateLabel,
+#ProcessingHeader #TitleText {
+    color: #ffffff;
+    -unity-font-style: bold;
+}
+
+#NextMatchStaticLabel,
+#PortalMessagesTitleBar #TitleText,
+#PortalMessagesTitleBar .tifo-h,
+#ReturnDateText {
+    color: var(--fea-club-primary);
+    -unity-font-style: bold;
+}
+
+#MainFrame #NextMatch {
+    padding-top: 4px;
+    padding-bottom: 8px;
+    margin-bottom: 6px;
+    border-bottom-width: 1px;
+    border-bottom-color: rgba(255, 255, 255, 0.08);
+}
+
+/* NewsItemPortalIncomingMessagesWidget satir okunakligi ve vurgu seridi */
+.messages---processing .portal-messages-item-default-style-unread-property-1-message-property-2-default {
+    background-color: rgba(0, 0, 0, 0);
+    padding-top: 4px;
+    padding-bottom: 4px;
+    border-bottom-width: 1px;
+    border-bottom-color: rgba(255, 255, 255, 0.06);
+}
+
+.messages---processing .messages-priority-gradient,
+.messages---processing .messages-optional-gradient,
+.messages---processing .speakto-induction-gradient {
+    --start-colour: var(--fea-club-primary);
+    --end-colour: rgba(0, 0, 0, 0);
+}
+
+.messages---processing .sitext,
+.messages---processing #Headline,
+#NextOpponentName,
+#CompName {
+    color: #f1f5f9;
+}
+
+#NextMatchLocationLabel,
+.messages---processing #TimeSent,
+.messages---processing #MessageSender,
+.messages---processing .global-text-secondary {
+    color: #cbd5e1;
+}
+
+/* --------------------------------------------------------------------------
+   3B. SAG UST KART: SON DAKIKA (PortalNewsTimedTile_8x4 / NewsItemPortalWidget_Large)
+   -------------------------------------------------------------------------- */
+#FigmaBaseCardTemplate-99 #BindingExpect_PortalNewsTimedTile_8x4 #tile-wide-8x4,
+#BindingExpect_PortalNewsTimedTile_8x4 #tile-wide-8x4.tile-content {
+    background-color: rgba(18, 26, 40, 0.90);
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+}
+
+#BindingExpect_PortalNewsTimedTile_8x4 #NewsItemWidget,
+#BindingExpect_PortalNewsTimedTile_8x4 #NewsItemWidget.greyed-out-background,
+#BindingExpect_PortalNewsTimedTile_8x4 #NewsItemWidget.pane-container {
+    background-color: rgba(15, 22, 35, 0.94);
+    border-width: 1.5px;
+    border-color: var(--fea-club-primary);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* C# tarafindan baglanan kati bordo/kulup SIGradient katmanini yumusat */
+#NewsDynamicBckground #CompSIGradient_LeftToRight,
+#NewsDynamicBckground #ClubSIGradient_LeftToRight,
+#NewsDynamicBckground #NationSIGradient_LeftToRight {
+    opacity: 0.26;
+}
+
+#NewsDynamicBckground #DynamicBackgroundImage_None,
+#NewsDynamicBckground #DynamicBackgroundImage_Comp,
+#NewsDynamicBckground #DynamicBackgroundImage_Club,
+#NewsDynamicBckground #DynamicBackgroundImage_Nation {
+    opacity: 0.44;
+}
+
+/* SON DAKIKA rozeti (BreakingNewsIndicator) dinamik kulup birincil/ikincil gecisi */
+#BreakingNewsIndicator SIGradient,
+#BindingExpect_TrendingIndicator SIGradient {
+    --start-colour: var(--fea-club-primary);
+    --end-colour: var(--fea-club-secondary);
+    background-color: var(--fea-club-primary);
+    border-radius: 5px;
+}
+
+#BreakingNewsIndicator #Border {
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
+
+#BreakingNewsIndicator #Text,
+#BindingExpect_TrendingIndicator #Text {
+    color: var(--fea-club-on-primary);
+    -unity-font-style: bold;
+}
+
+#NewsItemWidget #newsHeadlineText {
+    color: #ffffff;
+    -unity-font-style: bold;
+}
+
+#NewsItemWidget #newsBodyText {
+    color: #dbe4ef;
+}
+
+#BindingExpect_PortalNewsTimedTile_8x4 .structure-tier-list {
+    background-color: rgba(20, 28, 43, 0.72);
+    border-radius: 8px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-left: 4px;
+    padding-right: 4px;
+}
+
+/* --------------------------------------------------------------------------
+   3C. ALT KART: 2030 TAKVIMI (CalendarTile_8x4 / CalendarWeek_tile8x4 / CalendarDay_tile8x4)
+   -------------------------------------------------------------------------- */
+#FigmaBaseCardTemplate-99 #Calendar,
+#FigmaBaseCardTemplate-99 #Calendar #tile-wide-8x4,
+#FigmaBaseCardTemplate-99 #tile-wide-8x4.tile-content {
+    background-color: rgba(18, 26, 40, 0.90);
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+}
+
+#FigmaBaseCardTemplate-99 .sitile__title,
+#FigmaBaseCardTemplate-99 .sitile__title .sitext,
+#FigmaBaseCardTemplate-99 .tile-title-color {
+    color: #f8fafc;
+    -unity-font-style: bold;
+}
+
+#FigmaBaseCardTemplate-99 #DayNames {
+    padding-top: 4px;
+    padding-bottom: 6px;
+    padding-left: 4px;
+    padding-right: 4px;
+    margin-bottom: 4px;
+    border-bottom-width: 1px;
+    border-bottom-color: rgba(255, 255, 255, 0.08);
+}
+
+#FigmaBaseCardTemplate-99 #DayNames .sitext,
+#DayNames #Mon,
+#DayNames #Tue,
+#DayNames #Wed,
+#DayNames #Thur,
+#DayNames #Fri,
+#DayNames #Sat,
+#DayNames #Sun {
+    color: #cbd5e1;
+    -unity-font-style: bold;
+    padding-left: 8px;
+}
+
+.calendar---processing,
+.calendar---processing.calendar-days {
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+    padding-top: 2px;
+    padding-bottom: 6px;
+    padding-left: 2px;
+    padding-right: 2px;
+}
+
+#WeekDays {
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+/* Takvim gun hucreleri (CalendarDay_tileHero -> CalendarDay_tile8x4 .calendar-tile8x4): ferah aralik & kontrast */
+.calendar---processing .calendar-tile8x4,
+#WeekDays .calendar-tile8x4,
+#WeekDays #CalendarDayBindingExpect.calendar-tile8x4 {
+    margin-left: 4px;
+    margin-right: 4px;
+    padding-top: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    padding-right: 0;
+    min-height: 82px;
+    background-color: rgba(24, 34, 52, 0.84);
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.11);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.calendar---processing .calendar-tile8x4 .calendar-day-future,
+#WeekDays .calendar-tile8x4 .calendar-day-future {
+    flex-grow: 1;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.calendar---processing .calendar-tile8x4 .calendar-day-passed,
+#WeekDays .calendar-tile8x4 .calendar-day-passed {
+    flex-grow: 1;
+    background-color: rgba(10, 15, 24, 0.56);
+    opacity: 0.78;
+}
+
+/* Aktif / Vurgulu Gun (CAR 6 — .calendar-day-current / .calendar-day-highlighted) */
+.calendar---processing .calendar-tile8x4 .calendar-day-current,
+.calendar---processing .calendar-tile8x4 .calendar-day-highlighted,
+#WeekDays .calendar-tile8x4 .calendar-day-current,
+#WeekDays .calendar-tile8x4 .calendar-day-highlighted {
+    flex-grow: 1;
+    background-color: var(--fea-club-primary-a16);
+    border-width: 1.5px;
+    border-color: var(--fea-club-primary);
+    border-radius: 7px;
+}
+
+.calendar-tile8x4 #Header.calendar-day-header,
+.calendar---processing .calendar-tile8x4 .calendar-day-header {
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 8px;
+    padding-right: 8px;
+    min-height: 24px;
+    align-items: center;
+}
+
+.calendar-tile8x4 .calendar-day-current .calendar-header-gradient,
+.calendar---processing .calendar-day-current .calendar-header-gradient {
+    --start-colour: var(--fea-club-primary);
+    --end-colour: var(--fea-club-secondary);
+}
+
+.calendar-tile8x4 .calendar-day-header-text,
+.calendar-tile8x4 .calendar-day-text {
+    min-height: 18px;
+    color: #f1f5f9;
+    -unity-font-style: bold;
+}
+
+.calendar-tile8x4 .calendar-day-passed .calendar-day-text,
+.calendar-tile8x4 .calendar-day-passed .sitext {
+    color: #94a3b8;
+}
+
+.calendar-tile8x4 .calendar-day-current .calendar-day-text,
+.calendar-tile8x4 .calendar-day-current .calendar-day-header-text {
+    color: var(--fea-club-on-primary);
+    -unity-font-style: bold;
+}
+
+.calendar-tile8x4 #Body.calendar-day-body,
+.calendar---processing .calendar-tile8x4 .calendar-day-body {
+    padding-top: 6px;
+    padding-bottom: 6px;
+    padding-left: 6px;
+    padding-right: 6px;
+    justify-content: center;
+}
+
+.calendar-tile8x4 .calendar-event8x4,
+.calendar-tile8x4 .calendar-event-content-tile,
+.calendar-tile8x4 .calendar-event-border {
+    min-height: 22px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    padding-left: 5px;
+    padding-right: 5px;
+    margin-top: 2px;
+    border-radius: 5px;
+    border-color: rgba(255, 255, 255, 0.14);
+}
+
+#LoadGameProgress .unity-progress-bar__progress,
+.data_display-graphs-progress_bar-bar-progress-4-4-size-default .unity-progress-bar__progress {
+    background-color: var(--fea-club-primary);
 }

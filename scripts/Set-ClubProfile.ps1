@@ -62,6 +62,192 @@ function Format-Rgba {
     return ("rgba({0}, {1}, {2}, {3})" -f $rgb[0], $rgb[1], $rgb[2], $a)
 }
 
+function Blend-Hex {
+    param([string]$HexA, [int]$WeightA, [string]$HexB, [int]$WeightB)
+    $a = Convert-HexToRgb $HexA
+    $b = Convert-HexToRgb $HexB
+    $total = $WeightA + $WeightB
+    $r = [int][Math]::Floor(($a[0] * $WeightA + $b[0] * $WeightB) / $total)
+    $g = [int][Math]::Floor(($a[1] * $WeightA + $b[1] * $WeightB) / $total)
+    $bl = [int][Math]::Floor(($a[2] * $WeightA + $b[2] * $WeightB) / $total)
+    return ("#{0:x2}{1:x2}{2:x2}" -f $r, $g, $bl)
+}
+
+$isSuperLig = (([string]$profile.league) -ieq 'super-lig') -or (([string]$profile.slug) -ieq 'frankenstein-fenerbahce')
+$is1Lig = (([string]$profile.league) -ieq 'trendyol-1-lig')
+if ($isSuperLig) {
+    $sbPreset = @{
+        '{{SB_PRESET_LABEL}}' = 'Trendyol Super Lig Angled TV Broadcast'
+        '{{SB_RADIUS}}' = '0px'
+        '{{SB_BOX_BORDER_W}}' = '0px'
+        '{{SB_CLOCK_W}}' = '160px'
+        '{{SB_CLOCK_PAD_L}}' = '56px'
+        '{{SB_CLOCK_PAD_R}}' = '14px'
+        '{{SB_ADDED_LEFT}}' = '64px'
+        '{{SB_MATCH_OVERLAP}}' = '-6px'
+        '{{SB_COMP_BG}}' = 'rgba(0, 0, 0, 0)'
+        '{{SB_COMP_BORDER}}' = 'rgba(0, 0, 0, 0)'
+        '{{SB_CLOCK_BG}}' = 'rgba(0, 0, 0, 0)'
+        '{{SB_CLOCK_BORDER}}' = 'rgba(0, 0, 0, 0)'
+        '{{SB_CLOCK_TEXT}}' = '#ffffff'
+        '{{SB_ADDED_BG}}' = 'rgba(0, 0, 0, 0)'
+        '{{SB_ADDED_TEXT}}' = '#ffffff'
+        '{{SB_FRAME_BORDER}}' = 'rgba(0, 0, 0, 0)'
+        '{{SB_WING_BG}}' = 'rgba(0, 0, 0, 0)'
+        '{{SB_TEAM_TEXT}}' = '#ffffff'
+        '{{SB_SCORE_BG}}' = 'rgba(0, 0, 0, 0)'
+        '{{SB_SCORE_BORDER}}' = 'rgba(0, 0, 0, 0)'
+        '{{SB_SCORE_TEXT}}' = '#ffffff'
+        '{{SB_SEP_WIDTH}}' = '2px'
+        '{{SB_SEP_HEIGHT}}' = '18px'
+        '{{SB_SEP_BG}}' = 'rgba(255, 255, 255, 0.90)'
+        '{{SB_SEP_TEXT}}' = 'rgba(0, 0, 0, 0)'
+        '{{SB_SEP_FONT_SIZE}}' = '1px'
+        '{{SCOREBOARD_BACKDROP}}' = @"
+/* Lig Yayin Skorbord Plakalari: Trendyol Super Lig + beIN SPORTS 1 LIVE */
+#fea-tv-channel-bug.fea-tv-channel-bug {
+    display: flex;
+    background-image: url("assets/scoreboards/bein-sports-1-live.png");
+}
+
+#scorebar .fea-sb-comp-pod {
+    display: none;
+}
+
+#scorebar .fea-sb-clock-pod {
+    background-image: url("assets/scoreboards/superlig-clock-wing.png");
+}
+
+#scorebar #AdditionalTime.fea-sb-added-vis {
+    background-image: url("assets/scoreboards/superlig-added-tab.png");
+}
+
+#scorebar .fea-sb-team-wing--home {
+    background-image: url("assets/scoreboards/superlig-wing-home-v2.png");
+}
+
+#scorebar #time-bar.fea-sb-score-pod {
+    background-image: url("assets/scoreboards/superlig-score-v2.png");
+}
+
+#scorebar .fea-sb-team-wing--away {
+    background-image: url("assets/scoreboards/superlig-wing-away-v2.png");
+}
+"@.Trim()
+    }
+}
+elseif ($is1Lig) {
+    $sbPreset = @{
+        '{{SB_PRESET_LABEL}}' = 'Trendyol 1. Lig Angled TV Broadcast'
+        '{{SB_RADIUS}}' = '0px'
+        '{{SB_BOX_BORDER_W}}' = '0px'
+        '{{SB_CLOCK_W}}' = '160px'
+        '{{SB_CLOCK_PAD_L}}' = '56px'
+        '{{SB_CLOCK_PAD_R}}' = '14px'
+        '{{SB_ADDED_LEFT}}' = '64px'
+        '{{SB_MATCH_OVERLAP}}' = '-6px'
+        '{{SB_COMP_BG}}' = 'rgba(0, 0, 0, 0)'
+        '{{SB_COMP_BORDER}}' = 'rgba(0, 0, 0, 0)'
+        '{{SB_CLOCK_BG}}' = 'rgba(0, 0, 0, 0)'
+        '{{SB_CLOCK_BORDER}}' = 'rgba(0, 0, 0, 0)'
+        '{{SB_CLOCK_TEXT}}' = '#ffffff'
+        '{{SB_ADDED_BG}}' = 'rgba(0, 0, 0, 0)'
+        '{{SB_ADDED_TEXT}}' = '#ffffff'
+        '{{SB_FRAME_BORDER}}' = 'rgba(0, 0, 0, 0)'
+        '{{SB_WING_BG}}' = 'rgba(0, 0, 0, 0)'
+        '{{SB_TEAM_TEXT}}' = '#ffffff'
+        '{{SB_SCORE_BG}}' = 'rgba(0, 0, 0, 0)'
+        '{{SB_SCORE_BORDER}}' = 'rgba(0, 0, 0, 0)'
+        '{{SB_SCORE_TEXT}}' = '#ffffff'
+        '{{SB_SEP_WIDTH}}' = '2px'
+        '{{SB_SEP_HEIGHT}}' = '18px'
+        '{{SB_SEP_BG}}' = 'rgba(255, 255, 255, 0.90)'
+        '{{SB_SEP_TEXT}}' = 'rgba(0, 0, 0, 0)'
+        '{{SB_SEP_FONT_SIZE}}' = '1px'
+        '{{SCOREBOARD_BACKDROP}}' = @"
+/* Lig Yayin Skorbord Plakalari: Trendyol 1. Lig + beIN SPORTS 1 LIVE */
+#fea-tv-channel-bug.fea-tv-channel-bug {
+    display: flex;
+    background-image: url("assets/scoreboards/bein-sports-1-live.png");
+}
+
+#scorebar .fea-sb-comp-pod {
+    display: none;
+}
+
+#scorebar .fea-sb-clock-pod {
+    background-image: url("assets/scoreboards/1lig-clock-wing.png");
+}
+
+#scorebar #AdditionalTime.fea-sb-added-vis {
+    background-image: url("assets/scoreboards/1lig-added-tab.png");
+}
+
+#scorebar .fea-sb-team-wing--home {
+    background-image: url("assets/scoreboards/1lig-wing-home-v2.png");
+}
+
+#scorebar #time-bar.fea-sb-score-pod {
+    background-image: url("assets/scoreboards/1lig-score-v2.png");
+}
+
+#scorebar .fea-sb-team-wing--away {
+    background-image: url("assets/scoreboards/1lig-wing-away-v2.png");
+}
+"@.Trim()
+    }
+}
+else {
+    $sbPreset = @{
+        '{{SB_PRESET_LABEL}}' = 'FEA Broadcast Default'
+        '{{SB_RADIUS}}' = '4px'
+        '{{SB_BOX_BORDER_W}}' = '1px'
+        '{{SB_CLOCK_W}}' = '96px'
+        '{{SB_CLOCK_PAD_L}}' = '10px'
+        '{{SB_CLOCK_PAD_R}}' = '10px'
+        '{{SB_ADDED_LEFT}}' = '14px'
+        '{{SB_MATCH_OVERLAP}}' = '4px'
+        '{{SB_COMP_BG}}' = 'var(--fea-club-surface-raised)'
+        '{{SB_COMP_BORDER}}' = 'var(--fea-btn-border)'
+        '{{SB_CLOCK_BG}}' = 'var(--fea-club-bg-dark)'
+        '{{SB_CLOCK_BORDER}}' = 'var(--fea-glass-border)'
+        '{{SB_CLOCK_TEXT}}' = '#f8fafc'
+        '{{SB_ADDED_BG}}' = 'var(--fea-btn-bg)'
+        '{{SB_ADDED_TEXT}}' = '#f8fafc'
+        '{{SB_FRAME_BORDER}}' = 'var(--fea-glass-border)'
+        '{{SB_WING_BG}}' = 'var(--fea-club-surface)'
+        '{{SB_TEAM_TEXT}}' = '#f8fafc'
+        '{{SB_SCORE_BG}}' = 'var(--fea-club-bg-dark)'
+        '{{SB_SCORE_BORDER}}' = 'var(--fea-btn-border)'
+        '{{SB_SCORE_TEXT}}' = '#ffffff'
+        '{{SB_SEP_WIDTH}}' = '10px'
+        '{{SB_SEP_HEIGHT}}' = '20px'
+        '{{SB_SEP_BG}}' = 'rgba(0, 0, 0, 0)'
+        '{{SB_SEP_TEXT}}' = '#94a3b8'
+        '{{SB_SEP_FONT_SIZE}}' = '15px'
+        '{{SCOREBOARD_BACKDROP}}' = @"
+/* Lig Yayin Skorbord Plakalari: FEA Varsayilan */
+#fea-tv-channel-bug.fea-tv-channel-bug {
+    display: none;
+    background-image: none;
+}
+
+#scorebar .fea-sb-comp-pod {
+    display: flex;
+    background-image: none;
+}
+
+#scorebar .fea-sb-clock-pod,
+#scorebar #AdditionalTime.fea-sb-added-vis,
+#scorebar .fea-sb-team-wing--home,
+#scorebar #time-bar.fea-sb-score-pod,
+#scorebar .fea-sb-team-wing--away {
+    background-image: none;
+}
+"@.Trim()
+    }
+}
+
 $tokens = @{
     '{{NAME}}' = [string]$profile.name
     '{{SLUG}}' = [string]$profile.slug
@@ -81,7 +267,14 @@ $tokens = @{
     '{{PRIMARY_A16}}' = Format-Rgba ([string]$palette.primary) 0.16
     '{{SCRIM_PRIMARY}}' = Format-Rgba ([string]$palette.bgDark) 0.24
     '{{SCRIM_SECONDARY}}' = Format-Rgba ([string]$palette.surfaceDark) 0.58
+    '{{BTN_BG}}' = Blend-Hex ([string]$palette.bgDark) 30 ([string]$palette.surfaceDark) 70
+    '{{BTN_BG_HOVER}}' = [string]$palette.surfaceRaised
+    '{{BTN_BG_ACTIVE}}' = [string]$palette.bg
+    '{{BTN_BORDER}}' = Format-Rgba ([string]$palette.primary) 0.46
     '{{HERO_ASSET}}' = [string]$profile.heroAsset
+}
+foreach ($sbKey in $sbPreset.Keys) {
+    $tokens[$sbKey] = $sbPreset[$sbKey]
 }
 
 $themeTemplate = @'
@@ -104,6 +297,14 @@ $themeTemplate = @'
     --fea-club-primary-a16: {{PRIMARY_A16}};
     --fea-club-scrim-primary: {{SCRIM_PRIMARY}};
     --fea-club-scrim-secondary: {{SCRIM_SECONDARY}};
+
+    /* Koyu kulup buton tokenlari (tum 103 profilde goz yormayan koyu yuzey + kulup vurgu kenarligi) */
+    --fea-btn-bg: {{BTN_BG}};
+    --fea-btn-bg-hover: {{BTN_BG_HOVER}};
+    --fea-btn-bg-active: {{BTN_BG_ACTIVE}};
+    --fea-btn-border: {{BTN_BORDER}};
+    --fea-btn-border-hover: var(--fea-club-primary);
+    --fea-btn-text: #f8fafc;
 
     /* Navigasyon canli kulup gradyani gecirgenlik & kontrast katmanlari (0.24 / 0.58 bandi) */
     --fea-nav-primary-scrim: var(--fea-club-scrim-primary);
@@ -148,8 +349,8 @@ $themeTemplate = @'
     --fea-surface-card: var(--fea-club-surface-card);
     --fea-row-hover: var(--fea-club-surface-raised);
     --fea-tab-accent: var(--fea-club-primary);
-    --fea-action-primary: #d63649;
-    --fea-action-text: #ffffff;
+    --fea-action-primary: var(--fea-btn-bg);
+    --fea-action-text: var(--fea-btn-text);
     --fea-tier-gold: var(--fea-club-primary);
     --fea-tier-emerald: #2ecc71;
     --fea-tier-slate: #cbd5e1;
@@ -217,6 +418,62 @@ $themeTemplate = @'
     --colours-feature-tactics-base-80: var(--fea-club-bg-dark);
     --colours-base-teal-60: var(--fea-club-surface-raised);
     --pitch-tile-default-background: var(--fea-club-surface-dark);
+
+    /* FM27 yerel buton, aktif filtre hapi ve Devam Et butonu koyu kulup eslemesi */
+    --buttons-primary-surface-default: var(--fea-btn-bg);
+    --buttons-primary-surface-hover: var(--fea-btn-bg-hover);
+    --buttons-primary-border-default: var(--fea-btn-border);
+    --buttons-global-primary-text: var(--fea-btn-text);
+    --buttons-text-default: var(--fea-btn-text);
+    --buttons-secondary-border-default: var(--fea-glass-border);
+    --buttons-secondary-border-hover: var(--fea-btn-border);
+    --buttons-toggle-active-primary-surface: var(--fea-btn-bg);
+    --buttons-toggle-active-primary-hover: var(--fea-btn-bg-hover);
+    --buttons-toggle-active-primary-border: var(--fea-club-primary);
+    --buttons-toggle-active-base-background: var(--fea-btn-bg);
+    --buttons-toggle-active-base-surface: var(--fea-btn-bg);
+    --buttons-toggle-active-base-hover: var(--fea-btn-bg-hover);
+    --buttons-toggle-active-base-border: var(--fea-btn-border);
+    --buttons-toggle-notactive-background: var(--fea-club-bg);
+    --buttons-toggle-notactive-surface: var(--fea-club-surface-dark);
+    --buttons-toggle-notactive-surface-hover: var(--fea-club-surface);
+    --buttons-toggle-notactive-border: var(--fea-glass-border);
+    --buttons-toggle-notactive-border-hover: var(--fea-btn-border);
+    --continue-button-default-background: var(--fea-btn-bg);
+    --continue-button-default-background-hover: var(--fea-btn-bg-hover);
+    --continue-button-default-border: var(--fea-btn-border);
+    --continue-button-default-grad-l: var(--fea-btn-bg);
+    --continue-button-default-grad-r: var(--fea-club-surface-raised);
+    --continue-button-must-respond-background: var(--fea-btn-bg);
+    --continue-button-must-respond-background-hover: var(--fea-btn-bg-hover);
+    --continue-button-must-respond-background-secondary: var(--fea-club-surface);
+
+    /* Lig Bazli TV Yayin Skorbord Tokenlari ({{SB_PRESET_LABEL}}) */
+    --fea-sb-radius: {{SB_RADIUS}};
+    --fea-sb-box-border-w: {{SB_BOX_BORDER_W}};
+    --fea-sb-clock-w: {{SB_CLOCK_W}};
+    --fea-sb-clock-pad-l: {{SB_CLOCK_PAD_L}};
+    --fea-sb-clock-pad-r: {{SB_CLOCK_PAD_R}};
+    --fea-sb-added-left: {{SB_ADDED_LEFT}};
+    --fea-sb-match-overlap: {{SB_MATCH_OVERLAP}};
+    --fea-sb-comp-bg: {{SB_COMP_BG}};
+    --fea-sb-comp-border: {{SB_COMP_BORDER}};
+    --fea-sb-clock-bg: {{SB_CLOCK_BG}};
+    --fea-sb-clock-border: {{SB_CLOCK_BORDER}};
+    --fea-sb-clock-text: {{SB_CLOCK_TEXT}};
+    --fea-sb-added-bg: {{SB_ADDED_BG}};
+    --fea-sb-added-text: {{SB_ADDED_TEXT}};
+    --fea-sb-frame-border: {{SB_FRAME_BORDER}};
+    --fea-sb-wing-bg: {{SB_WING_BG}};
+    --fea-sb-team-text: {{SB_TEAM_TEXT}};
+    --fea-sb-score-bg: {{SB_SCORE_BG}};
+    --fea-sb-score-border: {{SB_SCORE_BORDER}};
+    --fea-sb-score-text: {{SB_SCORE_TEXT}};
+    --fea-sb-sep-width: {{SB_SEP_WIDTH}};
+    --fea-sb-sep-height: {{SB_SEP_HEIGHT}};
+    --fea-sb-sep-bg: {{SB_SEP_BG}};
+    --fea-sb-sep-text: {{SB_SEP_TEXT}};
+    --fea-sb-sep-font-size: {{SB_SEP_FONT_SIZE}};
 }
 '@
 
@@ -316,6 +573,8 @@ BindingRoot.panel-fade > .row-direction-normal > .menu-tile-background {
     border-left-width: 1px;
     border-left-color: var(--fea-glass-border);
 }
+
+{{SCOREBOARD_BACKDROP}}
 '@
 
 function Expand-Template {

@@ -1,0 +1,51 @@
+[UnityEngine.UIElements.UXML] name='None' id=-1118211560 classes='' rid=1000
+  [SI.Bindable.BindingExpect] name='None' id=1473299073 classes='' rid=1001
+    [SI.Bindable.BindingRemapper] name='None' id=-1751291885 classes='' rid=1002
+      [UnityEngine.UIElements.VisualElement] name='None' id=2092917454 classes='row-direction-normal fea-cw-goal-card' rid=1004
+        [UnityEngine.UIElements.VisualElement] name='None' id=710295005 classes='fea-cw-goal-crest' rid=1106
+          [SI.Bindable.SIVisible] name='None' id=710295006 classes='fea-cw-goal-crest-slot' rid=1108
+            [SI.Bindable.BindingRemapper] name='None' id=710295007 classes='fea-cw-goal-crest-slot' rid=1110
+              [TemplateAsset] name='None' id=710295008 classes='fea-cw-goal-crest-img' rid=1112
+          [SI.Bindable.SIVisible] name='None' id=710295009 classes='fea-cw-goal-crest-slot' rid=1114
+            [SI.Bindable.BindingRemapper] name='None' id=710295010 classes='fea-cw-goal-crest-slot' rid=1116
+              [TemplateAsset] name='None' id=710295011 classes='fea-cw-goal-crest-img' rid=1118
+        [SI.UI.ComponentElement] name='None' id=710295000 classes='fea-cw-goal-face' rid=1098
+          [SI.Bindable.BindingRemapperComponent] name='None' id=710295001 classes='' rid=1105
+          [TemplateAsset] name='None' id=710295002 classes='fea-cw-goal-face-pic' rid=1101
+        [SI.Bindable.SIStyleSetter] name='None' id=121025202 classes='fea-cw-goal-stripe-wrap' rid=1006
+          [SI.UI.Image] name='None' id=922965951 classes='fm-club-primary-color flex-grow-class fea-cw-goal-stripe' rid=1009
+            [TemplateAsset] name='None' id=203772405 classes='width-100-percent height-100-percent fea-cw-goal-stripe-decor' rid=1014
+            [TemplateAsset] name='None' id=-1317361890 classes='fea-cw-goal-stripe-decor' rid=1015
+        [UnityEngine.UIElements.VisualElement] name='None' id=-1668544682 classes=' margin-left-global-gap-small fea-cw-goal-content' rid=1007
+          [UnityEngine.UIElements.VisualElement] name='None' id=1638793479 classes='row-direction-normal padding-right-global-padding-regular padding-left-global-padding-large fea-cw-goal-body' rid=1011
+            [SI.Bindable.SIText] name='None' id=-869969951 classes='heading-md fea-cw-goal-number' rid=1017
+            [SI.Bindable.SIText] name='None' id=1903863050 classes='heading-md margin-left-global-gap-small fea-cw-goal-scorer' rid=1018
+            [SI.Bindable.SIStyleSetter] name='None' id=382728755 classes='fea-cw-goal-icon-wrap' rid=1019
+              [UnityEngine.UIElements.VisualElement] name='None' id=1900497032 classes='fea-cw-goal-icon' rid=1028
+          [SI.Bindable.BindableSwitchElement] name='None' id=710295012 classes='fea-cw-goal-meta-switch' rid=1120
+            [UnityEngine.UIElements.VisualElement] name='None' id=710295013 classes='fea-cw-goal-meta' rid=1122
+              [UnityEngine.UIElements.VisualElement] name='None' id=710295015 classes='fea-cw-goal-chip' rid=1126
+                [UnityEngine.UIElements.VisualElement] name='None' id=710295016 classes='game-concepts-goal-allowed_small fea-cw-goal-chip-icon' rid=1128
+                [SI.Bindable.SIText] name='None' id=710295017 classes='fea-cw-goal-chip-val' rid=1130
+              [SI.Bindable.SIText] name='None' id=710295018 classes='fea-cw-goal-apps' rid=1132
+              [SI.Bindable.SIVisible] name='None' id=710295019 classes='fea-cw-goal-assist-vis' rid=1134
+                [UnityEngine.UIElements.VisualElement] name='None' id=710295020 classes='fea-cw-goal-chip fea-cw-goal-chip--assist' rid=1136
+                  [UnityEngine.UIElements.VisualElement] name='None' id=710295021 classes='game-concepts-assist_medium fea-cw-goal-chip-boot' rid=1138
+                  [SI.Bindable.SIText] name='None' id=710295022 classes='fea-cw-goal-chip-val' rid=1140
+            [UnityEngine.UIElements.VisualElement] name='None' id=710295014 classes='fea-cw-goal-meta-empty' rid=1124
+          [SI.Bindable.BindableSwitchElement] name='None' id=-1671910700 classes='fea-cw-goal-lower' rid=1012
+            [SI.Bindable.BindableSwitchElement] name='None' id=1098556283 classes='fea-cw-goal-assist-switch' rid=1021
+              [UnityEngine.UIElements.VisualElement] name='None' id=-1947078325 classes='fea-cw-goal-has-assist' rid=1030
+                [SI.Bindable.BindingSetter] name='None' id=2076087364 classes='' rid=1036
+                  [SI.Bindable.BindableSwitchElement] name='None' id=283151462 classes='fea-cw-goal-sameteam-switch' rid=1041
+                    [UnityEngine.UIElements.VisualElement] name='None' id=1264048561 classes='row-direction-normal flex-grow-class margin-horizontal-global-gap-extra-small padding-horizontal-global-padding-regular fea-cw-goal-assist-bar' rid=1045
+                      [SI.Bindable.SIText] name='None' id=723811365 classes='body-sm-strong flex-grow-class lower-third-margin-left-2 fea-cw-goal-subtext' rid=1049
+                    [UnityEngine.UIElements.VisualElement] name='None' id=-1778220029 classes='row-direction-normal flex-grow-class margin-horizontal-global-gap-extra-small padding-horizontal-global-padding-regular fea-cw-goal-assist-bar' rid=1046
+                      [SI.Bindable.SIText] name='None' id=-1065758519 classes='body-sm-strong fea-cw-goal-assist-num' rid=1051
+                      [SI.Bindable.SIText] name='None' id=1708074482 classes='body-sm-strong flex-grow-class margin-left-global-gap-small fea-cw-goal-assist-name' rid=1052
+                      [UnityEngine.UIElements.VisualElement] name='None' id=186940187 classes='game-concepts-assist_medium fea-cw-goal-boot' rid=1053
+              [SI.Bindable.SIVisible] name='None' id=1542582204 classes='fea-cw-goal-no-assist-vis' rid=1031
+                [UnityEngine.UIElements.VisualElement] name='None' id=465473830 classes='row-direction-normal flex-grow-class margin-horizontal-global-gap-extra-small padding-horizontal-global-padding-regular fea-cw-goal-assist-bar' rid=1038
+                  [SI.Bindable.SIText] name='None' id=-2132768839 classes='body-sm-strong flex-grow-class lower-third-margin-left-2 fea-cw-goal-subtext' rid=1043
+            [UnityEngine.UIElements.VisualElement] name='None' id=-1496320368 classes='row-direction-normal flex-grow-class margin-horizontal-global-gap-extra-small padding-horizontal-global-padding-regular fea-cw-goal-assist-bar' rid=1022
+              [SI.Bindable.SIText] name='None' id=1453102965 classes='body-sm-strong flex-grow-class lower-third-margin-left-2 fea-cw-goal-subtext' rid=1033

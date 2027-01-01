@@ -1,0 +1,80 @@
+name: FEA-27 Companion Release
+
+on:
+  push:
+    tags: ["companion-v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fea-companion-release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            args: --bundles nsis
+          - os: ubuntu-22.04
+            args: --bundles appimage,deb
+          - os: macos-latest
+            args: --target universal-apple-darwin --bundles app,dmg
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Verify stadium-city.uss guard SHA-256
+        shell: bash
+        run: |
+          EXPECTED="65962528c19937bfe28886e691e85c68dd180de603dcce71dbba79f31c4529e6"
+          ACTUAL=$(sha256sum src/styles/modules/stadium-city.uss | awk '{print $1}')
+          test "$ACTUAL" = "$EXPECTED"
+
+      - name: Install Linux WebKit dependencies
+        if: matrix.os == 'ubuntu-22.04'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev build-essential curl wget file libxdo-dev libssl-dev libayatana-appindicator3-dev librsvg2-dev
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.os == 'macos-latest' && 'aarch64-apple-darwin,x86_64-apple-darwin' || '' }}
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: tools/skin-engine
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: Stage Companion Payload
+        shell: pwsh
+        run: |
+          $ver = (Get-Content -LiteralPath "tools/skin-engine/src-tauri/tauri.conf.json" -Raw | ConvertFrom-Json).version
+          & ./scripts/build/Build-Skin.ps1 -ProjectRoot (Get-Location).Path -Version $ver
+          $payload = "dist/fea-companion-payload-$ver"
+          New-Item -ItemType Directory -Force -Path "$payload/skin/fea-27" | Out-Null
+          Copy-Item -Path "dist/fea-skin-$ver/skin/fea-27/*" -Destination "$payload/skin/fea-27" -Recurse -Force
+          Copy-Item -LiteralPath "src/config/club-profiles.json" -Destination "$payload/club-profiles.json" -Force
+
+      - name: Build and Test
+        working-directory: tools/skin-engine
+        run: |
+          npm install
+          npx tsc --noEmit
+          cargo test -p fea-core
+          cargo build --release -p fea-cli
+
+      - uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          projectPath: tools/skin-engine
+          tagName: ${{ github.ref_name }}
+          releaseName: FEA-27 Companion __VERSION__
+          releaseDraft: true
+          args: ${{ matrix.args }}

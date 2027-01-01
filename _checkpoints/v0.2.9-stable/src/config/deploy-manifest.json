@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "gameRoot": "D:\\FM27 YEDEK\\YEDEK KLASÖRÜ\\StandaloneWindows64",
+  "userDataRoot": "C:\\Users\\Emre\\Documents\\Sports Interactive\\Football Manager 27",
+  "backupRoot": "D:\\Fea Skin\\backups",
+  "bundlePatch": {
+    "enabled": true,
+    "script": "scripts\\deploy\\Patch-Bundles.ps1",
+    "patch": "src\\patches\\fea-ui-patch.json",
+    "bundles": [
+      "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload.bundle",
+      "ui-tileslayouts_assets_all.bundle",
+      "ui-visualtreeassets_assets_globalvisualtreeassetpreload.bundle",
+      "ui-visualtreeassets_assets_matchvisualtreeassetpreload.bundle"
+    ]
+  },
+  "targets": [
+    {
+      "id": "skin",
+      "source": "dist\\fea-skin-0.1.0\\skin\\fea-27",
+      "target": "{{userDataRoot}}\\skins\\fea-27",
+      "mode": "tree",
+      "addedBySkin": true
+    },
+    {
+      "id": "stadiums",
+      "source": "src\\graphics\\stadiums",
+      "target": "{{userDataRoot}}\\graphics\\stadiums",
+      "mode": "tree",
+      "addedBySkin": true
+    },
+    {
+      "id": "cities",
+      "source": "src\\graphics\\cities",
+      "target": "{{userDataRoot}}\\graphics\\cities",
+      "mode": "tree",
+      "addedBySkin": true
+    }
+  ]
+}

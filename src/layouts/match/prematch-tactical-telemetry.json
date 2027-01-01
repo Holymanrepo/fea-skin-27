@@ -1,0 +1,905 @@
+{
+  "schemaVersion": 1,
+  "id": "fea-prematch-tactical-telemetry",
+  "version": "0.3.5-draft",
+  "kind": "declarative-layout-skeleton",
+  "platforms": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "styleSheet": "modules/prematch-tactical-telemetry.uss",
+  "runtime": {
+    "liveEventBinding": "non-functional",
+    "liveTelemetryBinding": "non-functional",
+    "aiPredictionBinding": "non-functional",
+    "functional": false,
+    "externalHookRequired": true,
+    "externalHookIncluded": false,
+    "reason": "USS and JSON cannot acquire live weather, surface, readiness, tactical, opposition, win-probability, or expected-match-flow data. An external runtime must create the visual tree, position tactical geometry, and populate every slot."
+  },
+  "tokenHooks": {
+    "surface": "--fea-pm-surface",
+    "surfaceRaised": "--fea-pm-surface-raised",
+    "border": "--fea-pm-border",
+    "text": "--fea-pm-text",
+    "textMuted": "--fea-pm-text-muted",
+    "teamPrimary": "--fea-pm-team-primary",
+    "teamSecondary": "--fea-pm-team-secondary"
+  },
+  "dataSlots": [
+    {
+      "id": "ai.winProbability",
+      "target": "pre-match-briefing.left.probability.track",
+      "value": null,
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "telemetry.weather",
+      "target": "pre-match-briefing.left.weather",
+      "value": null,
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "telemetry.surface",
+      "target": "pre-match-briefing.left.weather.surface.value",
+      "value": null,
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "opposition.summary",
+      "target": "pre-match-briefing.left.opposition.summary",
+      "value": null,
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "telemetry.readinessPressingRadar",
+      "target": "pre-match-briefing.left.radar.frame",
+      "value": null,
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "tactical.roleBadges",
+      "target": "pre-match-briefing.center.pitchCard.canvas.roles",
+      "value": null,
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "tactical.overloadZones",
+      "target": "pre-match-briefing.center.pitchCard.canvas.overloadLeft",
+      "value": null,
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "tactical.triggerZones",
+      "target": "pre-match-briefing.center.pitchCard.canvas.triggerRight",
+      "value": null,
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "tactical.passingLanes",
+      "target": "pre-match-briefing.center.pitchCard.canvas.laneA",
+      "value": null,
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "tactical.defensiveLine",
+      "target": "pre-match-briefing.center.pitchCard.canvas.defensiveLine",
+      "value": null,
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "tactical.roleList",
+      "target": "pre-match-briefing.right.roles.list",
+      "value": null,
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "tactical.keyInstructions",
+      "target": "pre-match-briefing.right.instructions.list",
+      "value": null,
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "ai.expectedMatchFlow",
+      "target": "pre-match-briefing.right.flow.chart",
+      "value": null,
+      "binding": "external-hook-required"
+    }
+  ],
+  "regions": [
+    {
+      "id": "pre-match-briefing",
+      "type": "VisualElement",
+      "classes": [
+        "fea-pm-shell"
+      ],
+      "children": [
+        {
+          "id": "left",
+          "type": "VisualElement",
+          "classes": [
+            "fea-pm-left-column"
+          ],
+          "children": [
+            {
+              "id": "probability",
+              "type": "VisualElement",
+              "classes": [
+                "fea-pm-card"
+              ],
+              "children": [
+                {
+                  "id": "title",
+                  "type": "Label",
+                  "classes": [
+                    "fea-pm-card-title"
+                  ],
+                  "placeholder": "WIN PROBABILITY"
+                },
+                {
+                  "id": "values",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-pm-probability-values"
+                  ],
+                  "children": [
+                    {
+                      "id": "home",
+                      "type": "Label",
+                      "classes": [
+                        "fea-pm-probability-value"
+                      ],
+                      "placeholder": "--%"
+                    },
+                    {
+                      "id": "draw",
+                      "type": "Label",
+                      "classes": [
+                        "fea-pm-probability-value"
+                      ],
+                      "placeholder": "--%"
+                    },
+                    {
+                      "id": "away",
+                      "type": "Label",
+                      "classes": [
+                        "fea-pm-probability-value"
+                      ],
+                      "placeholder": "--%"
+                    }
+                  ]
+                },
+                {
+                  "id": "track",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-pm-probability-track"
+                  ],
+                  "children": [
+                    {
+                      "id": "home",
+                      "type": "VisualElement",
+                      "classes": [
+                        "fea-pm-probability-home"
+                      ]
+                    },
+                    {
+                      "id": "draw",
+                      "type": "VisualElement",
+                      "classes": [
+                        "fea-pm-probability-draw"
+                      ]
+                    },
+                    {
+                      "id": "away",
+                      "type": "VisualElement",
+                      "classes": [
+                        "fea-pm-probability-away"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "caption",
+                  "type": "Label",
+                  "classes": [
+                    "fea-pm-caption"
+                  ],
+                  "placeholder": "PREDICTION REQUIRES EXTERNAL DATA"
+                }
+              ]
+            },
+            {
+              "id": "weather",
+              "type": "VisualElement",
+              "classes": [
+                "fea-pm-card",
+                "fea-pm-weather-strip"
+              ],
+              "children": [
+                {
+                  "id": "temperature",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-pm-weather-cell"
+                  ],
+                  "children": [
+                    {
+                      "id": "label",
+                      "type": "Label",
+                      "classes": [
+                        "fea-pm-caption"
+                      ],
+                      "placeholder": "TEMPERATURE"
+                    },
+                    {
+                      "id": "value",
+                      "type": "Label",
+                      "classes": [
+                        "fea-pm-value"
+                      ],
+                      "placeholder": "--"
+                    }
+                  ]
+                },
+                {
+                  "id": "wind",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-pm-weather-cell"
+                  ],
+                  "children": [
+                    {
+                      "id": "label",
+                      "type": "Label",
+                      "classes": [
+                        "fea-pm-caption"
+                      ],
+                      "placeholder": "WIND"
+                    },
+                    {
+                      "id": "value",
+                      "type": "Label",
+                      "classes": [
+                        "fea-pm-value"
+                      ],
+                      "placeholder": "--"
+                    }
+                  ]
+                },
+                {
+                  "id": "rain",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-pm-weather-cell"
+                  ],
+                  "children": [
+                    {
+                      "id": "label",
+                      "type": "Label",
+                      "classes": [
+                        "fea-pm-caption"
+                      ],
+                      "placeholder": "RAIN"
+                    },
+                    {
+                      "id": "value",
+                      "type": "Label",
+                      "classes": [
+                        "fea-pm-value"
+                      ],
+                      "placeholder": "--"
+                    }
+                  ]
+                },
+                {
+                  "id": "surface",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-pm-weather-cell"
+                  ],
+                  "children": [
+                    {
+                      "id": "label",
+                      "type": "Label",
+                      "classes": [
+                        "fea-pm-caption"
+                      ],
+                      "placeholder": "SURFACE"
+                    },
+                    {
+                      "id": "value",
+                      "type": "Label",
+                      "classes": [
+                        "fea-pm-value"
+                      ],
+                      "placeholder": "--"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "opposition",
+              "type": "VisualElement",
+              "classes": [
+                "fea-pm-card"
+              ],
+              "children": [
+                {
+                  "id": "title",
+                  "type": "Label",
+                  "classes": [
+                    "fea-pm-card-title"
+                  ],
+                  "placeholder": "OPPOSITION"
+                },
+                {
+                  "id": "formation",
+                  "type": "Label",
+                  "classes": [
+                    "fea-pm-opposition-formation"
+                  ],
+                  "placeholder": "- - - -"
+                },
+                {
+                  "id": "summary",
+                  "type": "Label",
+                  "classes": [
+                    "fea-pm-opposition-summary"
+                  ],
+                  "placeholder": "Tactical summary unavailable without external data."
+                },
+                {
+                  "id": "tags",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-pm-opposition-tag-row"
+                  ],
+                  "repeat": {
+                    "count": 3,
+                    "binding": "external-hook-required"
+                  },
+                  "template": {
+                    "type": "Label",
+                    "classes": [
+                      "fea-pm-opposition-tag"
+                    ],
+                    "placeholder": "TRAIT"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "radar",
+              "type": "VisualElement",
+              "classes": [
+                "fea-pm-card"
+              ],
+              "children": [
+                {
+                  "id": "title",
+                  "type": "Label",
+                  "classes": [
+                    "fea-pm-card-title"
+                  ],
+                  "placeholder": "READINESS / PRESSING"
+                },
+                {
+                  "id": "frame",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-pm-radar-frame"
+                  ],
+                  "size": {
+                    "width": 220,
+                    "height": 220,
+                    "unit": "px"
+                  },
+                  "children": [
+                    {
+                      "id": "ring",
+                      "type": "VisualElement",
+                      "classes": [
+                        "fea-pm-radar-ring"
+                      ]
+                    },
+                    {
+                      "id": "verticalAxis",
+                      "type": "VisualElement",
+                      "classes": [
+                        "fea-pm-radar-axis"
+                      ]
+                    },
+                    {
+                      "id": "horizontalAxis",
+                      "type": "VisualElement",
+                      "classes": [
+                        "fea-pm-radar-axis",
+                        "fea-pm-radar-axis--horizontal"
+                      ]
+                    },
+                    {
+                      "id": "shape",
+                      "type": "VisualElement",
+                      "classes": [
+                        "fea-pm-radar-shape"
+                      ]
+                    },
+                    {
+                      "id": "points",
+                      "type": "VisualElement",
+                      "repeat": {
+                        "count": 6,
+                        "binding": "external-hook-required"
+                      },
+                      "template": {
+                        "type": "VisualElement",
+                        "classes": [
+                          "fea-pm-radar-point"
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "legend",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-pm-radar-legend"
+                  ],
+                  "children": [
+                    {
+                      "id": "readiness",
+                      "type": "Label",
+                      "classes": [
+                        "fea-pm-caption"
+                      ],
+                      "placeholder": "READINESS --"
+                    },
+                    {
+                      "id": "pressing",
+                      "type": "Label",
+                      "classes": [
+                        "fea-pm-caption"
+                      ],
+                      "placeholder": "PRESSING --"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "center",
+          "type": "VisualElement",
+          "classes": [
+            "fea-pm-center-column"
+          ],
+          "children": [
+            {
+              "id": "pitchCard",
+              "type": "VisualElement",
+              "classes": [
+                "fea-pm-pitch-card"
+              ],
+              "children": [
+                {
+                  "id": "header",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-pm-pitch-header"
+                  ],
+                  "children": [
+                    {
+                      "id": "title",
+                      "type": "Label",
+                      "classes": [
+                        "fea-pm-pitch-title"
+                      ],
+                      "placeholder": "TACTICAL PLAN"
+                    },
+                    {
+                      "id": "formation",
+                      "type": "Label",
+                      "classes": [
+                        "fea-pm-pitch-formation"
+                      ],
+                      "placeholder": "FORMATION"
+                    }
+                  ]
+                },
+                {
+                  "id": "canvas",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-pm-pitch-canvas"
+                  ],
+                  "children": [
+                    {
+                      "id": "halfway",
+                      "type": "VisualElement",
+                      "classes": [
+                        "fea-pm-pitch-halfway"
+                      ]
+                    },
+                    {
+                      "id": "circle",
+                      "type": "VisualElement",
+                      "classes": [
+                        "fea-pm-pitch-circle"
+                      ]
+                    },
+                    {
+                      "id": "topBox",
+                      "type": "VisualElement",
+                      "classes": [
+                        "fea-pm-pitch-box"
+                      ]
+                    },
+                    {
+                      "id": "bottomBox",
+                      "type": "VisualElement",
+                      "classes": [
+                        "fea-pm-pitch-box",
+                        "fea-pm-pitch-box--bottom"
+                      ]
+                    },
+                    {
+                      "id": "overloadLeft",
+                      "type": "VisualElement",
+                      "classes": [
+                        "fea-pm-overload-zone"
+                      ],
+                      "position": {
+                        "x": 4,
+                        "y": 31,
+                        "unit": "percent"
+                      },
+                      "children": [
+                        {
+                          "id": "label",
+                          "type": "Label",
+                          "classes": [
+                            "fea-pm-zone-label"
+                          ],
+                          "placeholder": "OVERLOAD"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "triggerRight",
+                      "type": "VisualElement",
+                      "classes": [
+                        "fea-pm-trigger-zone"
+                      ],
+                      "position": {
+                        "x": 68,
+                        "y": 53,
+                        "unit": "percent"
+                      },
+                      "children": [
+                        {
+                          "id": "label",
+                          "type": "Label",
+                          "classes": [
+                            "fea-pm-zone-label"
+                          ],
+                          "placeholder": "TRIGGER"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "laneA",
+                      "type": "VisualElement",
+                      "classes": [
+                        "fea-pm-passing-lane"
+                      ],
+                      "position": {
+                        "x": 30,
+                        "y": 35,
+                        "rotation": 24,
+                        "unit": "percent"
+                      },
+                      "children": [
+                        {
+                          "id": "arrow",
+                          "type": "VisualElement",
+                          "classes": [
+                            "fea-pm-passing-lane-arrow"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "defensiveLine",
+                      "type": "VisualElement",
+                      "classes": [
+                        "fea-pm-defensive-line"
+                      ],
+                      "position": {
+                        "y": 28,
+                        "unit": "percent"
+                      }
+                    },
+                    {
+                      "id": "roles",
+                      "type": "VisualElement",
+                      "repeat": {
+                        "count": 11,
+                        "binding": "external-hook-required"
+                      },
+                      "positions": [
+                        {
+                          "x": 50,
+                          "y": 90
+                        },
+                        {
+                          "x": 20,
+                          "y": 73
+                        },
+                        {
+                          "x": 40,
+                          "y": 73
+                        },
+                        {
+                          "x": 60,
+                          "y": 73
+                        },
+                        {
+                          "x": 80,
+                          "y": 73
+                        },
+                        {
+                          "x": 30,
+                          "y": 53
+                        },
+                        {
+                          "x": 50,
+                          "y": 53
+                        },
+                        {
+                          "x": 70,
+                          "y": 53
+                        },
+                        {
+                          "x": 20,
+                          "y": 28
+                        },
+                        {
+                          "x": 50,
+                          "y": 28
+                        },
+                        {
+                          "x": 80,
+                          "y": 28
+                        }
+                      ],
+                      "template": {
+                        "type": "Label",
+                        "classes": [
+                          "fea-pm-pitch-role-badge"
+                        ],
+                        "placeholder": "ROLE"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "type": "VisualElement",
+          "classes": [
+            "fea-pm-right-column"
+          ],
+          "children": [
+            {
+              "id": "roles",
+              "type": "VisualElement",
+              "classes": [
+                "fea-pm-card"
+              ],
+              "children": [
+                {
+                  "id": "title",
+                  "type": "Label",
+                  "classes": [
+                    "fea-pm-card-title"
+                  ],
+                  "placeholder": "ROLE BADGES"
+                },
+                {
+                  "id": "list",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-pm-role-list"
+                  ],
+                  "repeat": {
+                    "count": 11,
+                    "binding": "external-hook-required"
+                  },
+                  "template": {
+                    "type": "VisualElement",
+                    "classes": [
+                      "fea-pm-role-row"
+                    ],
+                    "children": [
+                      {
+                        "id": "badge",
+                        "type": "Label",
+                        "classes": [
+                          "fea-pm-role-badge"
+                        ],
+                        "placeholder": "ROLE"
+                      },
+                      {
+                        "id": "player",
+                        "type": "Label",
+                        "classes": [
+                          "fea-pm-role-player"
+                        ],
+                        "placeholder": "PLAYER"
+                      },
+                      {
+                        "id": "duty",
+                        "type": "Label",
+                        "classes": [
+                          "fea-pm-role-duty"
+                        ],
+                        "placeholder": "DUTY"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "instructions",
+              "type": "VisualElement",
+              "classes": [
+                "fea-pm-card"
+              ],
+              "children": [
+                {
+                  "id": "title",
+                  "type": "Label",
+                  "classes": [
+                    "fea-pm-card-title"
+                  ],
+                  "placeholder": "KEY INSTRUCTIONS"
+                },
+                {
+                  "id": "list",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-pm-instruction-list"
+                  ],
+                  "repeat": {
+                    "count": 6,
+                    "binding": "external-hook-required"
+                  },
+                  "template": {
+                    "type": "VisualElement",
+                    "classes": [
+                      "fea-pm-instruction-row"
+                    ],
+                    "children": [
+                      {
+                        "id": "marker",
+                        "type": "VisualElement",
+                        "classes": [
+                          "fea-pm-instruction-marker"
+                        ]
+                      },
+                      {
+                        "id": "text",
+                        "type": "Label",
+                        "classes": [
+                          "fea-pm-instruction-text"
+                        ],
+                        "placeholder": "INSTRUCTION"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "flow",
+              "type": "VisualElement",
+              "classes": [
+                "fea-pm-card"
+              ],
+              "children": [
+                {
+                  "id": "title",
+                  "type": "Label",
+                  "classes": [
+                    "fea-pm-card-title"
+                  ],
+                  "placeholder": "EXPECTED MATCH FLOW"
+                },
+                {
+                  "id": "chart",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-pm-flow-chart"
+                  ],
+                  "size": {
+                    "height": 180,
+                    "unit": "px"
+                  },
+                  "children": [
+                    {
+                      "id": "momentum",
+                      "type": "VisualElement",
+                      "classes": [
+                        "fea-pm-flow-momentum"
+                      ],
+                      "position": {
+                        "y": 50,
+                        "unit": "percent"
+                      }
+                    },
+                    {
+                      "id": "events",
+                      "type": "VisualElement",
+                      "repeat": {
+                        "count": 6,
+                        "binding": "external-hook-required"
+                      },
+                      "template": {
+                        "type": "VisualElement",
+                        "classes": [
+                          "fea-pm-flow-event"
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "axis",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-pm-flow-axis"
+                  ],
+                  "children": [
+                    {
+                      "id": "start",
+                      "type": "Label",
+                      "classes": [
+                        "fea-pm-caption"
+                      ],
+                      "placeholder": "0'"
+                    },
+                    {
+                      "id": "half",
+                      "type": "Label",
+                      "classes": [
+                        "fea-pm-caption"
+                      ],
+                      "placeholder": "45'"
+                    },
+                    {
+                      "id": "end",
+                      "type": "Label",
+                      "classes": [
+                        "fea-pm-caption"
+                      ],
+                      "placeholder": "90'"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

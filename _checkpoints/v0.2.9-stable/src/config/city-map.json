@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "sourceRoot": "src\\graphics\\cities",
+  "targetRoot": "{{userDataRoot}}\\graphics\\cities",
+  "entries": []
+}

@@ -1,0 +1,428 @@
+/* ============================================================================
+   Fea Skin 27 - GoalScoredPopup Clean White (match-goal-cleanwhite.uss)
+   Clean-room isolated module: ONLY .fea-cw-goal-* selectors.
+   Surface: rgba(250, 251, 253, 0.97) | Accent: 6px left club stripe | Text: #0F172A
+   Left Slots: 36x36 Team Crest (.fea-cw-goal-crest) + 56x56 Portrait (.fea-cw-goal-face)
+   ============================================================================ */
+
+.fea-cw-goal-card {
+  position: relative;
+  flex-direction: row;
+  align-items: center;
+  flex-grow: 0;
+  flex-shrink: 1;
+  min-width: 560px;
+  max-width: 720px;
+  padding-left: 14px;
+  padding-right: 12px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  background-color: rgba(250, 251, 253, 0.97);
+  border-width: 1px;
+  border-color: rgba(15, 23, 42, 0.14);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.fea-cw-goal-stripe-wrap {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 6px;
+  min-width: 6px;
+  max-width: 6px;
+  overflow: hidden;
+}
+
+.fea-cw-goal-stripe {
+  width: 6px;
+  min-width: 6px;
+  max-width: 6px;
+  height: 100%;
+  flex-grow: 1;
+  border-radius: 0;
+}
+
+.fea-cw-goal-stripe-decor {
+  display: none;
+}
+
+.fea-cw-goal-crest {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  min-height: 36px;
+  max-width: 36px;
+  max-height: 36px;
+  margin-right: 10px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  -unity-background-scale-mode: scale-to-fit;
+}
+
+.fea-cw-goal-crest-slot {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  min-height: 36px;
+  max-width: 36px;
+  max-height: 36px;
+  flex-grow: 1;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  -unity-background-scale-mode: scale-to-fit;
+}
+
+.fea-cw-goal-crest-img {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  min-height: 36px;
+  max-width: 36px;
+  max-height: 36px;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+  justify-content: center;
+}
+
+.fea-cw-goal-face {
+  width: 56px;
+  height: 56px;
+  min-width: 56px;
+  min-height: 56px;
+  max-width: 56px;
+  max-height: 56px;
+  margin-right: 10px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 6px;
+  -unity-background-scale-mode: scale-to-fit;
+}
+
+.fea-cw-goal-face-pic {
+  width: 56px;
+  height: 56px;
+  min-width: 56px;
+  min-height: 56px;
+  max-width: 56px;
+  max-height: 56px;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+  justify-content: center;
+  -unity-background-scale-mode: scale-to-fit;
+}
+
+.fea-cw-goal-content {
+  flex-grow: 1;
+  flex-shrink: 1;
+  min-width: 220px;
+  flex-direction: column;
+  margin-left: 8px;
+  padding: 0;
+  overflow: hidden;
+}
+
+.fea-cw-goal-body {
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: nowrap;
+  margin: 0;
+  padding: 0 10px 0 14px;
+  overflow: hidden;
+}
+
+.fea-cw-goal-number {
+  color: #0F172A;
+  font-size: 18px;
+  -unity-font-style: bold;
+  margin: 0 6px 0 0;
+  padding: 0;
+  white-space: nowrap;
+}
+
+.fea-cw-goal-scorer {
+  color: #0F172A;
+  font-size: 18px;
+  -unity-font-style: bold;
+  margin: 0;
+  padding: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fea-cw-goal-icon-wrap {
+  margin: 0 0 0 6px;
+  padding: 0;
+  flex-grow: 0;
+  flex-shrink: 0;
+}
+
+.fea-cw-goal-icon {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  min-height: 20px;
+  max-width: 20px;
+  max-height: 20px;
+}
+
+.fea-cw-goal-meta-switch {
+  margin: 4px 0 0 0;
+  padding: 0;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.fea-cw-goal-meta {
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.fea-cw-goal-chip {
+  flex-direction: row;
+  align-items: center;
+  margin: 0 6px 0 0;
+  padding: 1px 6px 1px 4px;
+  border-radius: 3px;
+  background-color: rgba(15, 23, 42, 0.06);
+  overflow: hidden;
+}
+
+.fea-cw-goal-chip-icon {
+  width: 14px;
+  height: 14px;
+  min-width: 14px;
+  min-height: 14px;
+  max-width: 14px;
+  max-height: 14px;
+  margin: 0 3px 0 0;
+}
+
+.fea-cw-goal-chip-val {
+  color: #334155;
+  font-size: 11px;
+  -unity-font-style: bold;
+  margin: 0;
+  padding: 0;
+  white-space: nowrap;
+}
+
+.fea-cw-goal-chip--assist {
+  background-color: rgba(15, 23, 42, 0.04);
+}
+
+.fea-cw-goal-chip-boot {
+  width: 12px;
+  height: 12px;
+  min-width: 12px;
+  min-height: 12px;
+  max-width: 12px;
+  max-height: 12px;
+  margin: 0 3px 0 0;
+}
+
+.fea-cw-goal-apps {
+  color: #64748B;
+  font-size: 11px;
+  margin: 0 6px 0 0;
+  padding: 0;
+  white-space: nowrap;
+}
+
+.fea-cw-goal-assist-vis {
+  display: flex;
+}
+
+.fea-cw-goal-lower {
+  flex-direction: column;
+  margin: 4px 0 0 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.fea-cw-goal-assist-switch {
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.fea-cw-goal-has-assist {
+  flex-direction: row;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.fea-cw-goal-assist-bar {
+  flex-direction: row;
+  align-items: center;
+  flex-grow: 1;
+  margin: 2px 4px;
+  padding: 2px 8px;
+  border-radius: 3px;
+  background-color: rgba(15, 23, 42, 0.05);
+  overflow: hidden;
+}
+
+.fea-cw-goal-subtext {
+  color: #334155;
+  font-size: 11px;
+  margin: 0;
+  padding: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fea-cw-goal-assist-num {
+  color: #0F172A;
+  font-size: 11px;
+  -unity-font-style: bold;
+  margin: 0 4px 0 0;
+  padding: 0;
+  white-space: nowrap;
+}
+
+.fea-cw-goal-assist-name {
+  color: #334155;
+  font-size: 11px;
+  margin: 0;
+  padding: 0 4px 0 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fea-cw-goal-assist-boot {
+  width: 12px;
+  height: 12px;
+  min-width: 12px;
+  min-height: 12px;
+  max-width: 12px;
+  max-height: 12px;
+  margin: 0;
+}
+
+.fea-cw-goal-no-assist-vis {
+  display: flex;
+}
+
+/* ============================================================================
+   FEA-owned scoped override (dark hover / portrait framing / transparent inner layers)
+   Mapped to --fea-* tokens. Does NOT alter .fea-md-* rules.
+   ============================================================================ */
+
+/* 118x140 portrait framing */
+.fea-cw-goal-face--portrait {
+  width: 118px;
+  height: 140px;
+  min-width: 118px;
+  min-height: 140px;
+  max-width: 118px;
+  max-height: 140px;
+  margin-right: 12px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 8px;
+  background-color: var(--fea-club-surface-dark);
+  border-width: 1px;
+  border-color: var(--fea-border-subtle, rgba(255, 255, 255, 0.16));
+  -unity-background-scale-mode: scale-to-fit;
+}
+
+.fea-cw-goal-face-pic--portrait {
+  width: 118px;
+  height: 140px;
+  min-width: 118px;
+  min-height: 140px;
+  max-width: 118px;
+  max-height: 140px;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+  justify-content: center;
+  -unity-background-scale-mode: scale-to-fit;
+}
+
+/* Dark hover ~0.8 opacity */
+.fea-cw-goal-card:hover {
+  background-color: var(--fea-club-surface-hover, rgba(44, 50, 87, 0.8));
+  opacity: 0.8;
+}
+
+/* Transparent inner layers */
+.fea-cw-goal-card .fea-cw-goal-stripe-wrap,
+.fea-cw-goal-card .fea-cw-goal-content,
+.fea-cw-goal-card .fea-cw-goal-body,
+.fea-cw-goal-card .fea-cw-goal-meta,
+.fea-cw-goal-card .fea-cw-goal-lower {
+  background-color: rgba(0, 0, 0, 0);
+}
+
+/* Clean header/body spacing */
+.fea-cw-goal-card .fea-cw-goal-body {
+  margin: 0;
+  padding: 4px 12px 4px 14px;
+}
+
+.fea-cw-goal-card .fea-cw-goal-meta {
+  margin: 4px 0 0 0;
+  padding: 0 12px 0 14px;
+}
+
+.fea-cw-goal-card .fea-cw-goal-lower {
+  margin: 4px 0 0 0;
+  padding: 0 12px 0 14px;
+}
+
+/* Ellipsis / overflow guard */
+.fea-cw-goal-scorer,
+.fea-cw-goal-subtext,
+.fea-cw-goal-assist-name,
+.fea-cw-goal-number {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+/* ============================================================================
+   Layout guard: portrait must not crush text column or overlap squad bar
+   ============================================================================ */
+.fea-cw-goal-card {
+  margin-top: 6px;
+  margin-bottom: 6px;
+}
+
+.fea-cw-goal-card .fea-cw-goal-face--portrait {
+  flex-shrink: 0;
+  margin-right: 12px;
+}
+
+.fea-cw-goal-card .fea-cw-goal-content {
+  flex-grow: 1;
+  flex-shrink: 1;
+  min-width: 220px;
+}
+
+.fea-cw-goal-card .fea-cw-goal-assist-bar {
+  margin-bottom: 2px;
+}

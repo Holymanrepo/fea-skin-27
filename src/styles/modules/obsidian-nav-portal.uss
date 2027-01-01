@@ -9,6 +9,30 @@
     color: var(--fea-nav-text-strong);
 }
 
+/* Ust bar tarih/saat rozeti: acik renkli kuluplerde (orn. Fenerbahce) beyaz zemin uzeri beyaz saat yazisi cakismasini onle */
+#PrimaryNavigationBar #MainNav .calendar-widget-time-container,
+#PrimaryNavigationBar .navigation-primary-nav-calendar-wiget-calendar .calendar-widget-time-container,
+#PrimaryNavigationBar .calendar-widget-time-container {
+    background-color: var(--fea-btn-bg);
+    border-width: 1px;
+    border-color: var(--fea-btn-border);
+    border-radius: 6px;
+    padding-left: 8px;
+    padding-right: 8px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    align-items: center;
+    justify-content: center;
+}
+
+#PrimaryNavigationBar #MainNav .calendar-widget-time-container #Time,
+#PrimaryNavigationBar .calendar-widget-time-container #Time,
+#PrimaryNavigationBar .calendar-widget-time-container .sitext {
+    color: var(--fea-btn-text);
+    -unity-font-style: bold;
+    padding-top: 0;
+}
+
 #SecondaryNavigationBarTabs {
     background-color: var(--fea-nav-secondary-scrim);
     border-bottom-color: var(--fea-border-subtle);
@@ -33,6 +57,26 @@
 
 #PortalMessageBindingRoot {
     background-color: var(--fea-surface-panel);
+}
+
+/* Mesajlar govdesi icindeki dinamik blok ve tablolarin (Sakatlik Riski, Gozlem, Antrenman vb.) tam genislige yayilmasi */
+#PortalMessageBindingRoot #MessageAttachments,
+#PortalMessageBindingRoot #MessagesDynamicRemapper,
+#PortalMessageBindingRoot .dynamic-portal-message-grid,
+#PortalMessageBindingRoot .dynamic-portal-message-grid .siblock,
+#PortalMessageBindingRoot .dynamic-portal-message-grid #binding-expect,
+#PortalMessageBindingRoot .dynamic-portal-message-grid #custom-contents,
+#PortalMessageBindingRoot .card-states-medical-risk-assessment-property-1-card-states-property-2-medical-property-3-risk-assessment-property-4-v2,
+#PortalMessageBindingRoot .medical-risk-assessment-state5,
+#PortalMessageBindingRoot #Table,
+#PortalMessageBindingRoot #isMessageSwitch,
+#PortalMessageBindingRoot #tableMessage,
+#PortalMessageBindingRoot #table {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    align-self: stretch;
+    align-items: stretch;
 }
 
 .portal-message-card {
@@ -76,8 +120,10 @@
 /* Taktik / Antrenman aktif sekme haplari */
 .training_tab-group .selected,
 .training-button--active {
-    background-color: var(--fea-tab-accent);
-    color: var(--fea-on-accent);
+    background-color: var(--fea-btn-bg);
+    color: var(--fea-btn-text);
+    border-width: 1px;
+    border-color: var(--fea-btn-border);
     border-radius: 999px;
 }
 

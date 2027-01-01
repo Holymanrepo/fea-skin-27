@@ -30,8 +30,8 @@
   padding-right: 8px;
   border-radius: 5px;
   border-width: 1px;
-  border-color: rgba(255, 255, 255, 0.18);
-  background-color: rgba(10, 14, 24, 0.62);
+  border-color: var(--fea-glass-border);
+  background-color: var(--fea-btn-bg);
   align-items: center;
   justify-content: center;
   flex-direction: row;
@@ -41,25 +41,25 @@
 }
 
 .fea-qa-btn:hover {
-  background-color: var(--fea-accent);
-  border-color: var(--fea-accent);
+  background-color: var(--fea-btn-bg-hover);
+  border-color: var(--fea-btn-border-hover);
 }
 
 .fea-qa-btn:active {
-  background-color: var(--fea-secondary);
-  border-color: var(--fea-secondary);
+  background-color: var(--fea-btn-bg-active);
+  border-color: var(--fea-btn-border-hover);
 }
 
 .fea-qa-match {
   margin-right: 0px;
   padding-left: 10px;
   padding-right: 10px;
-  border-color: var(--fea-accent);
-  background-color: rgba(10, 14, 24, 0.78);
+  border-color: var(--fea-btn-border);
+  background-color: var(--fea-btn-bg);
 }
 
 .fea-qa-label {
-  color: #f8fafc;
+  color: var(--fea-btn-text);
   font-size: 11px;
   -unity-font-style: bold;
   -unity-text-align: middle-center;
@@ -70,5 +70,5 @@
 
 .fea-qa-btn:hover .fea-qa-label,
 .fea-qa-btn:active .fea-qa-label {
-  color: var(--fea-on-accent);
+  color: var(--fea-btn-text);
 }

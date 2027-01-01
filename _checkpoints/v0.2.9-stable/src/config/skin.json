@@ -1,0 +1,14 @@
+{
+  "Name": "Fea Skin",
+  "Sheets": [
+    "fea-theme.uss",
+    "fea-base.uss",
+    "tactics-pitch.uss",
+    "modules/tactics-faces.uss",
+    "modules/quick-advance.uss",
+    "modules/stadium-city.uss",
+    "modules/player-profile.uss",
+    "modules/match-faces.uss",
+    "modules/portal-overview.uss"
+  ]
+}

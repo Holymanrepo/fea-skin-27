@@ -66,12 +66,21 @@
 }
 
 /* 2. Kart ici satirlar, avatar ve rozet kutulari */
+.siblock #custom-contents,
+#HierarchyContainer #custom-contents {
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
+  overflow: hidden;
+  flex-shrink: 1;
+  align-items: stretch;
+}
+
 .siblock .regular-horizontal-container-center-all,
 .siblock .small-horizontal-container-center-all,
 .siblock .row-direction-normal,
 .siblock #Player,
 .siblock #PlayerElement,
-.siblock #custom-contents,
 .siblock #ProCons,
 #HierarchyContainer,
 #HierarchyContainer .regular-horizontal-container-center-all,
@@ -79,7 +88,6 @@
 #HierarchyContainer .row-direction-normal,
 #HierarchyContainer #Player,
 #HierarchyContainer #PlayerElement,
-#HierarchyContainer #custom-contents,
 #HierarchyContainer #ProCons,
 .tile-states-squad-atmosphere-hero .regular-horizontal-container-center-all,
 .tile-states-squad-atmosphere-hero .small-horizontal-container-center-all,

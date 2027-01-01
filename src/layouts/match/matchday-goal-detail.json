@@ -1,0 +1,456 @@
+{
+  "schemaVersion": 1,
+  "id": "fea-matchday-goal-detail",
+  "version": "0.3.5-draft",
+  "kind": "declarative-layout-skeleton",
+  "platforms": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "styleSheet": "modules/matchday-goal-detail.uss",
+  "runtime": {
+    "liveEventBinding": "non-functional",
+    "functional": false,
+    "externalHookRequired": true,
+    "externalHookIncluded": false,
+    "reason": "USS and JSON cannot subscribe to FM27 goal, clock, score, table, portrait, or crest events. An external runtime must create the visual tree and populate every data slot."
+  },
+  "tokenHooks": {
+    "surface": "--fea-md-surface",
+    "surfaceRaised": "--fea-md-surface-raised",
+    "border": "--fea-md-border",
+    "text": "--fea-md-text",
+    "textMuted": "--fea-md-text-muted",
+    "teamPrimary": "--fea-md-team-primary",
+    "teamSecondary": "--fea-md-team-secondary",
+    "badgeText": "--fea-md-badge-text"
+  },
+  "dataSlots": [
+    {
+      "id": "goal.actionPortrait",
+      "target": "goal-detail-card.portrait.image",
+      "value": null,
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "goal.minute",
+      "target": "goal-detail-card.portrait.minuteBadge.minute",
+      "value": "--'",
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "goal.event",
+      "target": "goal-detail-card.portrait.minuteBadge.event",
+      "value": "GOAL",
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "goal.clubCrest",
+      "target": "goal-detail-card.content.header.crest.image",
+      "value": null,
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "goal.clubName",
+      "target": "goal-detail-card.content.header.heading.clubName",
+      "value": "CLUB",
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "goal.scorer",
+      "target": "goal-detail-card.content.body.scorer",
+      "value": "SCORER",
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "goal.assist",
+      "target": "goal-detail-card.content.body.assistRow.assist",
+      "value": "ASSIST",
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "score",
+      "target": "broadcast-score-strip",
+      "value": null,
+      "binding": "external-hook-required"
+    },
+    {
+      "id": "liveTable",
+      "target": "compact-live-table-strip",
+      "value": null,
+      "binding": "external-hook-required"
+    }
+  ],
+  "regions": [
+    {
+      "id": "goal-detail-card",
+      "type": "VisualElement",
+      "classes": [
+        "fea-md-goal-card"
+      ],
+      "children": [
+        {
+          "id": "portrait",
+          "type": "VisualElement",
+          "classes": [
+            "fea-md-goal-portrait"
+          ],
+          "size": {
+            "width": 294,
+            "height": 348,
+            "unit": "px"
+          },
+          "children": [
+            {
+              "id": "image",
+              "type": "Image",
+              "classes": [
+                "fea-md-goal-portrait-image"
+              ],
+              "scaleMode": "scale-and-crop"
+            },
+            {
+              "id": "scrim",
+              "type": "VisualElement",
+              "classes": [
+                "fea-md-goal-portrait-scrim"
+              ]
+            },
+            {
+              "id": "minuteBadge",
+              "type": "VisualElement",
+              "classes": [
+                "fea-md-goal-minute-badge"
+              ],
+              "children": [
+                {
+                  "id": "minute",
+                  "type": "Label",
+                  "classes": [
+                    "fea-md-goal-minute"
+                  ]
+                },
+                {
+                  "id": "event",
+                  "type": "Label",
+                  "classes": [
+                    "fea-md-goal-event"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "content",
+          "type": "VisualElement",
+          "classes": [
+            "fea-md-goal-content"
+          ],
+          "children": [
+            {
+              "id": "header",
+              "type": "VisualElement",
+              "classes": [
+                "fea-md-goal-header"
+              ],
+              "children": [
+                {
+                  "id": "heading",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-md-goal-heading"
+                  ],
+                  "children": [
+                    {
+                      "id": "kicker",
+                      "type": "Label",
+                      "classes": [
+                        "fea-md-goal-kicker"
+                      ],
+                      "placeholder": "GOAL DETAIL"
+                    },
+                    {
+                      "id": "clubName",
+                      "type": "Label",
+                      "classes": [
+                        "fea-md-goal-club-name"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "crest",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-md-goal-crest"
+                  ],
+                  "size": {
+                    "width": 56,
+                    "height": 56,
+                    "unit": "px"
+                  },
+                  "children": [
+                    {
+                      "id": "image",
+                      "type": "Image",
+                      "classes": [
+                        "fea-md-goal-crest-image"
+                      ],
+                      "scaleMode": "scale-to-fit"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "body",
+              "type": "VisualElement",
+              "classes": [
+                "fea-md-goal-body"
+              ],
+              "children": [
+                {
+                  "id": "scorerLabel",
+                  "type": "Label",
+                  "classes": [
+                    "fea-md-goal-scorer-label"
+                  ],
+                  "placeholder": "SCORER"
+                },
+                {
+                  "id": "scorer",
+                  "type": "Label",
+                  "classes": [
+                    "fea-md-goal-scorer"
+                  ]
+                },
+                {
+                  "id": "assistRow",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-md-goal-assist-row"
+                  ],
+                  "children": [
+                    {
+                      "id": "label",
+                      "type": "Label",
+                      "classes": [
+                        "fea-md-goal-assist-label"
+                      ],
+                      "placeholder": "ASSIST"
+                    },
+                    {
+                      "id": "assist",
+                      "type": "Label",
+                      "classes": [
+                        "fea-md-goal-assist"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "teamTint",
+              "type": "VisualElement",
+              "classes": [
+                "fea-md-goal-team-tint"
+              ],
+              "children": [
+                {
+                  "id": "primary",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-md-goal-team-primary"
+                  ],
+                  "colorToken": "--fea-md-team-primary"
+                },
+                {
+                  "id": "secondary",
+                  "type": "VisualElement",
+                  "classes": [
+                    "fea-md-goal-team-secondary"
+                  ],
+                  "colorToken": "--fea-md-team-secondary"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "broadcast-score-strip",
+      "type": "VisualElement",
+      "classes": [
+        "fea-md-broadcast-score-strip"
+      ],
+      "size": {
+        "height": 64,
+        "unit": "px"
+      },
+      "children": [
+        {
+          "id": "competition",
+          "type": "Label",
+          "classes": [
+            "fea-md-score-competition"
+          ],
+          "placeholder": "COMPETITION"
+        },
+        {
+          "id": "home",
+          "type": "VisualElement",
+          "classes": [
+            "fea-md-score-team"
+          ],
+          "children": [
+            {
+              "id": "crest",
+              "type": "Image",
+              "classes": [
+                "fea-md-score-team-crest"
+              ]
+            },
+            {
+              "id": "name",
+              "type": "Label",
+              "classes": [
+                "fea-md-score-team-name"
+              ],
+              "placeholder": "HOME"
+            }
+          ]
+        },
+        {
+          "id": "homeScore",
+          "type": "Label",
+          "classes": [
+            "fea-md-score-value"
+          ],
+          "placeholder": "0"
+        },
+        {
+          "id": "awayScore",
+          "type": "Label",
+          "classes": [
+            "fea-md-score-value"
+          ],
+          "placeholder": "0"
+        },
+        {
+          "id": "away",
+          "type": "VisualElement",
+          "classes": [
+            "fea-md-score-team",
+            "fea-md-score-team--away"
+          ],
+          "children": [
+            {
+              "id": "name",
+              "type": "Label",
+              "classes": [
+                "fea-md-score-team-name"
+              ],
+              "placeholder": "AWAY"
+            },
+            {
+              "id": "crest",
+              "type": "Image",
+              "classes": [
+                "fea-md-score-team-crest"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "clock",
+          "type": "Label",
+          "classes": [
+            "fea-md-score-clock"
+          ],
+          "placeholder": "00:00"
+        }
+      ]
+    },
+    {
+      "id": "compact-live-table-strip",
+      "type": "VisualElement",
+      "classes": [
+        "fea-md-live-table-strip"
+      ],
+      "rowHeight": {
+        "value": 28,
+        "unit": "px"
+      },
+      "children": [
+        {
+          "id": "header",
+          "type": "Label",
+          "classes": [
+            "fea-md-live-table-header"
+          ],
+          "placeholder": "LIVE TABLE"
+        },
+        {
+          "id": "rows",
+          "type": "VisualElement",
+          "repeat": {
+            "count": 5,
+            "binding": "external-hook-required"
+          },
+          "template": {
+            "type": "VisualElement",
+            "classes": [
+              "fea-md-live-table-row"
+            ],
+            "activeClass": "fea-md-live-table-row--active",
+            "children": [
+              {
+                "id": "position",
+                "type": "Label",
+                "classes": [
+                  "fea-md-live-table-position"
+                ],
+                "placeholder": "1"
+              },
+              {
+                "id": "crest",
+                "type": "Image",
+                "classes": [
+                  "fea-md-live-table-crest"
+                ]
+              },
+              {
+                "id": "club",
+                "type": "Label",
+                "classes": [
+                  "fea-md-live-table-club"
+                ],
+                "placeholder": "CLUB"
+              },
+              {
+                "id": "played",
+                "type": "Label",
+                "classes": [
+                  "fea-md-live-table-played"
+                ],
+                "placeholder": "0"
+              },
+              {
+                "id": "points",
+                "type": "Label",
+                "classes": [
+                  "fea-md-live-table-points"
+                ],
+                "placeholder": "0"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

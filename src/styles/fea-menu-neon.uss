@@ -184,17 +184,18 @@
     display: none;
 }
 
-/* FEA SKIN banner, tiklanabilir kapsayici uzerinde gosterilir */
+/* FEA SKIN banner, tiklanabilir kapsayici uzerinde yuksek kontrastla gosterilir */
 #ClickableBannerButton.no_margin.no_padding {
     margin: 0;
-    padding: 4px;
+    padding: 6px;
     min-height: 130px;
     height: 130px;
     border-width: 2px;
     border-color: var(--fea-accent);
     border-radius: var(--fea-radius-card);
-    background-color: var(--fea-club-surface-panel);
+    background-color: var(--fea-surface-card);
     background-image: url("assets/fea/fea-skin-banner.png");
+    background-repeat: no-repeat;
     background-position-x: center;
     background-position-y: center;
     -unity-background-scale-mode: scale-to-fit;
@@ -202,6 +203,65 @@
     transition-property: background-color, border-color;
     transition-duration: 0.12s;
     overflow: hidden;
+}
+
+/* Ana menu ust/alt ufak aksiyon chipleri (Tercihler, Menajer Profilleri vb.) koyu kulup buton gorunumu */
+#intro-panel .buttons-button-primary-default,
+.quick-action-buttons-template-layout .buttons-button-primary-default,
+#intro-panel .continue-button---default,
+#intro-panel .dashboard-hud-continue_button-default {
+    background-color: var(--fea-btn-bg);
+    border-width: 1px;
+    border-color: var(--fea-btn-border);
+    color: var(--fea-btn-text);
+}
+
+#intro-panel .buttons-button-primary-default SIGradient,
+.quick-action-buttons-template-layout .buttons-button-primary-default SIGradient,
+#intro-panel .continue-button---default SIGradient,
+#intro-panel .dashboard-hud-continue_button-default SIGradient,
+#intro-panel SIGradient.continue-button---default {
+    --start-colour: var(--fea-btn-bg);
+    --end-colour: var(--fea-club-surface-raised);
+    background-color: var(--fea-btn-bg);
+}
+
+#intro-panel .buttons-button-primary-default:hover,
+.quick-action-buttons-template-layout .buttons-button-primary-default:hover,
+#intro-panel .continue-button---default:hover,
+#intro-panel .dashboard-hud-continue_button-default:hover {
+    background-color: var(--fea-btn-bg-hover);
+    border-color: var(--fea-btn-border-hover);
+}
+
+#intro-panel .buttons-button-primary-default:hover SIGradient,
+.quick-action-buttons-template-layout .buttons-button-primary-default:hover SIGradient,
+#intro-panel .continue-button---default:hover SIGradient,
+#intro-panel .dashboard-hud-continue_button-default:hover SIGradient {
+    --start-colour: var(--fea-btn-bg-hover);
+    --end-colour: var(--fea-club-surface-light);
+    background-color: var(--fea-btn-bg-hover);
+}
+
+#intro-panel .buttons-button-primary-default .sitext,
+.quick-action-buttons-template-layout .buttons-button-primary-default .sitext,
+#intro-panel .continue-button---default .sitext,
+#intro-panel .dashboard-hud-continue_button-default .sitext {
+    color: var(--fea-btn-text);
+    -unity-font-style: bold;
+}
+
+#intro-panel .buttons-button-secondary-default,
+.quick-action-buttons-template-layout .buttons-button-secondary-default {
+    background-color: var(--fea-surface-raised);
+    border-width: 1px;
+    border-color: var(--fea-glass-border);
+    color: var(--fea-fg-0);
+}
+
+#intro-panel .buttons-button-secondary-default .sitext,
+.quick-action-buttons-template-layout .buttons-button-secondary-default .sitext {
+    color: var(--fea-fg-0);
 }
 
 #ClickableBannerButton.no_margin.no_padding > * {

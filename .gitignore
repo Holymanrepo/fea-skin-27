@@ -16,6 +16,7 @@ logs/
 tools/*/target/
 tools/*/bin/
 tools/*/obj/
+tools/*/node_modules/
 plugins/*/bin/
 
 # Docs/inventory (internal reverse-engineering)

@@ -1,0 +1,469 @@
+/* Fea Skin 27 - Acili (/ /) TV Yayin Skorbordu & Yayinci Kanal Modulu (Clean Room, BepInEx-siz)
+   Hedef VTA: Scoreboard (#scorebar, pid=-6243489578598291996)
+              OverviewHeader (#fea-tv-channel-bug, pid=-7819803725380563227)
+   Kapsam: Trendyol Super Lig, Trendyol 1. Lig (+ diger ligler icin temiz varsayilan) */
+
+/* Sag Ust TV Yayinci Kanal Logosu (3D saha acikken gorunur, Overview kartlarinda gizlenir) */
+#fea-tv-channel-vis.fea-tv-channel-vis {
+    position: absolute;
+    top: 54px;
+    right: 24px;
+    align-items: flex-end;
+    justify-content: flex-start;
+    overflow: visible;
+}
+
+#fea-tv-channel-bug.fea-tv-channel-bug {
+    width: 186px;
+    height: 48px;
+    min-width: 186px;
+    min-height: 48px;
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+/* Ana Skorbord Koku (Seffaf - acili PNG kenarlari sahaya dogrudan oturur) */
+.fea-sb-root {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    width: auto;
+    min-width: 530px;
+    height: 58px;
+    min-height: 58px;
+    margin-top: 2px;
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+    overflow: visible;
+}
+
+#scorebar.fea-sb-bar {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    width: auto;
+    min-width: 530px;
+    height: 58px;
+    min-height: 58px;
+    margin: 0;
+    padding: 0;
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+    overflow: visible;
+}
+
+/* 1. Varsayilan Turnuva Arma Kutusu (Super Lig & 1. Lig modunda sol kanat amblemi devralir) */
+#scorebar .fea-sb-comp-pod {
+    width: 42px;
+    min-width: 42px;
+    max-width: 42px;
+    height: 38px;
+    min-height: 38px;
+    margin-top: 4px;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 4px;
+    padding: 4px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-grow: 0;
+    flex-shrink: 0;
+    background-color: var(--fea-sb-comp-bg);
+    border-radius: var(--fea-sb-radius);
+    border-width: var(--fea-sb-box-border-w);
+    border-color: var(--fea-sb-comp-border);
+    -unity-background-scale-mode: scale-to-fit;
+    overflow: visible;
+}
+
+#scorebar #TemplateContainer.fea-sb-comp-icon {
+    width: 28px;
+    height: 28px;
+    min-width: 28px;
+    min-height: 28px;
+    max-width: 28px;
+    max-height: 28px;
+    margin: 0;
+    padding: 0;
+    flex-grow: 0;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 2. Sol Heykelsi Lig Amblemi + Acili (\) Siyah Kronometre Kanadi + Alt Uzatma (+5) Sekmesi */
+#scorebar .fea-sb-clock-pod {
+    width: var(--fea-sb-clock-w);
+    min-width: var(--fea-sb-clock-w);
+    height: 44px;
+    min-height: 44px;
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: var(--fea-sb-clock-pad-l);
+    padding-right: var(--fea-sb-clock-pad-r);
+    padding-top: 3px;
+    padding-bottom: 0;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-grow: 0;
+    flex-shrink: 0;
+    position: relative;
+    overflow: visible;
+    background-color: var(--fea-sb-clock-bg);
+    border-radius: var(--fea-sb-radius);
+    border-width: var(--fea-sb-box-border-w);
+    border-color: var(--fea-sb-clock-border);
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+#scorebar .fea-sb-clock-row {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+}
+
+#scorebar #playbacktime.fea-sb-clock-text,
+#scorebar #time.fea-sb-clock-text {
+    color: var(--fea-sb-clock-text);
+    font-size: 17px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+}
+
+#scorebar .fea-sb-et-text {
+    color: var(--fea-sb-added-text);
+    background-color: var(--fea-sb-added-bg);
+    font-size: 10px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin-left: 4px;
+    padding-left: 4px;
+    padding-right: 4px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+    border-radius: 2px;
+    white-space: nowrap;
+}
+
+/* Uzatma Dakikasi (+3 / +5): Kronometrenin altinda acili kirmizi TV sekmesi */
+#scorebar #AdditionalTime.fea-sb-added-vis {
+    position: absolute;
+    left: var(--fea-sb-added-left);
+    top: 39px;
+    width: 68px;
+    height: 19px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--fea-sb-added-bg);
+    -unity-background-scale-mode: stretch-to-fill;
+    overflow: visible;
+}
+
+#scorebar #AdditionalTime.fea-sb-added-text {
+    color: var(--fea-sb-added-text);
+    background-color: rgba(0, 0, 0, 0);
+    font-size: 12px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+}
+
+#scorebar .fea-sb-progress {
+    display: none;
+}
+
+/* 3. Acili Ana Karsilasma Seridi: [Ev Kanadi (Arma + Kod + Alt Forma Cizgisi)] [Skor] [Dep Kanadi (Kod + Alt Forma Cizgisi + Arma)] */
+#scorebar .fea-sb-match-pod {
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: center;
+    height: 38px;
+    min-height: 38px;
+    margin-top: 4px;
+    margin-bottom: 0;
+    margin-left: var(--fea-sb-match-overlap);
+    margin-right: 4px;
+    padding: 0;
+    flex-grow: 0;
+    flex-shrink: 0;
+    overflow: visible;
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+}
+
+#scorebar .fea-sb-team-wing {
+    flex-direction: row;
+    align-items: center;
+    width: 150px;
+    min-width: 150px;
+    height: 38px;
+    min-height: 38px;
+    margin: 0;
+    padding-top: 1px;
+    padding-bottom: 0;
+    flex-grow: 0;
+    flex-shrink: 0;
+    background-color: var(--fea-sb-wing-bg);
+    border-width: var(--fea-sb-box-border-w);
+    border-color: var(--fea-sb-frame-border);
+    -unity-background-scale-mode: stretch-to-fill;
+    position: relative;
+    overflow: visible;
+}
+
+#scorebar .fea-sb-team-wing--home {
+    padding-left: 20px;
+    padding-right: 8px;
+    justify-content: space-between;
+}
+
+#scorebar .fea-sb-team-wing--away {
+    padding-left: 8px;
+    padding-right: 22px;
+    justify-content: space-between;
+}
+
+#scorebar .fea-sb-crest-slot {
+    width: 26px;
+    height: 26px;
+    min-width: 26px;
+    min-height: 26px;
+    max-width: 26px;
+    max-height: 26px;
+    padding: 0;
+    flex-grow: 0;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    overflow: visible;
+}
+
+#scorebar .fea-sb-crest-slot--home {
+    margin-right: 6px;
+    margin-left: 0;
+}
+
+#scorebar .fea-sb-crest-slot--away {
+    margin-left: 6px;
+    margin-right: 0;
+}
+
+#scorebar .fea-sb-crest-img {
+    width: 24px;
+    height: 24px;
+    min-width: 24px;
+    min-height: 24px;
+    max-width: 24px;
+    max-height: 24px;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+}
+
+#scorebar .fea-sb-team-inner {
+    min-width: 64px;
+    height: 38px;
+    min-height: 38px;
+    margin: 0;
+    padding-left: 4px;
+    padding-right: 4px;
+    padding-top: 0;
+    padding-bottom: 3px;
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+#scorebar .fea-sb-team-code {
+    color: var(--fea-sb-team-text);
+    font-size: 17px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Takim Kodunun Tam Altindaki Yatay 2-Renkli Canli Forma Cizgisi (GS: Sari-Kirmizi, FB: Lacivert-Sari, BJK: Siyah-Beyaz) */
+#scorebar .fea-sb-kit-strip {
+    position: absolute;
+    bottom: 1px;
+    width: 48px;
+    min-width: 48px;
+    max-width: 48px;
+    height: 3px;
+    min-height: 3px;
+    max-height: 3px;
+    margin: 0;
+    padding: 0;
+    flex-direction: row;
+    flex-grow: 0;
+    flex-shrink: 0;
+    border-width: 0;
+    overflow: hidden;
+}
+
+#scorebar .fea-sb-kit-half {
+    width: 24px;
+    height: 3px;
+    min-height: 3px;
+    flex-grow: 1;
+    margin: 0;
+    padding: 0;
+}
+
+#scorebar .fea-sb-kit-swatch {
+    width: 100%;
+    height: 3px;
+    flex-grow: 1;
+    margin: 0;
+    padding: 0;
+}
+
+#scorebar .fea-sb-redcards {
+    position: absolute;
+    top: 3px;
+    height: 4px;
+    min-height: 4px;
+    width: 84%;
+    align-items: center;
+}
+
+#scorebar .fea-sb-redcards--home {
+    right: 4px;
+    left: auto;
+    justify-content: flex-end;
+}
+
+#scorebar .fea-sb-redcards--away {
+    left: 4px;
+    right: auto;
+    justify-content: flex-start;
+}
+
+/* Merkez Bordo-Kirmizi Skor Haznesi (#time-bar: 2 | 3) */
+#scorebar #time-bar.fea-sb-score-pod {
+    width: 92px;
+    min-width: 92px;
+    height: 38px;
+    min-height: 38px;
+    margin: 0;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 1px;
+    padding-bottom: 0;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-grow: 0;
+    flex-shrink: 0;
+    background-color: var(--fea-sb-score-bg);
+    border-left-width: var(--fea-sb-box-border-w);
+    border-right-width: var(--fea-sb-box-border-w);
+    border-left-color: var(--fea-sb-score-border);
+    border-right-color: var(--fea-sb-score-border);
+    border-radius: 0;
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+#scorebar .fea-sb-score-digit {
+    min-width: 24px;
+    color: var(--fea-sb-score-text);
+    font-size: 21px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+}
+
+#scorebar .fea-sb-score-sep {
+    width: var(--fea-sb-sep-width);
+    min-width: var(--fea-sb-sep-width);
+    height: var(--fea-sb-sep-height);
+    background-color: var(--fea-sb-sep-bg);
+    color: var(--fea-sb-sep-text);
+    font-size: var(--fea-sb-sep-font-size);
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin-left: 8px;
+    margin-right: 8px;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding: 0;
+    border-radius: 1px;
+}
+
+/* 4. Rovans Toplam Skor (AGG) Blogu */
+#scorebar .fea-sb-agg-vis {
+    flex-direction: row;
+    align-items: flex-start;
+    flex-shrink: 0;
+    margin-top: 4px;
+}
+
+#scorebar .fea-sb-agg-pod {
+    height: 38px;
+    min-height: 38px;
+    margin: 0;
+    padding-left: 10px;
+    padding-right: 10px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    background-color: #11141c;
+    border-top-width: 2px;
+    border-top-color: #e30613;
+    border-radius: 3px;
+}
+
+#scorebar .fea-sb-agg-scores {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+#scorebar .fea-sb-agg-digit,
+#scorebar .fea-sb-agg-sep {
+    color: #f8fafc;
+    font-size: 14px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin: 0;
+    padding-left: 1px;
+    padding-right: 1px;
+}
+
+#scorebar .fea-sb-agg-label {
+    color: #ffffff;
+    background-color: #e30613;
+    font-size: 10px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin-left: 6px;
+    padding-left: 4px;
+    padding-right: 4px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+    border-radius: 2px;
+}

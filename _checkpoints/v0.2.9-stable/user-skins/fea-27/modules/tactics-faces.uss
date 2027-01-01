@@ -1,0 +1,425 @@
+/* ============================================================================
+   Fea Skin 27 - Taktik Saha Oyuncu Yuzleri & Forma (tactics-faces.uss)
+   Vanilla FM27 Tactics token ve secicilerinden temiz-oda port.
+   ============================================================================ */
+
+/* ============================================================================
+   6. CLEAN-ROOM TACTICS PITCH PLAYER CARD
+      Top Row: [GK-Only Boots] + [Borderless Cut-out Face] + [Tucked 2D Kit + #]
+               + [Right-Stacked IP (top) / OOP (bottom) Role Movement Badges]
+      Card:    100% Full-Size Crisp Vanilla Stars + Unobstructed Player Name
+      Bottom:  Outfield-Only Colored L+R Boots cleanly BELOW the card border
+   ============================================================================ */
+.fea-pitch-card-host {
+  position: relative;
+  overflow: visible;
+}
+
+/* Stacked Role Movement Icons (IP/OOP) sized and centred against the face. */
+.fea-pitch-role-icons-col {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  /* Straddles the face: pink badge on the left, green on the right. */
+  position: absolute;
+  left: 50%;
+  top: -16px;
+  width: 70px;
+  height: 48px;
+  margin-left: -35px;
+  margin-top: 0;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  overflow: visible;
+}
+
+.fea-pitch-role-item {
+  width: 14px;
+  height: 14px;
+  max-width: 14px;
+  max-height: 14px;
+  overflow: hidden;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0;
+  margin-bottom: 0;
+  flex-shrink: 0;
+}
+
+/* The two badges kept their native size and overlapped on narrow cards. */
+.fea-pitch-role-item * {
+  width: 14px;
+  height: 14px;
+  max-width: 14px;
+  max-height: 14px;
+}
+
+.fea-pitch-hero-left {
+  /* Back in normal flow: absolute positioning of the face made edge cards
+     (right back) shift a little on every layout pass. */
+  position: relative;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: center;
+  margin-left: auto;
+  margin-right: auto;
+  align-self: center;
+  flex-shrink: 0;
+  overflow: visible;
+}
+
+/* The goalkeeper's 2D shirt duplicated the (now hidden) kit overlay.
+   Only our own elements are targeted: FM's shared shirt classes are used on
+   other screens (match day) and must not be hidden globally. */
+#fea-pitch-kit-gk-img,
+.fea-pitch-kit-gk-img {
+  display: none;
+}
+
+.fea-pitch-empty {
+  width: 0;
+  height: 0;
+  display: none;
+}
+
+/* GK-only boots on left of face (never clips off bottom pitch edge) */
+.fea-pitch-gk-boots-switch {
+  /* Absolutely placed so the keeper's face stays centred. */
+  position: absolute;
+  right: auto;
+  left: -30px;
+  top: 10px;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin-right: 0;
+  flex-shrink: 0;
+}
+
+.fea-pitch-boots-gk {
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin-right: 1px;
+  flex-shrink: 0;
+  /* Same dark pill as the outfield boots. */
+  background-color: rgba(8, 13, 24, 0.84);
+  border-width: 1px;
+  border-color: rgba(255, 255, 255, 0.16);
+  border-radius: 6px;
+  padding-left: 4px;
+  padding-right: 4px;
+  padding-top: 1px;
+  padding-bottom: 1px;
+}
+
+/* Outfield-only boots floating cleanly directly BELOW the card border */
+.fea-pitch-boots-bottom {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -16px;
+  height: 16px;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+}
+
+.fea-pitch-bottom-boots-switch {
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+}
+
+.fea-pitch-boots-pill {
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(8, 13, 24, 0.84);
+  border-width: 1px;
+  border-color: rgba(255, 255, 255, 0.16);
+  border-radius: 6px;
+  padding-left: 4px;
+  padding-right: 4px;
+  padding-top: 1px;
+  padding-bottom: 1px;
+}
+
+.fea-pitch-boot-slot {
+  width: 11px;
+  height: 15px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.fea-boot-icon {
+  width: 10px;
+  height: 14px;
+  -unity-background-scale-mode: scale-to-fit;
+}
+
+/* Borderless Cut-out Player Face Portrait sitting flush on top of the role bar */
+.fea-pitch-face-remap {
+  width: 44px;
+  height: 44px;
+  overflow: hidden;
+  border-radius: 0;
+  border-width: 0;
+  background-color: rgba(0, 0, 0, 0);
+  align-items: flex-end;
+  justify-content: center;
+  align-self: center;
+  margin-left: auto;
+  margin-right: auto;
+  /* Keep the bottom of the face just above the role text. */
+  margin-bottom: 0px;
+  margin-top: -6px;
+  flex-shrink: 0;
+}
+
+.fea-pitch-face-portrait {
+  width: 44px;
+  height: 44px;
+}
+
+/* Tightly-Tucked Match-Adaptive Real 2D Kit Overlay inside FMTacticsShirt */
+.fea-pitch-shirt-host {
+  /* Invisible instead of removed: the shirt button underneath is what opens
+     FM's player instructions, so the face has to stay clickable. */
+  position: absolute;
+  left: 50%;
+  top: -6px;
+  width: 44px;
+  height: 44px;
+  margin-left: -22px;
+  opacity: 0;
+  overflow: hidden;
+}
+
+.fea-pitch-shirt-host .fm-tactics-shirt-kit-image,
+.fea-pitch-shirt-host .fm-tactics-shirt-number {
+  opacity: 0;
+}
+
+.fea-pitch-kit-wrap,
+.fea-pitch-kit-switch,
+.fea-pitch-kit-outfield,
+.fea-pitch-kit-slot {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+}
+
+/* The 2D kit overlay crowded the player card, so it is hidden. The face, the
+   role bar and the shirt number stay readable without it. */
+.fea-pitch-kit-2d {
+  display: none;
+}
+
+.fea-pitch-kit-num {
+  display: none;
+}
+
+/* Centre the role text under the face. */
+.fea-pitch-card-host .tactics-pitch-role-container {
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* Match Screen Formation IP / OOP & In-Match Position Cell player faces:
+   Replaces the 2D kit inside the `Shirt` slot with a centred, clipped portrait
+   that never overflows or overlaps the Rating/Position bar or Name label. */
+.fea-formation-face-slot {
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  min-height: 32px;
+  max-width: 32px;
+  max-height: 32px;
+  flex-shrink: 0;
+  align-self: center;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding-top: 0;
+  padding-bottom: 0;
+  margin-top: 0;
+  margin-bottom: 2px;
+}
+
+.fea-formation-face-slot-compact {
+  width: 28px;
+  height: 28px;
+  min-width: 28px;
+  min-height: 28px;
+  max-width: 28px;
+  max-height: 28px;
+  margin-bottom: 5px;
+}
+
+.fea-formation-face-slot-tile {
+  width: 26px;
+  height: 26px;
+  min-width: 26px;
+  min-height: 26px;
+  max-width: 26px;
+  max-height: 26px;
+  margin-bottom: 0;
+}
+
+.fea-formation-face-wrap,
+.fea-match-face {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  max-width: 100%;
+  max-height: 100%;
+  flex-shrink: 0;
+  align-self: center;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  display: flex;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+  border-bottom-left-radius: 16px;
+  border-bottom-right-radius: 16px;
+  background-color: rgba(8, 13, 24, 0.72);
+  border-top-width: 1px;
+  border-right-width: 1px;
+  border-bottom-width: 1px;
+  border-left-width: 1px;
+  border-top-color: var(--fea-glass-border);
+  border-right-color: var(--fea-glass-border);
+  border-bottom-color: var(--fea-glass-border);
+  border-left-color: var(--fea-glass-border);
+}
+
+.fea-formation-face-wrap > *,
+.fea-formation-face-portrait,
+.fea-match-face > * {
+  width: 100%;
+  height: 100%;
+  flex-grow: 1;
+  align-self: stretch;
+  overflow: hidden;
+}
+
+.fea-formation-face-wrap #PersonPicture,
+.fea-formation-face-wrap #PersonPicture *,
+.fea-match-face #PersonPicture,
+.fea-match-face #PersonPicture * {
+  background-color: rgba(0, 0, 0, 0);
+  border-width: 0;
+}
+
+.fea-formation-face-wrap #PersonImage,
+.fea-match-face #PersonImage {
+  margin-top: 0;
+  margin-bottom: 0;
+  margin-left: 0;
+  margin-right: 0;
+  scale: 1 1;
+  -unity-background-scale-mode: scale-to-fit;
+}
+
+/* Alt kadro satırı yüz kutusu (VTA yaması: TeamFormationSubsRow -> fea-subs-face-slot) */
+.fea-subs-face-slot {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  max-width: 44px;
+  max-height: 44px;
+  flex-shrink: 0;
+  overflow: visible;
+  align-items: center;
+  justify-content: center;
+}
+
+.fea-subs-face-slot .fea-match-face,
+.fea-subs-face-slot #PersonImage {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  max-width: 44px;
+  max-height: 44px;
+  display: flex;
+  visibility: visible;
+  opacity: 1;
+  overflow: hidden;
+  margin-top: 0;
+  margin-bottom: 0;
+  margin-left: 0;
+  margin-right: 0;
+  scale: 1 1;
+  -unity-background-scale-mode: scale-and-crop;
+}
+
+/* 2D forma katmanı alt kadro bağlamında gizli kalır */
+#SubsShirt,
+.base-template-grow.margin-global-gap-extra-small FMTacticsShirt {
+  display: none;
+}
+
+/* Takım Konuşması / kenar sesleniş hücrelerinde forma ikonu yerine oyuncu yüzü */
+.fea-kit-hidden,
+.fea-shout-kit-hidden {
+  display: none;
+}
+
+.fea-kit-face-slot {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  align-self: center;
+  overflow: hidden;
+  margin-right: 4px;
+}
+
+/* Takım Haberleri / Tahmini Diziliş mini sahası: yüz altı kompakt kapsül */
+.fea-tile-face-capsule {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1px;
+  padding: 1px 4px;
+  max-width: 78px;
+  min-height: 0;
+  border-radius: 6px;
+  background-color: rgba(8, 10, 14, 0.86);
+  align-self: center;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.fea-tile-role {
+  font-size: 7px;
+  -unity-font-style: bold;
+  color: #f5c542;
+  margin-right: 0;
+  margin-bottom: -1px;
+  white-space: nowrap;
+}
+
+.fea-tile-surname {
+  font-size: 8px;
+  color: #ffffff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 72px;
+}

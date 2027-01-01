@@ -1,0 +1,541 @@
+/* Fea Skin 27 - Post-Match & Dressing Room Summary
+   Clean-room USS/layout skeleton. All component selectors use .fea-ft-*.
+   Live post-match feeds and player-rating bindings are NON-FUNCTIONAL without
+   an external runtime hook. This module provides frames, slots and tokens only. */
+
+:root {
+    --fea-ft-surface: var(--fea-btn-bg);
+    --fea-ft-surface-raised: var(--fea-btn-bg-hover);
+    --fea-ft-surface-muted: var(--fea-club-bg);
+    --fea-ft-border: var(--fea-btn-border);
+    --fea-ft-border-subtle: rgba(203, 213, 225, 0.22);
+    --fea-ft-text: var(--fea-btn-text);
+    --fea-ft-text-muted: #cbd5e1;
+    --fea-ft-team-primary: var(--fea-club-primary);
+    --fea-ft-team-secondary: var(--fea-club-secondary);
+    --fea-ft-positive: #34d399;
+    --fea-ft-neutral: #94a3b8;
+    --fea-ft-negative: #fb7185;
+}
+
+.fea-ft-shell {
+    flex-direction: column;
+    width: 100%;
+    min-height: 760px;
+    padding: 12px;
+    background-color: var(--fea-ft-surface-muted);
+}
+
+.fea-ft-card {
+    flex-direction: column;
+    margin-bottom: 10px;
+    padding: 12px;
+    background-color: var(--fea-ft-surface);
+    border-width: 1px;
+    border-color: var(--fea-ft-border-subtle);
+    border-top-color: var(--fea-ft-team-primary);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.fea-ft-card-title {
+    margin-bottom: 10px;
+    color: var(--fea-ft-text);
+    font-size: 13px;
+    -unity-font-style: bold;
+    white-space: nowrap;
+}
+
+.fea-ft-caption {
+    color: var(--fea-ft-text-muted);
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+/* Score and venue header -------------------------------------------------- */
+
+.fea-ft-score-header {
+    flex-direction: column;
+    margin-bottom: 12px;
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-top: 12px;
+    padding-bottom: 10px;
+    background-color: var(--fea-ft-surface);
+    border-width: 1px;
+    border-color: var(--fea-ft-border-subtle);
+    border-top-width: 3px;
+    border-top-color: var(--fea-ft-team-primary);
+    border-radius: 8px;
+}
+
+.fea-ft-score-main {
+    flex-direction: row;
+    align-items: center;
+    min-height: 96px;
+}
+
+.fea-ft-team {
+    flex-direction: row;
+    align-items: center;
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+}
+
+.fea-ft-team--away {
+    justify-content: flex-end;
+}
+
+.fea-ft-team-crest {
+    width: 64px;
+    height: 64px;
+    min-width: 64px;
+    min-height: 64px;
+    margin-right: 12px;
+    flex-shrink: 0;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.fea-ft-team--away .fea-ft-team-crest {
+    margin-left: 12px;
+    margin-right: 0;
+}
+
+.fea-ft-team-content {
+    flex-direction: column;
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+}
+
+.fea-ft-team--away .fea-ft-team-content {
+    align-items: flex-end;
+}
+
+.fea-ft-team-name {
+    color: var(--fea-ft-text);
+    font-size: 19px;
+    -unity-font-style: bold;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.fea-ft-team-scorers {
+    margin-top: 7px;
+    color: var(--fea-ft-text-muted);
+    font-size: 12px;
+    white-space: normal;
+}
+
+.fea-ft-scoreline {
+    width: 150px;
+    min-width: 150px;
+    max-width: 150px;
+    margin-left: 16px;
+    margin-right: 16px;
+    color: var(--fea-ft-text);
+    font-size: 42px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+}
+
+.fea-ft-meta-strip {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    min-height: 28px;
+    padding-top: 8px;
+    border-top-width: 1px;
+    border-top-color: var(--fea-ft-border-subtle);
+}
+
+.fea-ft-meta-item {
+    margin-left: 14px;
+    margin-right: 14px;
+    color: var(--fea-ft-text-muted);
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.fea-ft-columns {
+    flex-direction: row;
+    flex-grow: 1;
+}
+
+.fea-ft-left-column,
+.fea-ft-right-column {
+    flex-direction: column;
+    width: 360px;
+    min-width: 360px;
+    max-width: 360px;
+    flex-shrink: 0;
+}
+
+.fea-ft-left-column {
+    margin-right: 12px;
+}
+
+.fea-ft-center-column {
+    flex-direction: column;
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 660px;
+}
+
+.fea-ft-right-column {
+    margin-left: 12px;
+}
+
+/* Manager summary and team-talk reaction --------------------------------- */
+
+.fea-ft-manager-name {
+    margin-bottom: 6px;
+    color: var(--fea-ft-text);
+    font-size: 17px;
+    -unity-font-style: bold;
+}
+
+.fea-ft-manager-copy {
+    min-height: 72px;
+    color: var(--fea-ft-text-muted);
+    font-size: 12px;
+    white-space: normal;
+}
+
+.fea-ft-talk-reaction-track {
+    flex-direction: row;
+    height: 10px;
+    min-height: 10px;
+    max-height: 10px;
+    margin-top: 6px;
+    margin-bottom: 8px;
+    background-color: var(--fea-ft-surface-raised);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.fea-ft-talk-reaction-positive {
+    flex-grow: 60;
+    background-color: var(--fea-ft-positive);
+}
+
+.fea-ft-talk-reaction-neutral {
+    flex-grow: 25;
+    background-color: var(--fea-ft-neutral);
+}
+
+.fea-ft-talk-reaction-negative {
+    flex-grow: 15;
+    background-color: var(--fea-ft-negative);
+}
+
+.fea-ft-talk-reaction-legend {
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+/* Player rating, stats and reaction table -------------------------------- */
+
+.fea-ft-player-table {
+    flex-direction: column;
+}
+
+.fea-ft-player-row {
+    flex-direction: row;
+    align-items: center;
+    min-height: 34px;
+    border-top-width: 1px;
+    border-top-color: var(--fea-ft-border-subtle);
+}
+
+.fea-ft-player-row--header {
+    min-height: 28px;
+    border-top-width: 0;
+    background-color: var(--fea-ft-surface-raised);
+}
+
+.fea-ft-player-name {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    padding-left: 6px;
+    color: var(--fea-ft-text);
+    font-size: 11px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.fea-ft-player-rating {
+    width: 48px;
+    min-width: 48px;
+    color: var(--fea-ft-text);
+    font-size: 12px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}
+
+.fea-ft-player-stats {
+    width: 92px;
+    min-width: 92px;
+    color: var(--fea-ft-text-muted);
+    font-size: 10px;
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+}
+
+.fea-ft-player-reaction {
+    width: 74px;
+    min-width: 74px;
+    padding-right: 6px;
+    color: var(--fea-ft-text);
+    font-size: 10px;
+    -unity-text-align: middle-right;
+    white-space: nowrap;
+}
+
+/* Lead story and 16:9 media slot ----------------------------------------- */
+
+.fea-ft-story-card {
+    padding: 16px;
+    background-color: var(--fea-ft-surface);
+    border-width: 1px;
+    border-color: var(--fea-ft-border-subtle);
+    border-top-width: 2px;
+    border-top-color: var(--fea-ft-team-secondary);
+    border-radius: 8px;
+}
+
+.fea-ft-story-kicker {
+    margin-bottom: 8px;
+    padding-left: 6px;
+    border-left-width: 2px;
+    border-left-color: var(--fea-ft-team-primary);
+    color: var(--fea-ft-text-muted);
+    font-size: 11px;
+    -unity-font-style: bold;
+}
+
+.fea-ft-story-headline {
+    margin-bottom: 12px;
+    color: var(--fea-ft-text);
+    font-size: 28px;
+    -unity-font-style: bold;
+    white-space: normal;
+}
+
+.fea-ft-story-summary {
+    min-height: 96px;
+    margin-bottom: 14px;
+    color: var(--fea-ft-text-muted);
+    font-size: 13px;
+    white-space: normal;
+}
+
+.fea-ft-story-photo {
+    position: relative;
+    width: 640px;
+    height: 360px;
+    min-width: 640px;
+    min-height: 360px;
+    max-width: 100%;
+    max-height: 360px;
+    align-self: center;
+    background-color: var(--fea-ft-surface-muted);
+    border-width: 1px;
+    border-color: var(--fea-ft-border);
+    border-radius: 6px;
+    overflow: hidden;
+    -unity-background-scale-mode: scale-and-crop;
+}
+
+.fea-ft-story-photo-image {
+    width: 100%;
+    height: 100%;
+    -unity-background-scale-mode: scale-and-crop;
+    -unity-background-image-tint-color: rgba(255, 255, 255, 1);
+}
+
+.fea-ft-story-photo-caption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    min-height: 38px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 10px;
+    background-color: var(--fea-club-scrim-secondary);
+    color: var(--fea-ft-text);
+    font-size: 11px;
+}
+
+/* Horizontal comparison stat bars ---------------------------------------- */
+
+.fea-ft-stat-row {
+    flex-direction: column;
+    min-height: 66px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    border-top-width: 1px;
+    border-top-color: var(--fea-ft-border-subtle);
+}
+
+.fea-ft-stat-values {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 7px;
+}
+
+.fea-ft-stat-value {
+    width: 58px;
+    min-width: 58px;
+    color: var(--fea-ft-text);
+    font-size: 12px;
+    -unity-font-style: bold;
+}
+
+.fea-ft-stat-value--away {
+    -unity-text-align: middle-right;
+}
+
+.fea-ft-stat-label {
+    flex-grow: 1;
+    color: var(--fea-ft-text-muted);
+    font-size: 11px;
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+}
+
+.fea-ft-stat-bars {
+    flex-direction: row;
+    height: 8px;
+    min-height: 8px;
+    max-height: 8px;
+}
+
+.fea-ft-stat-track {
+    width: 50%;
+    height: 8px;
+    background-color: var(--fea-ft-surface-raised);
+    overflow: hidden;
+}
+
+.fea-ft-stat-track--home {
+    margin-right: 2px;
+    border-radius: 4px;
+}
+
+.fea-ft-stat-track--away {
+    margin-left: 2px;
+    border-radius: 4px;
+}
+
+.fea-ft-stat-fill--home {
+    height: 8px;
+    background-color: var(--fea-ft-team-primary);
+}
+
+.fea-ft-stat-fill--away {
+    height: 8px;
+    background-color: var(--fea-ft-team-secondary);
+}
+
+/* Compact league standings footer ---------------------------------------- */
+
+.fea-ft-standings {
+    flex-direction: column;
+}
+
+.fea-ft-standings-row {
+    flex-direction: row;
+    align-items: center;
+    min-height: 28px;
+    padding-left: 4px;
+    padding-right: 4px;
+    border-top-width: 1px;
+    border-top-color: var(--fea-ft-border-subtle);
+    color: var(--fea-ft-text-muted);
+    font-size: 11px;
+}
+
+.fea-ft-standings-row--active {
+    background-color: var(--fea-club-primary-a16);
+    border-left-width: 2px;
+    border-left-color: var(--fea-ft-team-primary);
+    color: var(--fea-ft-text);
+}
+
+.fea-ft-standings-position {
+    width: 26px;
+    min-width: 26px;
+    -unity-text-align: middle-center;
+}
+
+.fea-ft-standings-crest {
+    width: 18px;
+    height: 18px;
+    min-width: 18px;
+    min-height: 18px;
+    margin-right: 7px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.fea-ft-standings-club {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.fea-ft-standings-played {
+    width: 32px;
+    min-width: 32px;
+    -unity-text-align: middle-right;
+}
+
+.fea-ft-standings-points {
+    width: 38px;
+    min-width: 38px;
+    color: var(--fea-ft-text);
+    -unity-font-style: bold;
+    -unity-text-align: middle-right;
+}
+
+
+/* Visual defect overrides (v0.3.5-draft) ---------------------------------- */
+/* xG history header: allow wrapping instead of clipping in tile headers. */
+.tile-content .body-xs-strong {
+    min-width: 0;
+    white-space: normal;
+    overflow: visible;
+}
+
+/* Live-score club/nation labels: keep ellipsis and prevent flex clipping. */
+.club-cell-medium,
+.nation-cell-medium {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.club-cell-medium .cell-primary-text,
+.nation-cell-medium .cell-primary-text {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* SYRYP is the native Turkish localization abbreviation for Final Third
+   Passes (OPPDA); it is intentionally not replaced or hidden. This guard only
+   prevents nowrap labels from being clipped without changing their text. */
+.content-no-wrap {
+    min-width: 0;
+    max-width: 100%;
+}

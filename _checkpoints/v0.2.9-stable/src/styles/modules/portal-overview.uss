@@ -1,0 +1,90 @@
+/* Modul 4 - Ana Ekran / Portal (Overview)
+   Yontem: USS override. Bundle patch yok. */
+
+.fm27-portal-shortcut {
+    min-width: 0;
+}
+
+.fm27-portal-snapshot-xi {
+    min-width: 0;
+}
+
+.fm27-transfer-overview-window {
+    min-height: 32px;
+}
+
+#OverviewTitleBar {
+    min-height: 0;
+}
+
+#continue-button {
+    min-width: 0;
+}
+
+.continue-button---default {
+    min-width: 0;
+}
+
+.dashboard-hud-continue_button-default {
+    min-width: 0;
+}
+
+.layout-tile-interaction-button-background {
+    border-radius: var(--fea-radius-m);
+}
+
+.main-navigation-overview-container {
+    min-width: 0;
+}
+
+.main-navigation-button {
+    min-width: 0;
+}
+
+.sibutton {
+    min-width: 0;
+}
+
+#BookmarkButton {
+    min-height: 24px;
+}
+
+.bookmarks-button {
+    min-height: 24px;
+}
+
+.bookmark-label {
+    min-width: 0;
+}
+
+.bookmark-edit-panel {
+    min-width: 0;
+}
+
+.edit-bookmark-item-container {
+    min-height: 34px;
+}
+
+#BindingExpect_MainMenuLoadMostRecentTile_8x4 {
+    min-width: 0;
+}
+
+#club_name_data {
+    max-width: 470px;
+}
+
+#PlayerHappiness {
+    min-height: 0;
+}
+
+.layout-tile-base-container {
+    min-height: 0;
+}
+
+.flex-grow-class {
+    min-width: 0;
+}
+
+.tile-content {
+    padding: 0;
+}

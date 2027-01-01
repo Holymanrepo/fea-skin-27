@@ -1,0 +1,105 @@
+# competitionIds=16,17,109288,1301407,18,19,914522,914523
+
+#FRANCE
+
+Auxerre -> 824:AUX
+AS Monaco -> 826:MON
+FC Metz -> 844:METZ
+FC Nantes -> 846:NAN
+Le Havre AC -> 856:HAC
+LOSC -> 858:LILLE
+OGC Nice -> 862:NCE
+OL -> 865:OL
+Olympique de Marseille -> 866:OM
+Paris FC -> 867:PFC
+Paris SG -> 868:PSG
+RC Lens -> 871:LENS
+Strasbourg -> 872:RCSA
+Angers SCO -> 875:SCO
+Rennes -> 884:REN
+Toulouse FC -> 886:TFC
+FC Lorient -> 2005:LOR
+Brest -> 2061:BRE
+Nancy -> 827:NAN2
+Saint-Étienne -> 828:ASSE
+Amiens SC -> 831:AMI
+EA Guingamp -> 840:EAG
+Grenoble -> 852:GF38
+Le Mans FC -> 857:LEM
+Montpellier -> 859:MHSC
+Red Star FC -> 873:RDF
+SC Bastia -> 876:SCB
+Troyes -> 1971:ESTAC
+Clermont Foot -> 1992:CF63
+US Boulogne CO -> 2002:USB
+Reims -> 2047:SDR
+Rodez -> 2048:RAF
+Laval MFC -> 2062:LAV
+USL Dunkerque -> 2072:USLD
+Pau FC -> 2090:PAU
+FC Annecy -> 85052735:ANN
+Dijon FCO -> 839:DFCO
+Châteauroux -> 855:CHA
+FC Rouen -> 874:ROU
+SM Caen -> 877:SMC
+Stade Briochin -> 878:SB29
+Valenciennes -> 888:VAFC
+Bourg en Bresse -> 1980:FBBP
+FC Sochaux -> 2009:FCSM
+US Orléans -> 2075:USO
+FC Versailles -> 2083:VERS
+FC Villefranche -> 2085:FCVB
+Concarneau -> 3501956:CONC
+Quevilly-Rouen -> 50034825:QRM
+FC Fleury 91 -> 50039209:FLE
+Le Puy Foot 43 -> 85060443:PUY
+Paris 13 Atlético -> 2000020415:P13
+SC Aubagne -> 2000475359:AUB
+AS Beauvais Oise -> 834:BEA
+SAS Epinal -> 881:EPI
+FC Dieppe -> 1958:DIE
+US Chantilly -> 1986:CHA2
+FCSR Haguenau -> 2017:HAG
+Blois Foot 41 -> 8162152:BLO
+Biesheim ASC -> 8162193:BIE
+St-Pryvé St-Hilaire -> 8449786:SPH
+AS Furiani-Agliani -> 34003188:FUR
+SR Colmar -> 50050954:COL
+Entente Feignies -> 50051200:FEI
+Wasquehal -> 50068554:WAS
+FC Chambly -> 85066817:CHA3
+Bourges FC -> 2000096987:BOU
+US Thionville -> 2000124441:THI
+FC Borgo -> 2000204920:BOR
+AS Cannes -> 825:CAN
+Istres FC -> 854:IST
+Nîmes -> 860:NIM
+US Lusitanos -> 2052:LUS
+AS Saint-Priest -> 2054:ASP
+US Créteil -> 2069:CRE
+Andrézieux -> 8426573:AND
+FC Rousset -> 49034221:ROU2
+SC Toulon -> 50046914:TOU
+GFA Rumilly -> 50073364:RUM
+EFC Fréjus -> 85038848:FREJ
+GOAL FC -> 2000020418:GOAL
+Football Club 93 -> 2000035141:FC93
+Hyères FC -> 2000107798:HYE
+Limonest Dardilly -> 2000171066:LIM
+RC Grasse -> 2000469079:GRA
+Bordeaux -> 851:FCGB
+Voltigeurs Châteaubriant -> 1987:VCH
+Angoulême -> 2037:ANG
+US Saint-Malo -> 2051:USSM
+US Avranches -> 2068:AVR
+US Granville -> 2091:GRAN
+SCS Locminé -> 3502139:LOC
+Olympique Saumur -> 3503463:SAU
+Vendée Les Herbiers -> 6201846:VHF
+Avrion Bayonnais -> 8430419:BAY
+FC Chauray -> 8438823:CHA4
+Dinan Léhon FC -> 34003166:DIN
+FC Lorient 2 -> 48038839:LOR2
+Stade Poitevin FC -> 85042138:SPF
+FC Montlouis -> 2000035150:MON2
+Vendée FC -> 2000473806:VFC

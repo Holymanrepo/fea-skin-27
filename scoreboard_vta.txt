@@ -1,0 +1,56 @@
+[UnityEngine.UIElements.UXML] name='' id=-456256390 classes='' rid=1000
+  [SI.UI.ComponentElement] name='' id=2135254243 classes='align-self-center-class fea-sb-root' rid=1001
+    [SI.Bindable.BindingExpectComponent] name='' id=-1089336715 classes='' rid=1002
+    [SI.Bindable.BindingRemapperComponent] name='' id=1684496286 classes='' rid=1003
+    [UnityEngine.UIElements.VisualElement] name='' id=163361991 classes='row-direction-always-normal fea-sb-bar' rid=1004
+      [UnityEngine.UIElements.VisualElement] name='' id=965302740 classes='row-direction-always-normal fea-sb-comp-pod' rid=1006
+        [TemplateAsset] name='' id=246109194 classes='fea-sb-comp-icon' rid=1013
+      [UnityEngine.UIElements.VisualElement] name='' id=-2076965850 classes='fea-sb-clock-pod' rid=1007
+        [UnityEngine.UIElements.VisualElement] name='' id=-1543460690 classes='row-direction-always-normal fea-sb-clock-row' rid=1015
+          [SI.Bindable.BindableSwitchElement] name='' id=1763877471 classes='' rid=1027
+            [SI.Bindable.SIText] name='' id=-744885959 classes='sitext fea-sb-clock-text' rid=1049
+            [SI.Bindable.SIText] name='' id=2028947042 classes='sitext fea-sb-clock-text' rid=1050
+          [SI.Bindable.SIVisible] name='' id=1495441882 classes='' rid=1028
+            [SI.Bindable.SIVisible] name='' id=-1281757137 classes='' rid=1052
+              [SI.Bindable.SIText] name='' id=-1285123155 classes='sitext fea-sb-et-text' rid=1080
+          [SI.Bindable.SIVisible] name='' id=1227006293 classes='fea-sb-added-vis' rid=1029
+            [SI.Bindable.SIText] name='' id=-1818628315 classes='sitext fea-sb-added-text' rid=1054
+        [SI.Bindable.SIProgressBar] name='' id=1946199839 classes='fea-sb-progress' rid=1016
+      [UnityEngine.UIElements.VisualElement] name='' id=-1629573911 classes='row-direction-always-normal fea-sb-match-pod' rid=1008
+        [SI.Bindable.BindingRemapper] name='' id=-648676812 classes='row-direction-always-normal fea-sb-team-wing fea-sb-team-wing--home' rid=1018
+          [SI.Bindable.BindingRemapper] name='' id=710296000 classes='flex-no-shrink-class fea-sb-crest-slot fea-sb-crest-slot--home' rid=1122
+            [TemplateAsset] name='' id=710296001 classes='fea-sb-crest-img' rid=1124
+          [UnityEngine.UIElements.VisualElement] name='' id=-1188914008 classes='fea-sb-team-inner fea-sb-team-inner--home' rid=1032
+            [SI.Bindable.BindableSwitchElement] name='' id=1044681797 classes='' rid=1056
+              [SI.Bindable.SIText] name='' id=1757143307 classes='sitext fea-sb-team-code fea-sb-team-code--home' rid=1083
+              [SI.Bindable.SIText] name='' id=236009012 classes='sitext fea-sb-team-code fea-sb-team-code--home' rid=1084
+            [SI.Bindable.SIStepper] name='' id=776246208 classes='row-direction-normal fea-sb-redcards fea-sb-redcards--home' rid=1057
+            [SI.Bindable.BindingRemapper] name='' id=-1185547990 classes='row-direction-always-normal flex-no-shrink-class fea-sb-kit-strip fea-sb-kit-strip--home' rid=1019
+              [SI.Bindable.SIStyleSetter] name='' id=2032310932 classes='flex-grow-class fea-sb-kit-half' rid=1034
+                [UnityEngine.UIElements.VisualElement] name='' id=-565931737 classes='flex-grow-class fea-sb-kit-swatch' rid=1059
+              [SI.Bindable.SIStyleSetter] name='' id=-1009957658 classes='flex-grow-class fea-sb-kit-half' rid=1035
+                [UnityEngine.UIElements.VisualElement] name='' id=1939465675 classes='flex-grow-class fea-sb-kit-swatch' rid=1061
+        [UnityEngine.UIElements.VisualElement] name='' id=-201284873 classes='row-direction-always-normal fea-sb-score-pod' rid=1020
+          [SI.Bindable.SIText] name='' id=-294130130 classes='sitext fea-sb-score-digit fea-sb-score-digit--home' rid=1037
+          [SI.Bindable.SIText] name='' id=-1815264425 classes='sitext fea-sb-score-sep' rid=1038
+          [SI.Bindable.SIText] name='' id=958568576 classes='sitext fea-sb-score-digit fea-sb-score-digit--away' rid=1039
+        [SI.Bindable.BindingRemapper] name='' id=-1006591640 classes='row-direction-always-normal fea-sb-team-wing fea-sb-team-wing--away' rid=1022
+          [UnityEngine.UIElements.VisualElement] name='' id=-1904743664 classes='fea-sb-team-inner fea-sb-team-inner--away' rid=1044
+            [SI.Bindable.BindableSwitchElement] name='' id=-29062687 classes='' rid=1070
+              [SI.Bindable.SIText] name='' id=325483995 classes='sitext fea-sb-team-code fea-sb-team-code--away' rid=1091
+              [SI.Bindable.SIText] name='' id=-1195650300 classes='sitext fea-sb-team-code fea-sb-team-code--away' rid=1092
+            [SI.Bindable.SIStepper] name='' id=-297498276 classes='row-direction-normal fea-sb-redcards fea-sb-redcards--away' rid=1071
+            [SI.Bindable.BindingRemapper] name='' id=-1990854757 classes='row-direction-always-normal flex-no-shrink-class fea-sb-kit-strip fea-sb-kit-strip--away' rid=1021
+              [SI.Bindable.SIStyleSetter] name='' id=421697398 classes='flex-grow-class fea-sb-kit-half' rid=1041
+                [UnityEngine.UIElements.VisualElement] name='' id=1313115258 classes='flex-grow-class fea-sb-kit-swatch' rid=1066
+              [SI.Bindable.SIStyleSetter] name='' id=1674396104 classes='flex-grow-class fea-sb-kit-half' rid=1042
+                [UnityEngine.UIElements.VisualElement] name='' id=-476454626 classes='flex-grow-class fea-sb-kit-swatch' rid=1068
+          [SI.Bindable.BindingRemapper] name='' id=710296002 classes='flex-no-shrink-class fea-sb-crest-slot fea-sb-crest-slot--away' rid=1126
+            [TemplateAsset] name='' id=710296003 classes='fea-sb-crest-img' rid=1128
+      [SI.Bindable.SIVisible] name='' id=249473084 classes='row-direction-always-normal fea-sb-agg-vis' rid=1009
+        [UnityEngine.UIElements.VisualElement] name='' id=-1185550118 classes='row-direction-always-normal fea-sb-agg-pod' rid=1024
+          [UnityEngine.UIElements.VisualElement] name='' id=153259681 classes='row-direction-always-normal fea-sb-agg-scores' rid=1046
+            [SI.Bindable.SIText] name='' id=-29064815 classes='sitext fea-sb-agg-digit' rid=1073
+            [SI.Bindable.SIText] name='' id=-1550199110 classes='sitext fea-sb-agg-sep' rid=1074
+            [SI.Bindable.SIText] name='' id=1223633891 classes='sitext fea-sb-agg-digit' rid=1075
+          [SI.Bindable.SIText] name='' id=-1636310203 classes='sitext fea-sb-agg-label' rid=1047

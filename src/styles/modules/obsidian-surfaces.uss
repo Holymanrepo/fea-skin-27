@@ -21,11 +21,45 @@
 }
 
 .primary-action-button,
-.action-button--primary {
-    background-color: var(--fea-action-primary);
-    color: var(--fea-action-text);
+.action-button--primary,
+.buttons-button-primary-default {
+    background-color: var(--fea-btn-bg);
+    color: var(--fea-btn-text);
     border-radius: var(--fea-radius-m);
-    border-width: 0;
+    border-width: 1px;
+    border-color: var(--fea-btn-border);
+    -unity-font-style: bold;
+}
+
+.primary-action-button:hover,
+.action-button--primary:hover,
+.buttons-button-primary-default:hover {
+    background-color: var(--fea-btn-bg-hover);
+    border-color: var(--fea-btn-border-hover);
+}
+
+.buttons-button-primary-default SIGradient,
+.continue-button---default SIGradient,
+.dashboard-hud-continue_button-default SIGradient,
+#continue-button SIGradient {
+    --start-colour: var(--fea-btn-bg);
+    --end-colour: var(--fea-club-surface-raised);
+    background-color: var(--fea-btn-bg);
+}
+
+.buttons-button-primary-default:hover SIGradient,
+.continue-button---default:hover SIGradient,
+.dashboard-hud-continue_button-default:hover SIGradient,
+#continue-button:hover SIGradient {
+    --start-colour: var(--fea-btn-bg-hover);
+    --end-colour: var(--fea-club-surface-light);
+    background-color: var(--fea-btn-bg-hover);
+}
+
+.badge-size-small,
+.badge-size-regular,
+.badge-size-large {
+    border-radius: var(--fea-radius-s);
 }
 /* Ince ayar: profil alt kartlari */
 .happiness-content-colour,

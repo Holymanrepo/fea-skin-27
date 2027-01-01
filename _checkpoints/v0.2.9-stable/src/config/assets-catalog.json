@@ -1,0 +1,337 @@
+﻿{
+    "schema":  1,
+    "name":  "Fea Skin",
+    "version":  "0.2.0",
+    "leagues":  [
+                    {
+                        "id":  "brasileirao",
+                        "file":  "src/companion-assets/leagues/brasileirao.png"
+                    },
+                    {
+                        "id":  "bundesliga",
+                        "file":  "src/companion-assets/leagues/bundesliga.png"
+                    },
+                    {
+                        "id":  "la-liga",
+                        "file":  "src/companion-assets/leagues/la-liga.png"
+                    },
+                    {
+                        "id":  "premier-league",
+                        "file":  "src/companion-assets/leagues/premier-league.png"
+                    },
+                    {
+                        "id":  "primeira-liga",
+                        "file":  "src/companion-assets/leagues/primeira-liga.png"
+                    },
+                    {
+                        "id":  "serie-a",
+                        "file":  "src/companion-assets/leagues/serie-a.png"
+                    },
+                    {
+                        "id":  "super-lig",
+                        "file":  "src/companion-assets/leagues/super-lig.png"
+                    }
+                ],
+    "clubs":  [
+                  {
+                      "id":  "ac-milan",
+                      "file":  "src/companion-assets/clubs/ac-milan.png"
+                  },
+                  {
+                      "id":  "arsenal-emirates",
+                      "file":  "src/companion-assets/clubs/arsenal-emirates.png"
+                  },
+                  {
+                      "id":  "as-roma",
+                      "file":  "src/companion-assets/clubs/as-roma.png"
+                  },
+                  {
+                      "id":  "astonvilla-claret",
+                      "file":  "src/companion-assets/clubs/astonvilla-claret.png"
+                  },
+                  {
+                      "id":  "athletic-bilbao",
+                      "file":  "src/companion-assets/clubs/athletic-bilbao.png"
+                  },
+                  {
+                      "id":  "atletico-madrid",
+                      "file":  "src/companion-assets/clubs/atletico-madrid.png"
+                  },
+                  {
+                      "id":  "bayern-munich",
+                      "file":  "src/companion-assets/clubs/bayern-munich.png"
+                  },
+                  {
+                      "id":  "besiktas-kartal",
+                      "file":  "src/companion-assets/clubs/besiktas-kartal.png"
+                  },
+                  {
+                      "id":  "brighton-albion",
+                      "file":  "src/companion-assets/clubs/brighton-albion.png"
+                  },
+                  {
+                      "id":  "bvb-dortmund",
+                      "file":  "src/companion-assets/clubs/bvb-dortmund.png"
+                  },
+                  {
+                      "id":  "chelsea-stamford",
+                      "file":  "src/companion-assets/clubs/chelsea-stamford.png"
+                  },
+                  {
+                      "id":  "corinthians",
+                      "file":  "src/companion-assets/clubs/corinthians.png"
+                  },
+                  {
+                      "id":  "cruzeiro",
+                      "file":  "src/companion-assets/clubs/cruzeiro.png"
+                  },
+                  {
+                      "id":  "ec-bahia",
+                      "file":  "src/companion-assets/clubs/ec-bahia.png"
+                  },
+                  {
+                      "id":  "eintracht-frankfurt",
+                      "file":  "src/companion-assets/clubs/eintracht-frankfurt.png"
+                  },
+                  {
+                      "id":  "everton-fc",
+                      "file":  "src/companion-assets/clubs/everton-fc.png"
+                  },
+                  {
+                      "id":  "fc-barcelona",
+                      "file":  "src/companion-assets/clubs/fc-barcelona.png"
+                  },
+                  {
+                      "id":  "fc-porto",
+                      "file":  "src/companion-assets/clubs/fc-porto.png"
+                  },
+                  {
+                      "id":  "fenerbahce-kadikoy",
+                      "file":  "src/companion-assets/clubs/fenerbahce-kadikoy.png"
+                  },
+                  {
+                      "id":  "flamengo",
+                      "file":  "src/companion-assets/clubs/flamengo.png"
+                  },
+                  {
+                      "id":  "galatasaray-aslan",
+                      "file":  "src/companion-assets/clubs/galatasaray-aslan.png"
+                  },
+                  {
+                      "id":  "gaziantep-fk",
+                      "file":  "src/companion-assets/clubs/gaziantep-fk.png"
+                  },
+                  {
+                      "id":  "goztepe",
+                      "file":  "src/companion-assets/clubs/goztepe.png"
+                  },
+                  {
+                      "id":  "hamburger-sv",
+                      "file":  "src/companion-assets/clubs/hamburger-sv.png"
+                  },
+                  {
+                      "id":  "inter-milan",
+                      "file":  "src/companion-assets/clubs/inter-milan.png"
+                  },
+                  {
+                      "id":  "juventus-fc",
+                      "file":  "src/companion-assets/clubs/juventus-fc.png"
+                  },
+                  {
+                      "id":  "kocaelispor",
+                      "file":  "src/companion-assets/clubs/kocaelispor.png"
+                  },
+                  {
+                      "id":  "konyaspor",
+                      "file":  "src/companion-assets/clubs/konyaspor.png"
+                  },
+                  {
+                      "id":  "leeds-united",
+                      "file":  "src/companion-assets/clubs/leeds-united.png"
+                  },
+                  {
+                      "id":  "liverpool-anfield",
+                      "file":  "src/companion-assets/clubs/liverpool-anfield.png"
+                  },
+                  {
+                      "id":  "mancity-etihad",
+                      "file":  "src/companion-assets/clubs/mancity-etihad.png"
+                  },
+                  {
+                      "id":  "manutd-oldtrafford",
+                      "file":  "src/companion-assets/clubs/manutd-oldtrafford.png"
+                  },
+                  {
+                      "id":  "newcastle-magpies",
+                      "file":  "src/companion-assets/clubs/newcastle-magpies.png"
+                  },
+                  {
+                      "id":  "palmeiras",
+                      "file":  "src/companion-assets/clubs/palmeiras.png"
+                  },
+                  {
+                      "id":  "real-betis",
+                      "file":  "src/companion-assets/clubs/real-betis.png"
+                  },
+                  {
+                      "id":  "real-madrid",
+                      "file":  "src/companion-assets/clubs/real-madrid.png"
+                  },
+                  {
+                      "id":  "samsunspor",
+                      "file":  "src/companion-assets/clubs/samsunspor.png"
+                  },
+                  {
+                      "id":  "sc-braga",
+                      "file":  "src/companion-assets/clubs/sc-braga.png"
+                  },
+                  {
+                      "id":  "sl-benfica",
+                      "file":  "src/companion-assets/clubs/sl-benfica.png"
+                  },
+                  {
+                      "id":  "sporting-cp",
+                      "file":  "src/companion-assets/clubs/sporting-cp.png"
+                  },
+                  {
+                      "id":  "ssc-napoli",
+                      "file":  "src/companion-assets/clubs/ssc-napoli.png"
+                  },
+                  {
+                      "id":  "sunderland-afc",
+                      "file":  "src/companion-assets/clubs/sunderland-afc.png"
+                  },
+                  {
+                      "id":  "tottenham-lilywhite",
+                      "file":  "src/companion-assets/clubs/tottenham-lilywhite.png"
+                  },
+                  {
+                      "id":  "trabzonspor-firtina",
+                      "file":  "src/companion-assets/clubs/trabzonspor-firtina.png"
+                  },
+                  {
+                      "id":  "vfb-stuttgart",
+                      "file":  "src/companion-assets/clubs/vfb-stuttgart.png"
+                  },
+                  {
+                      "id":  "vitoria-sc",
+                      "file":  "src/companion-assets/clubs/vitoria-sc.png"
+                  },
+                  {
+                      "id":  "west-ham-united",
+                      "file":  "src/companion-assets/clubs/west-ham-united.png"
+                  }
+              ],
+    "pitches":  [
+                    {
+                        "id":  "pitch-1",
+                        "file":  "src/styles/assets/tactics/tactics-pitch-1.png"
+                    },
+                    {
+                        "id":  "pitch-2",
+                        "file":  "src/styles/assets/tactics/tactics-pitch-2.png"
+                    },
+                    {
+                        "id":  "pitch-3",
+                        "file":  "src/styles/assets/tactics/tactics-pitch-3.png"
+                    },
+                    {
+                        "id":  "pitch-4",
+                        "file":  "src/styles/assets/tactics/tactics-pitch-4.png"
+                    },
+                    {
+                        "id":  "pitch-5",
+                        "file":  "src/styles/assets/tactics/tactics-pitch-5.png"
+                    }
+                ],
+    "tvChannels":  [
+                       {
+                           "id":  "ac-milan",
+                           "file":  "src/companion-assets/tv-channels/ac-milan.png"
+                       },
+                       {
+                           "id":  "al-ahly",
+                           "file":  "src/companion-assets/tv-channels/al-ahly.png"
+                       },
+                       {
+                           "id":  "arsenal",
+                           "file":  "src/companion-assets/tv-channels/arsenal.png"
+                       },
+                       {
+                           "id":  "barcelona",
+                           "file":  "src/companion-assets/tv-channels/barcelona.png"
+                       },
+                       {
+                           "id":  "bayern",
+                           "file":  "src/companion-assets/tv-channels/bayern.png"
+                       },
+                       {
+                           "id":  "benfica",
+                           "file":  "src/companion-assets/tv-channels/benfica.png"
+                       },
+                       {
+                           "id":  "besiktas",
+                           "file":  "src/companion-assets/tv-channels/besiktas.png"
+                       },
+                       {
+                           "id":  "bursaspor",
+                           "file":  "src/companion-assets/tv-channels/bursaspor.png"
+                       },
+                       {
+                           "id":  "celtic",
+                           "file":  "src/companion-assets/tv-channels/celtic.png"
+                       },
+                       {
+                           "id":  "chelsea",
+                           "file":  "src/companion-assets/tv-channels/chelsea.png"
+                       },
+                       {
+                           "id":  "fenerbahce",
+                           "file":  "src/companion-assets/tv-channels/fenerbahce.png"
+                       },
+                       {
+                           "id":  "galatasaray",
+                           "file":  "src/companion-assets/tv-channels/galatasaray.png"
+                       },
+                       {
+                           "id":  "inter",
+                           "file":  "src/companion-assets/tv-channels/inter.png"
+                       },
+                       {
+                           "id":  "juventus",
+                           "file":  "src/companion-assets/tv-channels/juventus.png"
+                       },
+                       {
+                           "id":  "liverpool",
+                           "file":  "src/companion-assets/tv-channels/liverpool.png"
+                       },
+                       {
+                           "id":  "lyon",
+                           "file":  "src/companion-assets/tv-channels/lyon.png"
+                       },
+                       {
+                           "id":  "man-utd",
+                           "file":  "src/companion-assets/tv-channels/man-utd.png"
+                       },
+                       {
+                           "id":  "porto",
+                           "file":  "src/companion-assets/tv-channels/porto.png"
+                       },
+                       {
+                           "id":  "rangers",
+                           "file":  "src/companion-assets/tv-channels/rangers.png"
+                       },
+                       {
+                           "id":  "real-madrid",
+                           "file":  "src/companion-assets/tv-channels/real-madrid.png"
+                       },
+                       {
+                           "id":  "sporting-cp",
+                           "file":  "src/companion-assets/tv-channels/sporting-cp.png"
+                       },
+                       {
+                           "id":  "zamalek",
+                           "file":  "src/companion-assets/tv-channels/zamalek.png"
+                       }
+                   ]
+}

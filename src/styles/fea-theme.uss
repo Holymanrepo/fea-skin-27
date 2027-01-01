@@ -1,22 +1,30 @@
 /* Fea Skin 27 - Kulup Paleti & Tema Token Koprusu (Clean Room) */
-/* Aktif Profil: Trabzonspor (trabzonspor-firtina) | Lig: super-lig */
+/* Aktif Profil: Fenerbahçe 120. Yıl (fenerbahce-kadikoy) | Lig: super-lig */
 :root {
     /* Aktif Kulup / Varyant Palet Cekirdegi */
-    --fea-club-bg-dark: #12050f;
-    --fea-club-bg: #1c0918;
-    --fea-club-surface-dark: #280f23;
-    --fea-club-surface: #36152f;
-    --fea-club-surface-raised: #471d3e;
-    --fea-club-surface-light: #5c2750;
-    --fea-club-surface-hover: #733264;
-    --fea-club-surface-panel: rgba(40, 15, 35, 0.84);
-    --fea-club-surface-card: rgba(54, 21, 47, 0.88);
-    --fea-club-primary: #38bdf8;
-    --fea-club-secondary: #e11d48;
-    --fea-club-on-primary: #0c1420;
-    --fea-club-primary-a16: rgba(56, 189, 248, 0.16);
-    --fea-club-scrim-primary: rgba(18, 5, 15, 0.24);
-    --fea-club-scrim-secondary: rgba(40, 15, 35, 0.58);
+    --fea-club-bg-dark: #040814;
+    --fea-club-bg: #070f26;
+    --fea-club-surface-dark: #0b1638;
+    --fea-club-surface: #11214f;
+    --fea-club-surface-raised: #182e6b;
+    --fea-club-surface-light: #213e8c;
+    --fea-club-surface-hover: #2c50b0;
+    --fea-club-surface-panel: rgba(11, 22, 56, 0.84);
+    --fea-club-surface-card: rgba(17, 33, 79, 0.88);
+    --fea-club-primary: #ffd100;
+    --fea-club-secondary: #3b82f6;
+    --fea-club-on-primary: #060c1f;
+    --fea-club-primary-a16: rgba(255, 209, 0, 0.16);
+    --fea-club-scrim-primary: rgba(4, 8, 20, 0.24);
+    --fea-club-scrim-secondary: rgba(11, 22, 56, 0.58);
+
+    /* Koyu kulup buton tokenlari (tum 103 profilde goz yormayan koyu yuzey + kulup vurgu kenarligi) */
+    --fea-btn-bg: #08112d;
+    --fea-btn-bg-hover: #182e6b;
+    --fea-btn-bg-active: #070f26;
+    --fea-btn-border: rgba(255, 209, 0, 0.46);
+    --fea-btn-border-hover: var(--fea-club-primary);
+    --fea-btn-text: #f8fafc;
 
     /* Navigasyon canli kulup gradyani gecirgenlik & kontrast katmanlari (0.24 / 0.58 bandi) */
     --fea-nav-primary-scrim: var(--fea-club-scrim-primary);
@@ -61,8 +69,8 @@
     --fea-surface-card: var(--fea-club-surface-card);
     --fea-row-hover: var(--fea-club-surface-raised);
     --fea-tab-accent: var(--fea-club-primary);
-    --fea-action-primary: #d63649;
-    --fea-action-text: #ffffff;
+    --fea-action-primary: var(--fea-btn-bg);
+    --fea-action-text: var(--fea-btn-text);
     --fea-tier-gold: var(--fea-club-primary);
     --fea-tier-emerald: #2ecc71;
     --fea-tier-slate: #cbd5e1;
@@ -130,4 +138,60 @@
     --colours-feature-tactics-base-80: var(--fea-club-bg-dark);
     --colours-base-teal-60: var(--fea-club-surface-raised);
     --pitch-tile-default-background: var(--fea-club-surface-dark);
+
+    /* FM27 yerel buton, aktif filtre hapi ve Devam Et butonu koyu kulup eslemesi */
+    --buttons-primary-surface-default: var(--fea-btn-bg);
+    --buttons-primary-surface-hover: var(--fea-btn-bg-hover);
+    --buttons-primary-border-default: var(--fea-btn-border);
+    --buttons-global-primary-text: var(--fea-btn-text);
+    --buttons-text-default: var(--fea-btn-text);
+    --buttons-secondary-border-default: var(--fea-glass-border);
+    --buttons-secondary-border-hover: var(--fea-btn-border);
+    --buttons-toggle-active-primary-surface: var(--fea-btn-bg);
+    --buttons-toggle-active-primary-hover: var(--fea-btn-bg-hover);
+    --buttons-toggle-active-primary-border: var(--fea-club-primary);
+    --buttons-toggle-active-base-background: var(--fea-btn-bg);
+    --buttons-toggle-active-base-surface: var(--fea-btn-bg);
+    --buttons-toggle-active-base-hover: var(--fea-btn-bg-hover);
+    --buttons-toggle-active-base-border: var(--fea-btn-border);
+    --buttons-toggle-notactive-background: var(--fea-club-bg);
+    --buttons-toggle-notactive-surface: var(--fea-club-surface-dark);
+    --buttons-toggle-notactive-surface-hover: var(--fea-club-surface);
+    --buttons-toggle-notactive-border: var(--fea-glass-border);
+    --buttons-toggle-notactive-border-hover: var(--fea-btn-border);
+    --continue-button-default-background: var(--fea-btn-bg);
+    --continue-button-default-background-hover: var(--fea-btn-bg-hover);
+    --continue-button-default-border: var(--fea-btn-border);
+    --continue-button-default-grad-l: var(--fea-btn-bg);
+    --continue-button-default-grad-r: var(--fea-club-surface-raised);
+    --continue-button-must-respond-background: var(--fea-btn-bg);
+    --continue-button-must-respond-background-hover: var(--fea-btn-bg-hover);
+    --continue-button-must-respond-background-secondary: var(--fea-club-surface);
+
+    /* Lig Bazli TV Yayin Skorbord Tokenlari (Trendyol Super Lig Angled TV Broadcast) */
+    --fea-sb-radius: 0px;
+    --fea-sb-box-border-w: 0px;
+    --fea-sb-clock-w: 160px;
+    --fea-sb-clock-pad-l: 56px;
+    --fea-sb-clock-pad-r: 14px;
+    --fea-sb-added-left: 64px;
+    --fea-sb-match-overlap: -6px;
+    --fea-sb-comp-bg: rgba(0, 0, 0, 0);
+    --fea-sb-comp-border: rgba(0, 0, 0, 0);
+    --fea-sb-clock-bg: rgba(0, 0, 0, 0);
+    --fea-sb-clock-border: rgba(0, 0, 0, 0);
+    --fea-sb-clock-text: #ffffff;
+    --fea-sb-added-bg: rgba(0, 0, 0, 0);
+    --fea-sb-added-text: #ffffff;
+    --fea-sb-frame-border: rgba(0, 0, 0, 0);
+    --fea-sb-wing-bg: rgba(0, 0, 0, 0);
+    --fea-sb-team-text: #ffffff;
+    --fea-sb-score-bg: rgba(0, 0, 0, 0);
+    --fea-sb-score-border: rgba(0, 0, 0, 0);
+    --fea-sb-score-text: #ffffff;
+    --fea-sb-sep-width: 2px;
+    --fea-sb-sep-height: 18px;
+    --fea-sb-sep-bg: rgba(255, 255, 255, 0.90);
+    --fea-sb-sep-text: rgba(0, 0, 0, 0);
+    --fea-sb-sep-font-size: 1px;
 }
