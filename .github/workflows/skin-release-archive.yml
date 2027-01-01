@@ -1,0 +1,74 @@
+name: FEA Skin 27 Release Archive
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Skin version (without leading v)
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  archive:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Resolve version
+        id: ver
+        shell: pwsh
+        run: |
+          if ("${{ github.event_name }}" -eq "workflow_dispatch") {
+            $v = "${{ github.event.inputs.version }}"
+          } else {
+            $v = "${{ github.ref_name }}" -replace '^v',''
+          }
+          "version=$v" | Out-File -FilePath $env:GITHUB_OUTPUT -Encoding utf8 -Append
+          Write-Host "VERSION=$v"
+
+      - name: Verify stadium-city.uss guard
+        shell: pwsh
+        run: |
+          $expected = "65962528c19937bfe28886e691e85c68dd180de603dcce71dbba79f31c4529e6"
+          $actual = (Get-FileHash -LiteralPath "src/styles/modules/stadium-city.uss" -Algorithm SHA256).Hash.ToLowerInvariant()
+          if ($actual -ne $expected) { throw "GUARD_MISMATCH: $actual" }
+          Write-Host "GUARD MATCH $actual"
+
+      - name: Build skin payload
+        shell: pwsh
+        run: |
+          $v = "${{ steps.ver.outputs.version }}"
+          & ./scripts/build/Build-Skin.ps1 -ProjectRoot (Get-Location).Path -Version $v
+
+      - name: Create release archive
+        shell: pwsh
+        run: |
+          $v = "${{ steps.ver.outputs.version }}"
+          & ./scripts/build/Package-ReleaseArchive.ps1 -ProjectRoot (Get-Location).Path -Version $v -Force
+
+      - name: Report
+        shell: pwsh
+        run: |
+          $v = "${{ steps.ver.outputs.version }}"
+          $zip = "$env:USERPROFILE\Downloads\FEA-Skin-27-$v.zip"
+          $hash = (Get-FileHash -LiteralPath $zip -Algorithm SHA256).Hash.ToLowerInvariant()
+          "FEA Skin 27 v$v archive: $zip" | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Encoding utf8 -Append
+          "SHA256: $hash" | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Encoding utf8 -Append
+          "Windows: $env:USERPROFILE\Downloads\FEA-Skin-27-$v.zip" | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Encoding utf8 -Append
+          "Linux: `$HOME/Downloads/FEA-Skin-27-$v.zip (XDG_DOWNLOAD_DIR if set)" | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Encoding utf8 -Append
+          "macOS: ~/Downloads/FEA-Skin-27-$v.zip" | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Encoding utf8 -Append
+          Write-Host "SHA256=$hash"
+
+      - name: Upload to release
+        if: startsWith(github.ref, 'refs/tags/')
+        shell: pwsh
+        run: |
+          $v = "${{ steps.ver.outputs.version }}"
+          $zip = "$env:USERPROFILE\Downloads\FEA-Skin-27-$v.zip"
+          gh release upload "v$v" "$zip" --repo "${{ github.repository }}" --clobber
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

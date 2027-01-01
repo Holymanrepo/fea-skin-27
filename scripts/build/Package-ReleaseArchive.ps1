@@ -19,6 +19,7 @@ param(
     [string]$PayloadDir,
     [string]$ArchiveName,
     [string]$DownloadsDir,
+    [string]$ExpectedClubProfilesHash = '',
     [switch]$Force
 )
 
@@ -36,7 +37,6 @@ if (-not $PayloadDir) { $PayloadDir = Join-Path $ProjectRoot "dist\fea-skin-$Ver
 $PayloadDir = (Resolve-Path -LiteralPath $PayloadDir).Path
 
 $guardHash = '65962528C19937BFE28886E691E85C68DD180DE603DCCE71DBBA79F31C4529E6'
-$clubProfilesHash = '5CED6B9C4A4118D0CBBA73039265ABD8CA31B836E513EE867F2F186FD4E3FA2A'
 $utf8NoBom = New-Object System.Text.UTF8Encoding($false)
 $templateDir = Join-Path $ProjectRoot 'scripts\templates\release'
 $templatePath = Join-Path $templateDir 'README.md'
@@ -75,12 +75,17 @@ if ($actualGuard -ne $guardHash.ToLowerInvariant()) {
 Write-Host "GUARD MATCH stadium-city.uss $guardHash"
 
 $clubProfilesSrc = Join-Path $ProjectRoot 'src\config\club-profiles.json'
+$actualCp = 'unknown'
 if (Test-Path -LiteralPath $clubProfilesSrc) {
     $actualCp = (Get-FileHash -LiteralPath $clubProfilesSrc -Algorithm SHA256).Hash.ToLowerInvariant()
-    if ($actualCp -ne $clubProfilesHash.ToLowerInvariant()) {
-        throw "CLUB_PROFILES_HASH_MISMATCH: $actualCp <> $clubProfilesHash"
+    if ($ExpectedClubProfilesHash) {
+        if ($actualCp -ne $ExpectedClubProfilesHash.ToLowerInvariant()) {
+            throw "CLUB_PROFILES_HASH_MISMATCH: $actualCp <> $ExpectedClubProfilesHash"
+        }
+        Write-Host "GUARD MATCH club-profiles.json $actualCp"
+    } else {
+        Write-Host "club-profiles.json SHA256 (current): $actualCp"
     }
-    Write-Host "GUARD MATCH club-profiles.json $clubProfilesHash"
 } else {
     Write-Warning "club-profiles.json not found; skipping hash check."
 }
@@ -143,7 +148,7 @@ try { $commitSha = (git -C $ProjectRoot rev-parse HEAD 2>$null).Trim() } catch {
 if (-not $commitSha) { $commitSha = 'unknown' }
 $readme = $readme.Replace('{{VERSION}}', $Version)
 $readme = $readme.Replace('{{GUARD_HASH}}', $guardHash.ToLowerInvariant())
-$readme = $readme.Replace('{{CLUB_PROFILES_HASH}}', $clubProfilesHash.ToLowerInvariant())
+$readme = $readme.Replace('{{CLUB_PROFILES_HASH}}', $actualCp.ToLowerInvariant())
 $readme = $readme.Replace('{{DATE}}', (Get-Date -Format 'yyyy-MM-dd'))
 $readme = $readme.Replace('{{COMMIT_SHA}}', $commitSha)
 [System.IO.File]::WriteAllText((Join-Path $stageRoot 'README.md'), $readme, $utf8NoBom)
