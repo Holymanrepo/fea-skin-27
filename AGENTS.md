@@ -36,6 +36,6 @@
 - `README.md` Zeus69 kredisi içerir: https://sortitoutsi.net
 - Guard hash: `stadium-city.uss` = `65962528C19937BFE28886E691E85C68DD180DE603DCCE71DBBA79F31C4529E6` (değişmez); `club-profiles.json` güncel hash raporlanır.
 - Her release sonrası Windows / Linux (`XDG_DOWNLOAD_DIR` veya `$HOME/Downloads`) / macOS (`~/Downloads`) yolları + ZIP SHA256 raporlanır.
-- Her release 4 asset içerir: `FEA-Skin-27-<ver>.zip`, `FEA-27-Companion-<ver>-windows-x64.exe`, `FEA-27-Companion-<ver>-linux-x64.tar.gz`, `FEA-27-Companion-<ver>-macos.tar.gz`; ZIP içine `.exe` veya bundle girmez.
+- Her release 4 `.zip` asset + `SHA256SUMS.txt` içerir: `FEA-Skin-27-<ver>.zip`, `FEA-27-Companion-<ver>-windows-x64.zip`, `FEA-27-Companion-<ver>-linux-x64.zip`, `FEA-27-Companion-<ver>-macos.zip`; ZIP içine `.exe` veya bundle girmez; checksums `scripts/build/Generate-ReleaseChecksums.ps1` ile üretilir.
 - sortitoutsi "What's New" metni: v0.3.4 ile aynı bölüm düzeni/tonda yazılır; son kullanıcıya göre sade ve İngilizce hazırlanır; bundle adı, kod, dosya yolu, hash veya teknik seçici yazılmaz.
 - Ayrıntılı kontrol listesi: `docs/RELEASE_CHECKLIST.md`.

@@ -31,13 +31,15 @@ The ZIP contains the clean-room skin payload + `README.md` and MUST NOT contain
 The ZIP MUST NOT contain any `.exe`.
 
 ## Companion artifacts (MANDATORY — all platforms)
-Every release MUST attach all 4 assets:
+Every release MUST attach 4 `.zip` assets + `SHA256SUMS.txt`:
 1. `FEA-Skin-27-<ver>.zip` (clean-room skin + README.md)
-2. `FEA-27-Companion-<ver>-windows-x64.exe` (from `tools/skin-engine/target/release/fea-companion.exe`, backed up first)
-3. `FEA-27-Companion-<ver>-linux-x64.tar.gz`
-4. `FEA-27-Companion-<ver>-macos.tar.gz`
+2. `FEA-27-Companion-<ver>-windows-x64.zip` (containing the Windows .exe + README.md)
+3. `FEA-27-Companion-<ver>-linux-x64.zip` (containing the Linux binary + README.md)
+4. `FEA-27-Companion-<ver>-macos.zip` (containing the macOS binary + README.md)
+5. `SHA256SUMS.txt` (generated from the exact uploaded `.zip` files)
 
 Upload via `gh release upload <ver> ... --clobber`.
+Regenerate checksums with `scripts/build/Generate-ReleaseChecksums.ps1 -Tag <ver>`.
 
 ## Report (MANDATORY)
 After the archive step, report:
