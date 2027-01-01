@@ -1,0 +1,5 @@
+# Guarded files must keep exact bytes/LF line endings on every platform.
+src/styles/modules/stadium-city.uss -text
+src/config/club-profiles.json -text
+*.uss -text
+*.uxml -text

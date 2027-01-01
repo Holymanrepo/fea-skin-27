@@ -88,13 +88,17 @@ pub struct DownloadResult {
 }
 
 /// Package name of the per-platform release ZIP for a version.
+///
+/// This is the canonical release-contract name (no leading `v` in the asset
+/// name, `macos-universal` for macOS). `parse_sha256sums` and
+/// `pick_asset_url` still accept the legacy `v` and `macos` aliases.
 pub fn asset_name(platform: Platform, version: &str) -> String {
     let suffix = match platform {
         Platform::Win => "windows-x64",
         Platform::Linux => "linux-x64",
-        Platform::Mac => "macos",
+        Platform::Mac => "macos-universal",
     };
-    format!("FEA-27-Companion-v{}-{suffix}.zip", normalize_version(version))
+    format!("FEA-27-Companion-{}-{suffix}.zip", normalize_version(version))
 }
 
 /// `v0.3.3` -> `0.3.3`.
@@ -175,12 +179,15 @@ pub fn extract_short_summary(body: &str) -> String {
     shorten(&lines.join(" "), 320)
 }
 
-/// Normalizes asset names so `v0.3.5` and `0.3.5` forms compare equal.
+/// Normalizes asset names so legacy `v` and `macos` aliases compare equal
+/// to the canonical release-contract names (`0.3.7`, `macos-universal`).
 fn normalize_asset_name(name: &str) -> String {
     name.trim()
-        .replace("macos-universal", "macos")
         .replace("Companion-v", "Companion-")
         .replace("Companion-V", "Companion-")
+        .replace("macos-universal", "macos")
+        .replace("macOS-universal", "macos")
+        .to_ascii_lowercase()
 }
 
 /// Reads the expected hash of `asset_name` from a `SHA256SUMS.txt` text.
@@ -645,29 +652,49 @@ pub fn validate_windows_executable(path: &Path) -> Result<()> {
     Ok(())
 }
 
-/// Extracts the first `.exe` entry from a Companion zip into a temp file and
-/// validates it as a Windows PE executable.
+/// Extracts the Companion `.exe` entry from a Companion zip into a temp file
+/// and validates it as a Windows PE executable.
+///
+/// Preference order: an `.exe` whose name contains `fea-27-companion`
+/// (including a `-setup.exe` variant), then any `.exe` that is not the CLI
+/// helper `fea-cli.exe`, then the first `.exe` entry.
 pub fn extract_windows_exe_from_zip(zip_path: &Path) -> Result<PathBuf> {
     let file = fs::File::open(zip_path)
         .ctx(|| format!("Could not open {}", zip_path.display()))?;
     let mut archive = zip::ZipArchive::new(file)
         .map_err(|e| Error::other(format!("{} is not a valid zip archive: {e}", zip_path.display())))?;
-    let mut exe_index: Option<usize> = None;
+    let mut companion_index: Option<usize> = None;
+    let mut fallback_index: Option<usize> = None;
+    let mut first_index: Option<usize> = None;
     for i in 0..archive.len() {
         let entry = archive
             .by_index(i)
             .map_err(|e| Error::other(format!("Could not read zip entry {i}: {e}")))?;
-        if entry.name().to_ascii_lowercase().ends_with(".exe") {
-            exe_index = Some(i);
+        let name = entry.name();
+        let lower = name.to_ascii_lowercase();
+        if !lower.ends_with(".exe") {
+            continue;
+        }
+        if first_index.is_none() {
+            first_index = Some(i);
+        }
+        if lower.contains("fea-27-companion") {
+            companion_index = Some(i);
             break;
         }
+        if fallback_index.is_none() && !lower.ends_with("fea-cli.exe") {
+            fallback_index = Some(i);
+        }
     }
-    let idx = exe_index.ok_or_else(|| {
-        Error::other(format!(
-            "No .exe entry found inside {}.",
-            zip_path.display()
-        ))
-    })?;
+    let idx = companion_index
+        .or(fallback_index)
+        .or(first_index)
+        .ok_or_else(|| {
+            Error::other(format!(
+                "No .exe entry found inside {}.",
+                zip_path.display()
+            ))
+        })?;
     let mut entry = archive
         .by_index(idx)
         .map_err(|e| Error::other(format!("Could not read zip entry {idx}: {e}")))?;
@@ -693,9 +720,43 @@ mod tests {
 
     #[test]
     fn asset_names_match_platform_spec() {
-        assert_eq!(asset_name(Platform::Win, "v0.3.4"), "FEA-27-Companion-v0.3.4-windows-x64.zip");
-        assert_eq!(asset_name(Platform::Mac, "0.3.4"), "FEA-27-Companion-v0.3.4-macos.zip");
-        assert_eq!(asset_name(Platform::Linux, "v0.3.4"), "FEA-27-Companion-v0.3.4-linux-x64.zip");
+        assert_eq!(asset_name(Platform::Win, "v0.3.7"), "FEA-27-Companion-0.3.7-windows-x64.zip");
+        assert_eq!(asset_name(Platform::Mac, "0.3.7"), "FEA-27-Companion-0.3.7-macos-universal.zip");
+        assert_eq!(asset_name(Platform::Linux, "v0.3.7"), "FEA-27-Companion-0.3.7-linux-x64.zip");
+    }
+
+    #[test]
+    fn legacy_v_and_macos_aliases_still_match() {
+        let hash = "c".repeat(64);
+        let legacy = format!("{hash}  FEA-27-Companion-v0.3.7-macos.zip\n");
+        let canonical = format!("{hash}  FEA-27-Companion-0.3.7-macos-universal.zip\n");
+        assert_eq!(
+            parse_sha256sums(&legacy, "FEA-27-Companion-0.3.7-macos-universal.zip"),
+            Some(hash.clone())
+        );
+        assert_eq!(
+            parse_sha256sums(&canonical, "FEA-27-Companion-v0.3.7-macos.zip"),
+            Some(hash)
+        );
+    }
+
+    #[test]
+    fn release_json_with_canonical_names_selects_macos_universal() {
+        let body = serde_json::json!({
+            "tag_name": "v0.3.7",
+            "name": "FEA Skin 27 v0.3.7",
+            "html_url": "https://github.com/Holymanrepo/fea-skin-27/releases/tag/v0.3.7",
+            "body": SAMPLE_BODY,
+            "assets": [
+                {"name": "FEA-27-Companion-0.3.7-macos-universal.zip", "browser_download_url": "https://github.com/Holymanrepo/fea-skin-27/releases/download/v0.3.7/FEA-27-Companion-0.3.7-macos-universal.zip"},
+                {"name": "SHA256SUMS.txt", "browser_download_url": "https://github.com/Holymanrepo/fea-skin-27/releases/download/v0.3.7/SHA256SUMS.txt"}
+            ]
+        })
+        .to_string();
+        let result = evaluate_release_json("0.3.6", Platform::Mac, &body);
+        let release = result.release.expect("release info");
+        assert_eq!(release.asset_name, "FEA-27-Companion-0.3.7-macos-universal.zip");
+        assert!(release.download_url.ends_with("FEA-27-Companion-0.3.7-macos-universal.zip"));
     }
 
     #[test]
@@ -789,14 +850,17 @@ mod tests {
             let opts = zip::write::SimpleFileOptions::default();
             zip.start_file("README.md", opts).unwrap();
             zip.write_all(b"# readme").unwrap();
-            zip.start_file("FEA-27-Companion-v0.3.5-windows-x64.exe", opts).unwrap();
-            zip.write_all(b"MZbinary").unwrap();
+            zip.start_file("fea-cli.exe", opts).unwrap();
+            zip.write_all(b"MZcli").unwrap();
+            zip.start_file("FEA-27-Companion-0.3.7.exe", opts).unwrap();
+            zip.write_all(b"MZcompanion").unwrap();
             zip.finish().unwrap();
         }
         let extracted = extract_windows_exe_from_zip(&zip_path).unwrap();
         assert!(extracted.exists());
         let bytes = std::fs::read(&extracted).unwrap();
         assert_eq!(&bytes[..2], b"MZ");
+        assert_eq!(bytes, b"MZcompanion");
     }
 
     #[test]
@@ -817,7 +881,7 @@ mod tests {
         let release = result.release.expect("release info");
         assert_eq!(release.version, "0.3.4");
         assert_eq!(release.title, "FEA Skin 27 v0.3.4");
-        assert_eq!(release.asset_name, "FEA-27-Companion-v0.3.4-windows-x64.zip");
+        assert_eq!(release.asset_name, "FEA-27-Companion-0.3.4-windows-x64.zip");
         assert!(release.download_url.ends_with("FEA-27-Companion-v0.3.4-windows-x64.zip"));
         assert!(release.sha256sums_url.ends_with("SHA256SUMS.txt"));
         assert!(!release.short_summary.is_empty());

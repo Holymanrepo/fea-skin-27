@@ -1,20 +1,22 @@
+# Build-only CI workflow. Release assets are produced on the release machine by
+# scripts/build/Build-FEACompanion.ps1 after the local Windows EXE gate passes.
+# Auto-upload from this workflow is intentionally disabled; do not re-add it
+# without enforcing the release-asset size/content contract.
 name: FEA-27 Companion Cross-Platform
 
 on:
-  push:
-    tags: ["companion-v*"]
   workflow_dispatch:
     inputs:
       version:
         description: Companion version (without leading v)
         required: true
         type: string
-        default: "0.3.5"
+        default: "0.3.7"
       tag:
         description: Release tag to attach assets to
         required: true
         type: string
-        default: "v0.3.5"
+        default: "v0.3.7"
 
 permissions:
   contents: write
@@ -37,7 +39,7 @@ jobs:
             build_cmd: cargo
           - os: macos-latest
             target: x86_64-apple-darwin,aarch64-apple-darwin
-            suffix: macos
+            suffix: macos-universal
             bin_name: fea-companion
             build_cmd: cargo
     runs-on: ${{ matrix.os }}
@@ -152,19 +154,9 @@ jobs:
           version = os.environ["VERSION"]
           suffix = os.environ["SUFFIX"]
           stage = "companion-stage"
-          zip_name = f"FEA-27-Companion-v{version}-{suffix}.zip"
+          zip_name = f"FEA-27-Companion-{version}-{suffix}.zip"
           with zipfile.ZipFile(zip_name, "w", zipfile.ZIP_DEFLATED) as z:
               for name in os.listdir(stage):
                   z.write(os.path.join(stage, name), name)
           print("Created", zip_name)
           os.environ["ASSET"] = zip_name
-
-      - name: Upload to release
-        shell: bash
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          VERSION: ${{ steps.resolve.outputs.version }}
-          SUFFIX: ${{ matrix.suffix }}
-        run: |
-          ASSET="FEA-27-Companion-v${VERSION}-${SUFFIX}.zip"
-          gh release upload "${{ steps.resolve.outputs.tag }}" "$ASSET" --repo "${{ github.repository }}" --clobber

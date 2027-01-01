@@ -1,8 +1,6 @@
 name: FEA Skin 27 Release Archive
 
 on:
-  push:
-    tags: ["v*"]
   workflow_dispatch:
     inputs:
       version:
@@ -48,27 +46,26 @@ jobs:
         shell: pwsh
         run: |
           $v = "${{ steps.ver.outputs.version }}"
-          & ./scripts/build/Package-ReleaseArchive.ps1 -ProjectRoot (Get-Location).Path -Version $v -Force
+          & ./scripts/build/Package-ReleaseArchive.ps1 -ProjectRoot (Get-Location).Path -Version $v -ArchiveName "fea-skin-$v.zip" -Force
 
       - name: Report
         shell: pwsh
         run: |
           $v = "${{ steps.ver.outputs.version }}"
-          $zip = "$env:USERPROFILE\Downloads\FEA-Skin-27-$v.zip"
+          $zip = "$env:USERPROFILE\Downloads\fea-skin-$v.zip"
           $hash = (Get-FileHash -LiteralPath $zip -Algorithm SHA256).Hash.ToLowerInvariant()
           "FEA Skin 27 v$v archive: $zip" | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Encoding utf8 -Append
           "SHA256: $hash" | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Encoding utf8 -Append
-          "Windows: $env:USERPROFILE\Downloads\FEA-Skin-27-$v.zip" | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Encoding utf8 -Append
-          "Linux: `$HOME/Downloads/FEA-Skin-27-$v.zip (XDG_DOWNLOAD_DIR if set)" | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Encoding utf8 -Append
-          "macOS: ~/Downloads/FEA-Skin-27-$v.zip" | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Encoding utf8 -Append
+          "Windows: $env:USERPROFILE\Downloads\fea-skin-$v.zip" | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Encoding utf8 -Append
+          "Linux: `$HOME/Downloads/fea-skin-$v.zip (XDG_DOWNLOAD_DIR if set)" | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Encoding utf8 -Append
+          "macOS: ~/Downloads/fea-skin-$v.zip" | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Encoding utf8 -Append
           Write-Host "SHA256=$hash"
 
-      - name: Upload to release
-        if: startsWith(github.ref, 'refs/tags/')
+      - name: Upload to release (manual dispatch only)
         shell: pwsh
         run: |
           $v = "${{ steps.ver.outputs.version }}"
-          $zip = "$env:USERPROFILE\Downloads\FEA-Skin-27-$v.zip"
+          $zip = "$env:USERPROFILE\Downloads\fea-skin-$v.zip"
           gh release upload "v$v" "$zip" --repo "${{ github.repository }}" --clobber
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

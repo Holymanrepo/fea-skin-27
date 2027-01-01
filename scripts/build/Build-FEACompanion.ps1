@@ -1,8 +1,10 @@
 [CmdletBinding()]
 param(
     [string]$ProjectRoot = (Resolve-Path -LiteralPath (Join-Path $PSScriptRoot '..\..')).Path,
-    [string]$Version = '0.3.4',
+    [string]$Version = '0.3.7',
     [string]$GtaVersion = '0.1.0',
+    [string]$LinuxCliPath = '',
+    [long]$MinCompanionBytes = 52428800,
     [switch]$SkipTauriBuild
 )
 
@@ -11,6 +13,9 @@ $ErrorActionPreference = 'Stop'
 New-Item -ItemType Directory -Force -Path 'D:\ai\temp' | Out-Null
 $env:TEMP = 'D:\ai\temp'
 $env:TMP = 'D:\ai\temp'
+
+Add-Type -AssemblyName System.IO.Compression
+Add-Type -AssemblyName System.IO.Compression.FileSystem
 
 $guardHash = '65962528c19937bfe28886e691e85c68dd180de603dcce71dbba79f31c4529e6'
 $guardRel  = 'skin/fea-27/modules/stadium-city.uss'
@@ -21,12 +26,47 @@ function Get-Sha256([string]$Path) {
     return (Get-FileHash -LiteralPath $Path -Algorithm SHA256).Hash.ToLowerInvariant()
 }
 
+function New-ZipFromDirectory([string]$SourceDir, [string]$ZipPath) {
+    $srcFull = (Resolve-Path -LiteralPath $SourceDir).Path.TrimEnd('\', '/')
+    if (Test-Path -LiteralPath $ZipPath) { Remove-Item -LiteralPath $ZipPath -Force }
+    $zip = [System.IO.Compression.ZipFile]::Open($ZipPath, [System.IO.Compression.ZipArchiveMode]::Create)
+    try {
+        Get-ChildItem -LiteralPath $srcFull -Recurse -File | Sort-Object FullName | ForEach-Object {
+            $rel = $_.FullName.Substring($srcFull.Length + 1).Replace('\', '/')
+            [System.IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip, $_.FullName, $rel, [System.IO.Compression.CompressionLevel]::Optimal) | Out-Null
+        }
+    } finally {
+        $zip.Dispose()
+    }
+}
+
+function Assert-VersionConsistency([string]$Ver) {
+    $tauriConfPath = Join-Path $ProjectRoot 'tools\skin-engine\src-tauri\tauri.conf.json'
+    $pkgPath      = Join-Path $ProjectRoot 'tools\skin-engine\package.json'
+    $cargoPath    = Join-Path $ProjectRoot 'tools\skin-engine\Cargo.toml'
+    $tauriConf = Get-Content -LiteralPath $tauriConfPath -Raw | ConvertFrom-Json
+    $pkg       = Get-Content -LiteralPath $pkgPath -Raw | ConvertFrom-Json
+    $cargoText = Get-Content -LiteralPath $cargoPath -Raw
+    $match = [regex]::Match($cargoText, '(?s)\[workspace\.package\].*?version\s*=\s*"([^"]+)"')
+    $cargoVersion = if ($match.Success) { $match.Groups[1].Value } else { '' }
+    if ($tauriConf.version -ne $Ver) { throw "VERSION_MISMATCH: tauri.conf.json=$($tauriConf.version) expected=$Ver" }
+    if ($pkg.version -ne $Ver) { throw "VERSION_MISMATCH: package.json=$($pkg.version) expected=$Ver" }
+    if ($cargoVersion -ne $Ver) { throw "VERSION_MISMATCH: Cargo.toml workspace=$cargoVersion expected=$Ver" }
+    $expectedResourceKey = "../../../dist/fea-companion-payload-$Ver/"
+    $resourceKeys = @($tauriConf.bundle.resources.PSObject.Properties.Name)
+    if ($resourceKeys -notcontains $expectedResourceKey) {
+        throw "PAYLOAD_RESOURCE_MISMATCH: tauri.conf.json bundle.resources does not contain $expectedResourceKey"
+    }
+    Write-Host ("VERSION_CHECK OK {0}" -f $Ver)
+}
+
 # 1. Verify source guard BEFORE doing anything
 $guardSrc = Join-Path $ProjectRoot 'src\styles\modules\stadium-city.uss'
 if (-not (Test-Path -LiteralPath $guardSrc) -or ((Get-Sha256 $guardSrc) -ne $guardHash)) {
     throw "GUARD_MISMATCH - $guardSrc"
 }
 Write-Host ("GUARD_PRE MATCH {0}" -f $guardHash)
+Assert-VersionConsistency -Ver $Version
 
 # 2. Build clean skin & stage payload (WITHOUT ~1.65 GiB FEA-27-Stadiums-User)
 $buildSkinScript = Join-Path $ProjectRoot 'scripts\build\Build-Skin.ps1'
@@ -63,6 +103,9 @@ Copy-Item -Path (Join-Path $gtaDist '*') -Destination (Join-Path $payloadRoot 'g
 $stagedGuard = Join-Path $payloadRoot ($guardRel.Replace('/', '\'))
 if ((Get-Sha256 $stagedGuard) -ne $guardHash) {
     throw 'GUARD_MISMATCH - staged payload stadium-city.uss'
+}
+if (-not (Test-Path -LiteralPath (Join-Path $payloadRoot 'skin\fea-27\assets\gta-skin\gta-skin-manifest.json'))) {
+    throw 'PAYLOAD_INCOMPLETE - skin/fea-27/assets/gta-skin/gta-skin-manifest.json missing'
 }
 
 $manifestFiles = @()
@@ -112,12 +155,23 @@ try {
     Pop-Location
 }
 
-# 4. Windows x64 outputs (setup.exe + portable zip)
+# 4. Windows x64 outputs (v0.3.4-parity setup.exe + portable zip)
 $winGuiExe = Join-Path $engineDir 'target\release\fea-companion.exe'
 $winCliExe = Join-Path $engineDir 'target\release\fea-cli.exe'
-$winSetupOut = Join-Path $distRoot ("FEA-27-Companion-$Version-win-x64-setup.exe")
+$winSetupOut = Join-Path $distRoot ("FEA-27.Companion_${Version}_x64-setup.exe")
 $winZipStage = Join-Path $distRoot ("fea-companion-$Version-win-x64")
-$winZipOut   = Join-Path $distRoot ("fea-companion-$Version-win-x64.zip")
+$winZipOut   = Join-Path $distRoot ("FEA-27-Companion-$Version-windows-x64.zip")
+$commonReadme = @"
+# FEA-27 Companion
+
+Cross-platform Companion for FEA Skin 27.
+
+## Credits
+- Zeus69 - https://sortitoutsi.net
+
+## Note
+The binary game bundle ui-visualtreeassets_assets_matchvisualtreeassetpreload.bundle is intentionally NOT included in this archive. Keep it outside and apply it separately per the deployment guide.
+"@
 
 if (-not $SkipTauriBuild) {
     $nsisExe = Get-ChildItem -LiteralPath (Join-Path $engineDir 'target\release\bundle\nsis') -Filter "*_${Version}_*-setup.exe" | Sort-Object LastWriteTime -Descending | Select-Object -First 1
@@ -134,14 +188,15 @@ if (-not $SkipTauriBuild) {
     Copy-Item -LiteralPath $winGuiExe -Destination (Join-Path $winZipStage ("FEA-27-Companion-$Version.exe")) -Force
     Copy-Item -LiteralPath $winCliExe -Destination (Join-Path $winZipStage 'fea-cli.exe') -Force
     Copy-Item -Path (Join-Path $payloadRoot '*') -Destination (Join-Path $winZipStage 'payload') -Recurse -Force
-    Compress-Archive -Path (Join-Path $winZipStage '*') -DestinationPath $winZipOut -CompressionLevel Optimal
+    [System.IO.File]::WriteAllText((Join-Path $winZipStage 'README.md'), $commonReadme, $utf8NoBom)
+    New-ZipFromDirectory -SourceDir $winZipStage -ZipPath $winZipOut
     Write-Host ("WIN_PORTABLE_ZIP {0}" -f $winZipOut)
 }
 
 # 5. Linux x64 cross-compiled static musl fea-cli + Garuda/Proton/Lutris launcher package
 $sysroot = (& rustc --print sysroot).Trim()
 $lldPath = Join-Path $sysroot 'lib\rustlib\x86_64-pc-windows-msvc\bin\rust-lld.exe'
-$linuxOut = Join-Path $distRoot ("fea-companion-$Version-linux-x64.tar.gz")
+$linuxOut = Join-Path $distRoot ("FEA-27-Companion-$Version-linux-x64.zip")
 $linuxStage = Join-Path $distRoot ("fea-companion-$Version-linux-x64")
 if (Test-Path -LiteralPath $linuxStage) { Remove-Item -LiteralPath $linuxStage -Recurse -Force }
 if (Test-Path -LiteralPath $linuxOut) { Remove-Item -LiteralPath $linuxOut -Force }
@@ -149,26 +204,32 @@ New-Item -ItemType Directory -Force -Path (Join-Path $linuxStage 'bin') | Out-Nu
 New-Item -ItemType Directory -Force -Path (Join-Path $linuxStage 'payload') | Out-Null
 Copy-Item -Path (Join-Path $payloadRoot '*') -Destination (Join-Path $linuxStage 'payload') -Recurse -Force
 
-$installedTargets = (& rustup target list --installed) -join "`n"
-if ($installedTargets -notmatch 'x86_64-unknown-linux-musl') {
-    & rustup target add x86_64-unknown-linux-musl
-}
+if ($LinuxCliPath) {
+    if (-not (Test-Path -LiteralPath $LinuxCliPath)) { throw "LINUX_CLI_MISSING - $LinuxCliPath" }
+    $linuxCli = (Resolve-Path -LiteralPath $LinuxCliPath).Path
+    Write-Host ("LINUX_CLI_PREBUILT {0}" -f $linuxCli)
+} else {
+    $installedTargets = (& rustup target list --installed) -join "`n"
+    if ($installedTargets -notmatch 'x86_64-unknown-linux-musl') {
+        & rustup target add x86_64-unknown-linux-musl
+    }
 
-$prevLinker = $env:CARGO_TARGET_X86_64_UNKNOWN_LINUX_MUSL_LINKER
-$prevRustflags = $env:RUSTFLAGS
-try {
-    $env:CARGO_TARGET_X86_64_UNKNOWN_LINUX_MUSL_LINKER = $lldPath
-    $env:RUSTFLAGS = '-C linker-flavor=ld.lld'
-    Push-Location $engineDir
-    & cargo build --release -p fea-cli --target x86_64-unknown-linux-musl
-    if ($LASTEXITCODE -ne 0) { throw 'Linux musl cross-compile failed' }
-} finally {
-    Pop-Location
-    $env:CARGO_TARGET_X86_64_UNKNOWN_LINUX_MUSL_LINKER = $prevLinker
-    $env:RUSTFLAGS = $prevRustflags
-}
+    $prevLinker = $env:CARGO_TARGET_X86_64_UNKNOWN_LINUX_MUSL_LINKER
+    $prevRustflags = $env:RUSTFLAGS
+    try {
+        $env:CARGO_TARGET_X86_64_UNKNOWN_LINUX_MUSL_LINKER = $lldPath
+        $env:RUSTFLAGS = '-C linker-flavor=ld.lld'
+        Push-Location $engineDir
+        & cargo build --release -p fea-cli --target x86_64-unknown-linux-musl
+        if ($LASTEXITCODE -ne 0) { throw 'Linux musl cross-compile failed' }
+    } finally {
+        Pop-Location
+        $env:CARGO_TARGET_X86_64_UNKNOWN_LINUX_MUSL_LINKER = $prevLinker
+        $env:RUSTFLAGS = $prevRustflags
+    }
 
-$linuxCli = Join-Path $engineDir 'target\x86_64-unknown-linux-musl\release\fea-cli'
+    $linuxCli = Join-Path $engineDir 'target\x86_64-unknown-linux-musl\release\fea-cli'
+}
 $elfBytes = [System.IO.File]::ReadAllBytes($linuxCli)[0..3]
 if ($elfBytes[0] -ne 0x7F -or $elfBytes[1] -ne 0x45 -or $elfBytes[2] -ne 0x4C -or $elfBytes[3] -ne 0x46) {
     throw 'Linux fea-cli binary is not a valid ELF executable!'
@@ -223,8 +284,8 @@ Contact: $contact
 Guard SHA-256: $guardHash
 
 Kullanim:
-  tar -xzf fea-companion-$Version-linux-x64.tar.gz
-  cd fea-companion-$Version-linux-x64
+  unzip FEA-27-Companion-$Version-linux-x64.zip -d FEA-27-Companion-$Version-linux-x64
+  cd FEA-27-Companion-$Version-linux-x64
   chmod +x fea-companion.sh bin/fea-cli
   ./fea-companion.sh
 
@@ -234,13 +295,13 @@ Ozellikler:
 - ~1.65 GiB FEA-27-Stadiums-User paketi dahil degildir; Proton Documents/Sports Interactive/Football Manager 27/graphics/FEA-Stadiums altina acin.
 "@ -replace "`r`n", "`n"
 [System.IO.File]::WriteAllText((Join-Path $linuxStage 'README-LINUX.txt'), $linuxReadme, $utf8NoBom)
+[System.IO.File]::WriteAllText((Join-Path $linuxStage 'README.md'), $commonReadme, $utf8NoBom)
 
-& tar -czf $linuxOut -C $linuxStage '.'
-if ($LASTEXITCODE -ne 0) { throw 'tar failed for linux-x64' }
+New-ZipFromDirectory -SourceDir $linuxStage -ZipPath $linuxOut
 Write-Host ("LINUX_X64 {0}" -f $linuxOut)
 
 # 6. macOS (arm64 / x64 Universal) launcher + Python engine matching fea-core paths & guard
-$macOut = Join-Path $distRoot ("fea-companion-$Version-macos-universal.tar.gz")
+$macOut = Join-Path $distRoot ("FEA-27-Companion-$Version-macos-universal.zip")
 $macStage = Join-Path $distRoot ("fea-companion-$Version-macos-universal")
 if (Test-Path -LiteralPath $macStage) { Remove-Item -LiteralPath $macStage -Recurse -Force }
 if (Test-Path -LiteralPath $macOut) { Remove-Item -LiteralPath $macOut -Force }
@@ -333,22 +394,29 @@ Hedef Kullanici Klasoru:
 Izole Durum & Yedek Klasoru:
   ~/Library/Application Support/FEA-27 Companion
 
+Kullanim:
+  unzip FEA-27-Companion-$Version-macos-universal.zip -d FEA-27-Companion-$Version-macos-universal
+  cd FEA-27-Companion-$Version-macos-universal
+  chmod +x FEA-27-Companion.command
+  ./FEA-27-Companion.command
+
 Notlar:
 - Cift tiklanabilir FEA-27-Companion.command ile kurulur (Gatekeeper uyarisi cikarsa: xattr -cr FEA-27-Companion.command).
 - ~1.65 GiB FEA-27-Stadiums-User paketi dahil degildir; ~/Library/Application Support/Sports Interactive/Football Manager 27/graphics/FEA-Stadiums altina acin.
 "@ -replace "`r`n", "`n"
 [System.IO.File]::WriteAllText((Join-Path $macStage 'README-MACOS.txt'), $macReadme, $utf8NoBom)
+[System.IO.File]::WriteAllText((Join-Path $macStage 'README.md'), $commonReadme, $utf8NoBom)
 
-& tar -czf $macOut -C $macStage '.'
-if ($LASTEXITCODE -ne 0) { throw 'tar failed for macos-universal' }
+New-ZipFromDirectory -SourceDir $macStage -ZipPath $macOut
 Write-Host ("MACOS_UNIVERSAL {0}" -f $macOut)
 
-# 7. Append/update ONLY v$Version lines in dist/SHA256SUMS.txt (preserve 0.1.0, 0.1.1, 0.2.0 verbatim)
+# 7. Append/update ONLY v$Version lines in dist/SHA256SUMS.txt (preserve older versions verbatim)
 $checksumsFile = Join-Path $distRoot 'SHA256SUMS.txt'
+$versionPattern = "(?<![0-9A-Za-z.])" + [regex]::Escape($Version) + "(?![0-9A-Za-z.])"
 $preserved = @()
 if (Test-Path -LiteralPath $checksumsFile) {
     $preserved = @(Get-Content -LiteralPath $checksumsFile -Encoding UTF8 | Where-Object {
-        $_.Trim() -and ($_ -notmatch ("-" + [regex]::Escape($Version) + "-"))
+        $_.Trim() -and ($_ -notmatch $versionPattern)
     })
 }
 
@@ -363,7 +431,12 @@ $newLines = foreach ($t in $targets) {
 }
 [System.IO.File]::WriteAllText($checksumsFile, ((@($preserved) + @($newLines)) -join "`n") + "`n", $utf8NoBom)
 
-# 8. Final guard check
+# 8. Hard release-asset validation (size floor, names, forbidden entries, payload, PE, embedded frontend)
+$verifyScript = Join-Path $ProjectRoot 'scripts\build\Verify-ReleaseAssets.ps1'
+if (-not (Test-Path -LiteralPath $verifyScript)) { throw "VERIFY_SCRIPT_MISSING - $verifyScript" }
+& $verifyScript -ProjectRoot $ProjectRoot -Version $Version -InputDir $distRoot -MinCompanionBytes $MinCompanionBytes
+
+# 9. Final guard check
 if ((Get-Sha256 $guardSrc) -ne $guardHash) {
     throw "POST_BUILD_GUARD_MISMATCH - $guardSrc"
 }

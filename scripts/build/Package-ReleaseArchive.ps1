@@ -15,7 +15,7 @@
 [CmdletBinding()]
 param(
     [string]$ProjectRoot,
-    [string]$Version = '0.3.5',
+    [string]$Version = '0.3.7',
     [string]$PayloadDir,
     [string]$ArchiveName,
     [string]$DownloadsDir,
@@ -24,7 +24,22 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
+Add-Type -AssemblyName System.IO.Compression
 Add-Type -AssemblyName System.IO.Compression.FileSystem
+
+function New-ForwardSlashZip([string]$SourceDir, [string]$ZipPath) {
+    $srcFull = (Resolve-Path -LiteralPath $SourceDir).Path.TrimEnd('\', '/')
+    if (Test-Path -LiteralPath $ZipPath) { Remove-Item -LiteralPath $ZipPath -Force }
+    $zip = [System.IO.Compression.ZipFile]::Open($ZipPath, [System.IO.Compression.ZipArchiveMode]::Create)
+    try {
+        Get-ChildItem -LiteralPath $srcFull -Recurse -File | Sort-Object FullName | ForEach-Object {
+            $rel = $_.FullName.Substring($srcFull.Length + 1).Replace('\', '/')
+            [System.IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip, $_.FullName, $rel, [System.IO.Compression.CompressionLevel]::Optimal) | Out-Null
+        }
+    } finally {
+        $zip.Dispose()
+    }
+}
 
 if (-not $ProjectRoot) {
     $scriptDir = if ($PSScriptRoot) { $PSScriptRoot } else { Split-Path -Parent $MyInvocation.MyCommand.Path }
@@ -32,7 +47,7 @@ if (-not $ProjectRoot) {
 }
 $ProjectRoot = (Resolve-Path -LiteralPath $ProjectRoot).Path
 
-if (-not $ArchiveName) { $ArchiveName = "FEA-Skin-27-v$Version.zip" }
+if (-not $ArchiveName) { $ArchiveName = "fea-skin-$Version.zip" }
 if (-not $PayloadDir) { $PayloadDir = Join-Path $ProjectRoot "dist\fea-skin-$Version" }
 $PayloadDir = (Resolve-Path -LiteralPath $PayloadDir).Path
 
@@ -166,7 +181,7 @@ foreach ($rn in $releaseNotesCandidates) {
 }
 
 # --- create zip -------------------------------------------------------------
-[System.IO.Compression.ZipFile]::CreateFromDirectory($stageRoot, $outZip, [System.IO.Compression.CompressionLevel]::Optimal, $false)
+New-ForwardSlashZip -SourceDir $stageRoot -ZipPath $outZip
 
 # --- verify ----------------------------------------------------------------
 if (-not (Test-Path -LiteralPath $outZip)) { throw "ZIP not created: $outZip" }

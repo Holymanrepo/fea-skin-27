@@ -1129,7 +1129,7 @@ dependencies = [
 
 [[package]]
 name = "fea-cli"
-version = "0.3.4"
+version = "0.3.7"
 dependencies = [
  "clap",
  "fea-core",
@@ -1138,7 +1138,7 @@ dependencies = [
 
 [[package]]
 name = "fea-companion"
-version = "0.3.4"
+version = "0.3.7"
 dependencies = [
  "fea-core",
  "serde",
@@ -1152,7 +1152,7 @@ dependencies = [
 
 [[package]]
 name = "fea-core"
-version = "0.3.4"
+version = "0.3.7"
 dependencies = [
  "base64 0.22.1",
  "dirs 6.0.0",
