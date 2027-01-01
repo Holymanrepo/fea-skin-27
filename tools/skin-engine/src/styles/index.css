@@ -1,0 +1,148 @@
+@import "tailwindcss";
+@import "@fontsource-variable/big-shoulders/wght.css";
+@import "@fontsource-variable/geist/wght.css";
+@import "./tokens.css";
+
+@theme inline {
+  --color-bg: var(--fea-ui-background);
+  --color-bg-dark: var(--fea-ui-background-dark);
+  --color-surface: var(--fea-ui-surface);
+  --color-surface-raised: var(--fea-ui-surface-raised);
+  --color-surface-light: var(--fea-ui-surface-light);
+  --color-surface-hover: var(--fea-ui-surface-hover);
+  --color-primary: var(--fea-ui-primary);
+  --color-secondary: var(--fea-ui-secondary);
+  --color-positive: var(--fea-ui-positive);
+  --color-negative: var(--fea-ui-negative);
+  --color-warning: var(--fea-ui-warning);
+
+  --color-text: var(--fea-alpha-light-90);
+  --color-text-soft: var(--fea-alpha-light-75);
+  --color-text-faint: var(--fea-alpha-light-65);
+  --color-line: var(--fea-alpha-light-12);
+  --color-line-strong: var(--fea-alpha-light-35);
+  --color-fill: var(--fea-alpha-light-14);
+  --color-fill-hover: var(--fea-alpha-light-20);
+  --color-on-primary: var(--fea-ui-on-primary);
+  --color-btn: var(--fea-ui-btn-bg);
+  --color-btn-hover: var(--fea-ui-btn-hover);
+  --color-btn-active: var(--fea-ui-btn-active);
+  --color-btn-border: var(--fea-ui-btn-border);
+  --color-btn-text: var(--fea-ui-btn-text);
+
+  --font-display: "Big Shoulders Variable", "Arial Narrow", "Segoe UI", sans-serif;
+  --font-sans: "Geist Variable", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", "SF Mono", Consolas, monospace;
+
+  --radius-card: 14px;
+  --radius-button: 10px;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    margin: 0;
+    overflow: hidden;
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    user-select: none;
+    cursor: default;
+  }
+
+  ::selection {
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: default;
+  }
+}
+
+@layer components {
+  .display {
+    font-family: var(--font-display);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.01em;
+    line-height: 0.92;
+  }
+
+  .title {
+    font-family: var(--font-display);
+    font-size: 26px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.01em;
+    line-height: 1.15;
+    color: var(--color-text);
+  }
+
+  .card-title {
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    line-height: 1.2;
+    color: var(--color-primary);
+  }
+
+  .label {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--color-text-faint);
+  }
+
+  .selectable {
+    user-select: text;
+    cursor: text;
+  }
+
+  .scroll-area {
+    overflow-x: hidden;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-line-strong) transparent;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes sweep {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(350%);
+  }
+}

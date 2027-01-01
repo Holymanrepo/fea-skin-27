@@ -1,0 +1,30 @@
+/* FEA-27 Companion live-recolored UI palette tokens (default: Trabzonspor / Deep Broadcast). */
+:root {
+  --fea-ui-primary: #ffd100;
+  --fea-ui-secondary: #3b82f6;
+  --fea-ui-on-primary: #060c1f;
+  --fea-ui-positive: rgb(45, 218, 92);
+  --fea-ui-negative: rgb(255, 107, 138);
+  --fea-ui-warning: #ff9f43;
+  --fea-ui-surface-hover: #2c50b0;
+  --fea-ui-surface-light: #213e8c;
+  --fea-ui-surface-raised: #182e6b;
+  --fea-ui-surface: #11214f;
+  --fea-ui-surface-dark: #0b1638;
+  --fea-ui-background: #070f26;
+  --fea-ui-background-dark: #040814;
+
+  --fea-ui-btn-bg: #08112d;
+  --fea-ui-btn-hover: #182e6b;
+  --fea-ui-btn-active: #070f26;
+  --fea-ui-btn-border: rgba(255, 209, 0, 0.46);
+  --fea-ui-btn-text: #f8fafc;
+
+  --fea-alpha-light-90: rgba(235, 242, 250, 0.92);
+  --fea-alpha-light-75: rgba(226, 236, 248, 0.74);
+  --fea-alpha-light-65: rgba(226, 236, 248, 0.68);
+  --fea-alpha-light-35: rgba(220, 232, 245, 0.24);
+  --fea-alpha-light-20: rgba(220, 232, 245, 0.15);
+  --fea-alpha-light-14: rgba(220, 232, 245, 0.09);
+  --fea-alpha-light-12: rgba(220, 232, 245, 0.06);
+}

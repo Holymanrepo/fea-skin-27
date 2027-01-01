@@ -1,0 +1,63 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "FEA-27 Companion",
+  "mainBinaryName": "fea-companion",
+  "version": "0.3.5",
+  "identifier": "com.feaskin.companion",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1421",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "FEA-27 Companion",
+        "width": 1040,
+        "height": 680,
+        "minWidth": 720,
+        "minHeight": 520,
+        "center": true,
+        "resizable": true,
+        "decorations": false,
+        "shadow": true,
+        "backgroundColor": "#040814"
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; connect-src ipc: http://ipc.localhost"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis", "appimage", "deb", "dmg", "app"],
+    "createUpdaterArtifacts": false,
+    "category": "Utility",
+    "shortDescription": "Installs and customises FEA Skin 27 for FM27",
+    "longDescription": "Installs, customises 103 World Leagues & GTA Skin themes, applies clean-room 35-VTA bundle deltas, and manages snapshots for FEA Skin 27 on Football Manager 27 (Windows, Linux & macOS).",
+    "publisher": "FEA Skin (@femrealbayrak)",
+    "homepage": "https://x.com/femrealbayrak",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "resources": {
+      "../../../dist/fea-companion-payload-0.3.5/": "payload/"
+    },
+    "windows": {
+      "webviewInstallMode": { "type": "downloadBootstrapper" },
+      "nsis": {
+        "installMode": "currentUser"
+      }
+    },
+    "macOS": {
+      "minimumSystemVersion": "10.15",
+      "signingIdentity": "-"
+    }
+  }
+}
