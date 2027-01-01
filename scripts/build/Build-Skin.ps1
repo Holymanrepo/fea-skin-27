@@ -15,11 +15,29 @@ New-Item -ItemType Directory -Force -Path $skin | Out-Null
 Copy-Item -Path (Join-Path $src 'styles\*') -Destination $skin -Recurse -Force
 Copy-Item -LiteralPath (Join-Path $src 'config\skin.json') -Destination (Join-Path $skin 'skin.json') -Force
 
+$gtaStagedInSkin = Join-Path $skin 'assets\gta-skin-staging'
+$gtaFinalInSkin  = Join-Path $skin 'assets\gta-skin'
+if (Test-Path -LiteralPath $gtaStagedInSkin) {
+    if (Test-Path -LiteralPath $gtaFinalInSkin) { Remove-Item -LiteralPath $gtaFinalInSkin -Recurse -Force }
+    Move-Item -LiteralPath $gtaStagedInSkin -Destination $gtaFinalInSkin -Force
+    $gtaManifestSrc = Join-Path $src 'config\gta-skin-manifest.json'
+    if (Test-Path -LiteralPath $gtaManifestSrc) {
+        Copy-Item -LiteralPath $gtaManifestSrc -Destination (Join-Path $gtaFinalInSkin 'gta-skin-manifest.json') -Force
+    }
+}
+
 $imageSrc = Join-Path $src 'images'
 if (Test-Path -LiteralPath $imageSrc) {
     $imageDst = Join-Path $skin 'images'
     New-Item -ItemType Directory -Force -Path $imageDst | Out-Null
     Copy-Item -Path (Join-Path $imageSrc '*') -Destination $imageDst -Recurse -Force
+}
+
+$layoutSrc = Join-Path $src 'layouts'
+if (Test-Path -LiteralPath $layoutSrc) {
+    $layoutDst = Join-Path $skin 'panels'
+    New-Item -ItemType Directory -Force -Path $layoutDst | Out-Null
+    Copy-Item -Path (Join-Path $layoutSrc '*') -Destination $layoutDst -Recurse -Force
 }
 
 $patchSrc = Join-Path $src 'patches'
@@ -28,7 +46,10 @@ if (Test-Path -LiteralPath $patchSrc) {
     New-Item -ItemType Directory -Force -Path $patchDst | Out-Null
     Copy-Item -Path (Join-Path $patchSrc '*') -Destination $patchDst -Recurse -Force
 }
-Copy-Item -LiteralPath (Join-Path $src 'graphics') -Destination (Join-Path $dist 'graphics') -Recurse -Force
+$graphicsSrc = Join-Path $src 'graphics'
+if (Test-Path -LiteralPath $graphicsSrc) {
+    Copy-Item -LiteralPath $graphicsSrc -Destination (Join-Path $dist 'graphics') -Recurse -Force
+}
 
 $skinJson = Get-Content -LiteralPath (Join-Path $skin 'skin.json') -Raw | ConvertFrom-Json
 $missing = @()
@@ -44,7 +65,9 @@ $info = [pscustomobject]@{
     sheetCount  = $skinJson.Sheets.Count
     missing     = $missing
 }
-$info | ConvertTo-Json | Set-Content -LiteralPath (Join-Path $dist 'build-info.json') -Encoding UTF8
+$buildInfoJson = (($info | ConvertTo-Json) -replace "`r`n", "`n") + "`n"
+$utf8NoBom = New-Object System.Text.UTF8Encoding($false)
+[System.IO.File]::WriteAllText((Join-Path $dist 'build-info.json'), $buildInfoJson, $utf8NoBom)
 
 if ($missing.Count -gt 0) { throw ("Eksik sheet: " + ($missing -join ', ')) }
 Write-Host ("BUILD {0} sheets={1}" -f $dist, $skinJson.Sheets.Count)
