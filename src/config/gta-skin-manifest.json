@@ -65,6 +65,24 @@
       "normalized": "tottenham-hotspur-gta-vi.jpeg",
       "size": 3044530,
       "hash": "EEB6808277E738DCE89DC6C747498AAD7AA7808BF6629F06E2E8960954613F19"
+    },
+    {
+      "original": "Aj Auxerre.jpeg",
+      "normalized": "aj-auxerre-gta-vi.jpeg",
+      "size": 3694862,
+      "hash": "FAE15406DC4448D4E8929E7CA8254FAF6D5D6F48C6837AAA8461A99146DFCA7C"
+    },
+    {
+      "original": "Le Mans FC.jpeg",
+      "normalized": "le-mans-fc-gta-vi.jpeg",
+      "size": 4216786,
+      "hash": "2107BCF0529E3618D5397936689D21D06917A201B23910A8C32A0FA81392EA7C"
+    },
+    {
+      "original": "Toulouse FC.webp",
+      "normalized": "toulouse-fc-gta-vi.jpeg",
+      "size": 450125,
+      "hash": "669244B913E76F8362AC81C62725D756294235F61D9678AC636B5706759A1242"
     }
   ],
   "stagingDir": "src/styles/assets/gta-skin-staging",

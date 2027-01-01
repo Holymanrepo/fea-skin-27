@@ -1,2009 +1,2423 @@
 {
-    "schemaVersion":  1,
-    "paletteKeys":  [
-                        "bgDark",
-                        "bg",
-                        "surfaceDark",
-                        "surface",
-                        "surfaceRaised",
-                        "surfaceLight",
-                        "surfaceHover",
-                        "primary",
-                        "secondary",
-                        "onPrimary"
-                    ],
-    "profiles":  [
-                     {
-                         "slug":  "frankenstein-fenerbahce",
-                         "name":  "Frankenstein — Fenerbahçe",
-                         "category":  "signature",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  null,
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#04091a",
-                                         "bg":  "#07102b",
-                                         "surfaceDark":  "#0c1840",
-                                         "surface":  "#112359",
-                                         "surfaceRaised":  "#183178",
-                                         "surfaceLight":  "#21429e",
-                                         "surfaceHover":  "#2b54c4",
-                                         "primary":  "#ffd400",
-                                         "secondary":  "#ffffff",
-                                         "onPrimary":  "#050c21"
-                                     },
-                         "heroAsset":  "assets/clubs/frankenstein-fenerbahce.jpg"
-                     },
-                     {
-                         "slug":  "fenerbahce-kadikoy",
-                         "name":  "Fenerbahçe 120. Yıl",
-                         "category":  "club",
-                         "clubId":  1870,
-                         "stadiumId":  1301242,
-                         "league":  "super-lig",
-                         "aliases":  [
-                                         "130286"
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#040814",
-                                         "bg":  "#070f26",
-                                         "surfaceDark":  "#0b1638",
-                                         "surface":  "#11214f",
-                                         "surfaceRaised":  "#182e6b",
-                                         "surfaceLight":  "#213e8c",
-                                         "surfaceHover":  "#2c50b0",
-                                         "primary":  "#ffd100",
-                                         "secondary":  "#3b82f6",
-                                         "onPrimary":  "#060c1f"
-                                     },
-                         "heroAsset":  "assets/clubs/fenerbahce-kadikoy.jpg"
-                     },
-                     {
-                         "slug":  "galatasaray-aslan",
-                         "name":  "Galatasaray",
-                         "category":  "club",
-                         "clubId":  1871,
-                         "stadiumId":  70023831,
-                         "league":  "super-lig",
-                         "aliases":  [
-                                         "130284"
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#140407",
-                                         "bg":  "#1f080d",
-                                         "surfaceDark":  "#2b0d14",
-                                         "surface":  "#38121b",
-                                         "surfaceRaised":  "#4a1925",
-                                         "surfaceLight":  "#612231",
-                                         "surfaceHover":  "#782b3d",
-                                         "primary":  "#fdb912",
-                                         "secondary":  "#dc2626",
-                                         "onPrimary":  "#17070a"
-                                     },
-                         "heroAsset":  "assets/clubs/galatasaray-aslan.jpg"
-                     },
-                     {
-                         "slug":  "besiktas-kartal",
-                         "name":  "Beşiktaş Kara Kartal",
-                         "category":  "club",
-                         "clubId":  1866,
-                         "stadiumId":  70086181,
-                         "league":  "super-lig",
-                         "aliases":  [
-                                         "130265"
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#060709",
-                                         "bg":  "#0b0d12",
-                                         "surfaceDark":  "#12151c",
-                                         "surface":  "#191e26",
-                                         "surfaceRaised":  "#232934",
-                                         "surfaceLight":  "#2f3745",
-                                         "surfaceHover":  "#3c4657",
-                                         "primary":  "#f4f4f5",
-                                         "secondary":  "#e11d48",
-                                         "onPrimary":  "#0a0c10"
-                                     },
-                         "heroAsset":  "assets/clubs/besiktas-kartal.jpg"
-                     },
-                     {
-                         "slug":  "trabzonspor-firtina",
-                         "name":  "Trabzonspor",
-                         "category":  "club",
-                         "clubId":  1879,
-                         "stadiumId":  70086091,
-                         "league":  "super-lig",
-                         "aliases":  [
-                                         "130281"
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#12050f",
-                                         "bg":  "#1c0918",
-                                         "surfaceDark":  "#280f23",
-                                         "surface":  "#36152f",
-                                         "surfaceRaised":  "#471d3e",
-                                         "surfaceLight":  "#5c2750",
-                                         "surfaceHover":  "#733264",
-                                         "primary":  "#38bdf8",
-                                         "secondary":  "#e11d48",
-                                         "onPrimary":  "#0c1420"
-                                     },
-                         "heroAsset":  "assets/clubs/trabzonspor-firtina.jpg"
-                     },
-                     {
-                         "slug":  "kocaelispor",
-                         "name":  "Kocaelispor",
-                         "category":  "club",
-                         "clubId":  1876,
-                         "stadiumId":  70086096,
-                         "league":  "super-lig",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#040d07",
-                                         "bg":  "#07170d",
-                                         "surfaceDark":  "#0c2415",
-                                         "surface":  "#12331f",
-                                         "surfaceRaised":  "#19452a",
-                                         "surfaceLight":  "#215c38",
-                                         "surfaceHover":  "#2b7548",
-                                         "primary":  "#22c55e",
-                                         "secondary":  "#f8fafc",
-                                         "onPrimary":  "#041208"
-                                     },
-                         "heroAsset":  "assets/clubs/kocaelispor.jpg"
-                     },
-                     {
-                         "slug":  "goztepe",
-                         "name":  "Göztepe",
-                         "category":  "club",
-                         "clubId":  130338,
-                         "stadiumId":  70096158,
-                         "league":  "super-lig",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#140506",
-                                         "bg":  "#21090b",
-                                         "surfaceDark":  "#2e0f12",
-                                         "surface":  "#3d1519",
-                                         "surfaceRaised":  "#521d22",
-                                         "surfaceLight":  "#69262d",
-                                         "surfaceHover":  "#803038",
-                                         "primary":  "#facc15",
-                                         "secondary":  "#ef4444",
-                                         "onPrimary":  "#140506"
-                                     },
-                         "heroAsset":  "assets/clubs/goztepe.jpg"
-                     },
-                     {
-                         "slug":  "konyaspor",
-                         "name":  "Konyaspor",
-                         "category":  "club",
-                         "clubId":  130344,
-                         "stadiumId":  70046268,
-                         "league":  "super-lig",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#040e09",
-                                         "bg":  "#071a11",
-                                         "surfaceDark":  "#0d291b",
-                                         "surface":  "#143b28",
-                                         "surfaceRaised":  "#1c4f36",
-                                         "surfaceLight":  "#256647",
-                                         "surfaceHover":  "#308059",
-                                         "primary":  "#34d399",
-                                         "secondary":  "#f8fafc",
-                                         "onPrimary":  "#04140c"
-                                     },
-                         "heroAsset":  "assets/clubs/konyaspor.jpg"
-                     },
-                     {
-                         "slug":  "samsunspor",
-                         "name":  "Samsunspor",
-                         "category":  "club",
-                         "clubId":  1878,
-                         "stadiumId":  70081853,
-                         "league":  "super-lig",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#140507",
-                                         "bg":  "#1f090d",
-                                         "surfaceDark":  "#2d0e14",
-                                         "surface":  "#3d141c",
-                                         "surfaceRaised":  "#521c26",
-                                         "surfaceLight":  "#692532",
-                                         "surfaceHover":  "#822f3f",
-                                         "primary":  "#ef4444",
-                                         "secondary":  "#f8fafc",
-                                         "onPrimary":  "#ffffff"
-                                     },
-                         "heroAsset":  "assets/clubs/samsunspor.jpg"
-                     },
-                     {
-                         "slug":  "gaziantep-fk",
-                         "name":  "Gaziantep FK",
-                         "category":  "club",
-                         "clubId":  130341,
-                         "stadiumId":  70081855,
-                         "league":  "super-lig",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#110506",
-                                         "bg":  "#1a090b",
-                                         "surfaceDark":  "#260e11",
-                                         "surface":  "#341418",
-                                         "surfaceRaised":  "#471c22",
-                                         "surfaceLight":  "#5c252c",
-                                         "surfaceHover":  "#732f38",
-                                         "primary":  "#dc2626",
-                                         "secondary":  "#facc15",
-                                         "onPrimary":  "#ffffff"
-                                     },
-                         "heroAsset":  "assets/clubs/gaziantep-fk.jpg"
-                     },
-                     {
-                         "slug":  "liverpool-anfield",
-                         "name":  "Liverpool",
-                         "category":  "club",
-                         "clubId":  676,
-                         "stadiumId":  676,
-                         "league":  "premier-league",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#140508",
-                                         "bg":  "#1f080e",
-                                         "surfaceDark":  "#2b0d16",
-                                         "surface":  "#38121e",
-                                         "surfaceRaised":  "#4a1929",
-                                         "surfaceLight":  "#612237",
-                                         "surfaceHover":  "#782b45",
-                                         "primary":  "#f43f5e",
-                                         "secondary":  "#00c2b2",
-                                         "onPrimary":  "#ffffff"
-                                     },
-                         "heroAsset":  "assets/clubs/liverpool-anfield.jpg"
-                     },
-                     {
-                         "slug":  "arsenal-emirates",
-                         "name":  "Arsenal",
-                         "category":  "club",
-                         "clubId":  602,
-                         "stadiumId":  5114336,
-                         "league":  "premier-league",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#120608",
-                                         "bg":  "#1c0a0e",
-                                         "surfaceDark":  "#291016",
-                                         "surface":  "#36161e",
-                                         "surfaceRaised":  "#471e28",
-                                         "surfaceLight":  "#5e2835",
-                                         "surfaceHover":  "#753343",
-                                         "primary":  "#ef4444",
-                                         "secondary":  "#e5c158",
-                                         "onPrimary":  "#ffffff"
-                                     },
-                         "heroAsset":  "assets/clubs/arsenal-emirates.jpg"
-                     },
-                     {
-                         "slug":  "mancity-etihad",
-                         "name":  "Manchester City",
-                         "category":  "club",
-                         "clubId":  679,
-                         "stadiumId":  5114325,
-                         "league":  "premier-league",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#040c17",
-                                         "bg":  "#081629",
-                                         "surfaceDark":  "#0e223d",
-                                         "surface":  "#153054",
-                                         "surfaceRaised":  "#1e4270",
-                                         "surfaceLight":  "#29568f",
-                                         "surfaceHover":  "#356cb0",
-                                         "primary":  "#6cabdd",
-                                         "secondary":  "#fbbf24",
-                                         "onPrimary":  "#07111f"
-                                     },
-                         "heroAsset":  "assets/clubs/mancity-etihad.jpg"
-                     },
-                     {
-                         "slug":  "manutd-oldtrafford",
-                         "name":  "Manchester United",
-                         "category":  "club",
-                         "clubId":  680,
-                         "stadiumId":  680,
-                         "league":  "premier-league",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#140606",
-                                         "bg":  "#1f0a0a",
-                                         "surfaceDark":  "#2c1011",
-                                         "surface":  "#3a1617",
-                                         "surfaceRaised":  "#4d1e20",
-                                         "surfaceLight":  "#63282a",
-                                         "surfaceHover":  "#7a3235",
-                                         "primary":  "#e11d48",
-                                         "secondary":  "#fbe122",
-                                         "onPrimary":  "#ffffff"
-                                     },
-                         "heroAsset":  "assets/clubs/manutd-oldtrafford.jpg"
-                     },
-                     {
-                         "slug":  "chelsea-stamford",
-                         "name":  "Chelsea",
-                         "category":  "club",
-                         "clubId":  630,
-                         "stadiumId":  630,
-                         "league":  "premier-league",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#040a1a",
-                                         "bg":  "#07122e",
-                                         "surfaceDark":  "#0c1c45",
-                                         "surface":  "#122961",
-                                         "surfaceRaised":  "#1a3982",
-                                         "surfaceLight":  "#244ca6",
-                                         "surfaceHover":  "#3061cc",
-                                         "primary":  "#3b82f6",
-                                         "secondary":  "#f5b800",
-                                         "onPrimary":  "#ffffff"
-                                     },
-                         "heroAsset":  "assets/clubs/chelsea-stamford.jpg"
-                     },
-                     {
-                         "slug":  "tottenham-lilywhite",
-                         "name":  "Tottenham Hotspur",
-                         "category":  "club",
-                         "clubId":  728,
-                         "stadiumId":  28096287,
-                         "league":  "premier-league",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#050912",
-                                         "bg":  "#0a1224",
-                                         "surfaceDark":  "#111c36",
-                                         "surface":  "#19284a",
-                                         "surfaceRaised":  "#223663",
-                                         "surfaceLight":  "#2e4880",
-                                         "surfaceHover":  "#3b5ba1",
-                                         "primary":  "#e2e8f0",
-                                         "secondary":  "#38bdf8",
-                                         "onPrimary":  "#090f1d"
-                                     },
-                         "heroAsset":  "assets/clubs/tottenham-lilywhite.jpg"
-                     },
-                     {
-                         "slug":  "newcastle-magpies",
-                         "name":  "Newcastle United",
-                         "category":  "club",
-                         "clubId":  688,
-                         "stadiumId":  688,
-                         "league":  "premier-league",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#06080c",
-                                         "bg":  "#0c1017",
-                                         "surfaceDark":  "#141a24",
-                                         "surface":  "#1d2533",
-                                         "surfaceRaised":  "#273245",
-                                         "surfaceLight":  "#344259",
-                                         "surfaceHover":  "#425370",
-                                         "primary":  "#41b6e6",
-                                         "secondary":  "#f8fafc",
-                                         "onPrimary":  "#06080c"
-                                     },
-                         "heroAsset":  "assets/clubs/newcastle-magpies.jpg"
-                     },
-                     {
-                         "slug":  "astonvilla-claret",
-                         "name":  "Aston Villa",
-                         "category":  "club",
-                         "clubId":  603,
-                         "stadiumId":  603,
-                         "league":  "premier-league",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#120610",
-                                         "bg":  "#1c0a19",
-                                         "surfaceDark":  "#291025",
-                                         "surface":  "#361631",
-                                         "surfaceRaised":  "#471e40",
-                                         "surfaceLight":  "#5c2853",
-                                         "surfaceHover":  "#733368",
-                                         "primary":  "#95bfe5",
-                                         "secondary":  "#facc15",
-                                         "onPrimary":  "#140912"
-                                     },
-                         "heroAsset":  "assets/clubs/astonvilla-claret.jpg"
-                     },
-                     {
-                         "slug":  "west-ham-united",
-                         "name":  "West Ham United",
-                         "category":  "club",
-                         "clubId":  735,
-                         "stadiumId":  29076584,
-                         "league":  "premier-league",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#12050a",
-                                         "bg":  "#1f0912",
-                                         "surfaceDark":  "#2e0f1c",
-                                         "surface":  "#3d1626",
-                                         "surfaceRaised":  "#521e33",
-                                         "surfaceLight":  "#692842",
-                                         "surfaceHover":  "#803352",
-                                         "primary":  "#7dd3fc",
-                                         "secondary":  "#f43f5e",
-                                         "onPrimary":  "#0e1726"
-                                     },
-                         "heroAsset":  "assets/clubs/west-ham-united.jpg"
-                     },
-                     {
-                         "slug":  "everton-fc",
-                         "name":  "Everton",
-                         "category":  "club",
-                         "clubId":  650,
-                         "stadiumId":  2000002647,
-                         "league":  "premier-league",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#040a18",
-                                         "bg":  "#07132c",
-                                         "surfaceDark":  "#0c1e45",
-                                         "surface":  "#132c61",
-                                         "surfaceRaised":  "#1b3d82",
-                                         "surfaceLight":  "#2550a8",
-                                         "surfaceHover":  "#3165cf",
-                                         "primary":  "#3b82f6",
-                                         "secondary":  "#f8fafc",
-                                         "onPrimary":  "#ffffff"
-                                     },
-                         "heroAsset":  "assets/clubs/everton-fc.jpg"
-                     },
-                     {
-                         "slug":  "sunderland-afc",
-                         "name":  "Sunderland",
-                         "category":  "club",
-                         "clubId":  722,
-                         "stadiumId":  722,
-                         "league":  "premier-league",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#140506",
-                                         "bg":  "#21090c",
-                                         "surfaceDark":  "#2e0e13",
-                                         "surface":  "#3e151b",
-                                         "surfaceRaised":  "#521d25",
-                                         "surfaceLight":  "#692630",
-                                         "surfaceHover":  "#82313d",
-                                         "primary":  "#ef4444",
-                                         "secondary":  "#f8fafc",
-                                         "onPrimary":  "#ffffff"
-                                     },
-                         "heroAsset":  "assets/clubs/sunderland-afc.jpg"
-                     },
-                     {
-                         "slug":  "leeds-united",
-                         "name":  "Leeds United",
-                         "category":  "club",
-                         "clubId":  671,
-                         "stadiumId":  671,
-                         "league":  "premier-league",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#050a16",
-                                         "bg":  "#0a1329",
-                                         "surfaceDark":  "#101e40",
-                                         "surface":  "#182b59",
-                                         "surfaceRaised":  "#223c78",
-                                         "surfaceLight":  "#2e4e99",
-                                         "surfaceHover":  "#3c63bd",
-                                         "primary":  "#facc15",
-                                         "secondary":  "#f8fafc",
-                                         "onPrimary":  "#071024"
-                                     },
-                         "heroAsset":  "assets/clubs/leeds-united.jpg"
-                     },
-                     {
-                         "slug":  "brighton-albion",
-                         "name":  "Brighton \u0026 Hove Albion",
-                         "category":  "club",
-                         "clubId":  618,
-                         "stadiumId":  126070,
-                         "league":  "premier-league",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#040b17",
-                                         "bg":  "#07152b",
-                                         "surfaceDark":  "#0d2242",
-                                         "surface":  "#14315e",
-                                         "surfaceRaised":  "#1d4380",
-                                         "surfaceLight":  "#2758a6",
-                                         "surfaceHover":  "#336ecc",
-                                         "primary":  "#38bdf8",
-                                         "secondary":  "#facc15",
-                                         "onPrimary":  "#061224"
-                                     },
-                         "heroAsset":  "assets/clubs/brighton-albion.jpg"
-                     },
-                     {
-                         "slug":  "bvb-dortmund",
-                         "name":  "Borussia Dortmund",
-                         "category":  "club",
-                         "clubId":  907,
-                         "stadiumId":  1293,
-                         "league":  "bundesliga",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#090907",
-                                         "bg":  "#12120d",
-                                         "surfaceDark":  "#1b1b14",
-                                         "surface":  "#26251b",
-                                         "surfaceRaised":  "#343325",
-                                         "surfaceLight":  "#454430",
-                                         "surfaceHover":  "#57553d",
-                                         "primary":  "#fde047",
-                                         "secondary":  "#f8fafc",
-                                         "onPrimary":  "#0d0d08"
-                                     },
-                         "heroAsset":  "assets/clubs/bvb-dortmund.jpg"
-                     },
-                     {
-                         "slug":  "bayern-munich",
-                         "name":  "FC Bayern München",
-                         "category":  "club",
-                         "clubId":  915,
-                         "stadiumId":  8700726,
-                         "league":  "bundesliga",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#140407",
-                                         "bg":  "#21070d",
-                                         "surfaceDark":  "#300c14",
-                                         "surface":  "#40121c",
-                                         "surfaceRaised":  "#541926",
-                                         "surfaceLight":  "#6b2132",
-                                         "surfaceHover":  "#852b3f",
-                                         "primary":  "#ef4444",
-                                         "secondary":  "#f8fafc",
-                                         "onPrimary":  "#ffffff"
-                                     },
-                         "heroAsset":  "assets/clubs/bayern-munich.jpg"
-                     },
-                     {
-                         "slug":  "vfb-stuttgart",
-                         "name":  "VfB Stuttgart",
-                         "category":  "club",
-                         "clubId":  960,
-                         "stadiumId":  1347,
-                         "league":  "bundesliga",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#100608",
-                                         "bg":  "#1a0b0e",
-                                         "surfaceDark":  "#261116",
-                                         "surface":  "#34181f",
-                                         "surfaceRaised":  "#45212a",
-                                         "surfaceLight":  "#592c37",
-                                         "surfaceHover":  "#703846",
-                                         "primary":  "#f8fafc",
-                                         "secondary":  "#ef4444",
-                                         "onPrimary":  "#120709"
-                                     },
-                         "heroAsset":  "assets/clubs/vfb-stuttgart.jpg"
-                     },
-                     {
-                         "slug":  "eintracht-frankfurt",
-                         "name":  "Eintracht Frankfurt",
-                         "category":  "club",
-                         "clubId":  912,
-                         "stadiumId":  1299,
-                         "league":  "bundesliga",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#0c0607",
-                                         "bg":  "#140a0c",
-                                         "surfaceDark":  "#1f1013",
-                                         "surface":  "#2b161b",
-                                         "surfaceRaised":  "#3b1f25",
-                                         "surfaceLight":  "#4f2931",
-                                         "surfaceHover":  "#63353e",
-                                         "primary":  "#e11d48",
-                                         "secondary":  "#f8fafc",
-                                         "onPrimary":  "#ffffff"
-                                     },
-                         "heroAsset":  "assets/clubs/eintracht-frankfurt.jpg"
-                     },
-                     {
-                         "slug":  "hamburger-sv",
-                         "name":  "Hamburger SV",
-                         "category":  "club",
-                         "clubId":  947,
-                         "stadiumId":  1315,
-                         "league":  "bundesliga",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#040a16",
-                                         "bg":  "#08142b",
-                                         "surfaceDark":  "#0e2042",
-                                         "surface":  "#152e5c",
-                                         "surfaceRaised":  "#1e407d",
-                                         "surfaceLight":  "#2954a3",
-                                         "surfaceHover":  "#356ac7",
-                                         "primary":  "#38bdf8",
-                                         "secondary":  "#f8fafc",
-                                         "onPrimary":  "#061224"
-                                     },
-                         "heroAsset":  "assets/clubs/hamburger-sv.jpg"
-                     },
-                     {
-                         "slug":  "ac-milan",
-                         "name":  "AC Milan",
-                         "category":  "club",
-                         "clubId":  1099,
-                         "stadiumId":  156312,
-                         "league":  "serie-a",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#0d0406",
-                                         "bg":  "#17070a",
-                                         "surfaceDark":  "#240c10",
-                                         "surface":  "#331218",
-                                         "surfaceRaised":  "#451921",
-                                         "surfaceLight":  "#5c222d",
-                                         "surfaceHover":  "#732c39",
-                                         "primary":  "#ef4444",
-                                         "secondary":  "#f8fafc",
-                                         "onPrimary":  "#ffffff"
-                                     },
-                         "heroAsset":  "assets/clubs/ac-milan.jpg"
-                     },
-                     {
-                         "slug":  "inter-milan",
-                         "name":  "Inter Milan",
-                         "category":  "club",
-                         "clubId":  1135,
-                         "stadiumId":  1205,
-                         "league":  "serie-a",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#040814",
-                                         "bg":  "#071026",
-                                         "surfaceDark":  "#0c193b",
-                                         "surface":  "#122554",
-                                         "surfaceRaised":  "#1a3475",
-                                         "surfaceLight":  "#244699",
-                                         "surfaceHover":  "#305abf",
-                                         "primary":  "#3b82f6",
-                                         "secondary":  "#eab308",
-                                         "onPrimary":  "#ffffff"
-                                     },
-                         "heroAsset":  "assets/clubs/inter-milan.jpg"
-                     },
-                     {
-                         "slug":  "as-roma",
-                         "name":  "AS Roma",
-                         "category":  "club",
-                         "clubId":  1100,
-                         "stadiumId":  1211,
-                         "league":  "serie-a",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#140507",
-                                         "bg":  "#21080c",
-                                         "surfaceDark":  "#2f0e14",
-                                         "surface":  "#40141c",
-                                         "surfaceRaised":  "#541c26",
-                                         "surfaceLight":  "#6b2532",
-                                         "surfaceHover":  "#822f3e",
-                                         "primary":  "#f59e0b",
-                                         "secondary":  "#ef4444",
-                                         "onPrimary":  "#170609"
-                                     },
-                         "heroAsset":  "assets/clubs/as-roma.jpg"
-                     },
-                     {
-                         "slug":  "ssc-napoli",
-                         "name":  "Napoli",
-                         "category":  "club",
-                         "clubId":  1150,
-                         "stadiumId":  1229,
-                         "league":  "serie-a",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#040c17",
-                                         "bg":  "#08172b",
-                                         "surfaceDark":  "#0e2545",
-                                         "surface":  "#153663",
-                                         "surfaceRaised":  "#1e4a85",
-                                         "surfaceLight":  "#2960ab",
-                                         "surfaceHover":  "#3578d1",
-                                         "primary":  "#38bdf8",
-                                         "secondary":  "#f8fafc",
-                                         "onPrimary":  "#061426"
-                                     },
-                         "heroAsset":  "assets/clubs/ssc-napoli.jpg"
-                     },
-                     {
-                         "slug":  "juventus-fc",
-                         "name":  "Juventus",
-                         "category":  "club",
-                         "clubId":  1139,
-                         "stadiumId":  1209,
-                         "league":  "serie-a",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#06070a",
-                                         "bg":  "#0d0f14",
-                                         "surfaceDark":  "#151821",
-                                         "surface":  "#1e222e",
-                                         "surfaceRaised":  "#292f40",
-                                         "surfaceLight":  "#363e54",
-                                         "surfaceHover":  "#454f6b",
-                                         "primary":  "#f8fafc",
-                                         "secondary":  "#eab308",
-                                         "onPrimary":  "#0a0c12"
-                                     },
-                         "heroAsset":  "assets/clubs/juventus-fc.jpg"
-                     },
-                     {
-                         "slug":  "real-madrid",
-                         "name":  "Real Madrid",
-                         "category":  "club",
-                         "clubId":  1736,
-                         "stadiumId":  1056,
-                         "league":  "la-liga",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#060814",
-                                         "bg":  "#0b1024",
-                                         "surfaceDark":  "#121a38",
-                                         "surface":  "#1a254d",
-                                         "surfaceRaised":  "#243366",
-                                         "surfaceLight":  "#304385",
-                                         "surfaceHover":  "#3d55a6",
-                                         "primary":  "#f8fafc",
-                                         "secondary":  "#eab308",
-                                         "onPrimary":  "#0a0f24"
-                                     },
-                         "heroAsset":  "assets/clubs/real-madrid.jpg"
-                     },
-                     {
-                         "slug":  "atletico-madrid",
-                         "name":  "Atlético Madrid",
-                         "category":  "club",
-                         "clubId":  1687,
-                         "stadiumId":  67089815,
-                         "league":  "la-liga",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#10060c",
-                                         "bg":  "#1a0b16",
-                                         "surfaceDark":  "#261122",
-                                         "surface":  "#341830",
-                                         "surfaceRaised":  "#452140",
-                                         "surfaceLight":  "#592c54",
-                                         "surfaceHover":  "#703869",
-                                         "primary":  "#ef4444",
-                                         "secondary":  "#60a5fa",
-                                         "onPrimary":  "#ffffff"
-                                     },
-                         "heroAsset":  "assets/clubs/atletico-madrid.jpg"
-                     },
-                     {
-                         "slug":  "real-betis",
-                         "name":  "Real Betis",
-                         "category":  "club",
-                         "clubId":  1733,
-                         "stadiumId":  7452614,
-                         "league":  "la-liga",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#041009",
-                                         "bg":  "#071c10",
-                                         "surfaceDark":  "#0c2b19",
-                                         "surface":  "#133e25",
-                                         "surfaceRaised":  "#1b5433",
-                                         "surfaceLight":  "#246e43",
-                                         "surfaceHover":  "#2f8a55",
-                                         "primary":  "#22c55e",
-                                         "secondary":  "#facc15",
-                                         "onPrimary":  "#04120a"
-                                     },
-                         "heroAsset":  "assets/clubs/real-betis.jpg"
-                     },
-                     {
-                         "slug":  "athletic-bilbao",
-                         "name":  "Athletic Club",
-                         "category":  "club",
-                         "clubId":  1664,
-                         "stadiumId":  67089814,
-                         "league":  "la-liga",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#140507",
-                                         "bg":  "#1f080c",
-                                         "surfaceDark":  "#2e0d14",
-                                         "surface":  "#3d131d",
-                                         "surfaceRaised":  "#521a27",
-                                         "surfaceLight":  "#692333",
-                                         "surfaceHover":  "#802d40",
-                                         "primary":  "#dc2626",
-                                         "secondary":  "#f8fafc",
-                                         "onPrimary":  "#ffffff"
-                                     },
-                         "heroAsset":  "assets/clubs/athletic-bilbao.jpg"
-                     },
-                     {
-                         "slug":  "fc-barcelona",
-                         "name":  "FC Barcelona",
-                         "category":  "club",
-                         "clubId":  1708,
-                         "stadiumId":  1040,
-                         "league":  "la-liga",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#0c0514",
-                                         "bg":  "#160a24",
-                                         "surfaceDark":  "#211036",
-                                         "surface":  "#2e164a",
-                                         "surfaceRaised":  "#3e1f63",
-                                         "surfaceLight":  "#522a80",
-                                         "surfaceHover":  "#67369e",
-                                         "primary":  "#f59e0b",
-                                         "secondary":  "#e11d48",
-                                         "onPrimary":  "#12061c"
-                                     },
-                         "heroAsset":  "assets/clubs/fc-barcelona.jpg"
-                     },
-                     {
-                         "slug":  "flamengo",
-                         "name":  "Flamengo",
-                         "category":  "club",
-                         "clubId":  322,
-                         "stadiumId":  102987,
-                         "league":  "brasileirao",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#120405",
-                                         "bg":  "#1c0709",
-                                         "surfaceDark":  "#290c10",
-                                         "surface":  "#381217",
-                                         "surfaceRaised":  "#4c1920",
-                                         "surfaceLight":  "#63222b",
-                                         "surfaceHover":  "#7a2c37",
-                                         "primary":  "#ef4444",
-                                         "secondary":  "#f8fafc",
-                                         "onPrimary":  "#ffffff"
-                                     },
-                         "heroAsset":  "assets/clubs/flamengo.jpg"
-                     },
-                     {
-                         "slug":  "cruzeiro",
-                         "name":  "Cruzeiro",
-                         "category":  "club",
-                         "clubId":  321,
-                         "stadiumId":  102531,
-                         "league":  "brasileirao",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#040a18",
-                                         "bg":  "#08142e",
-                                         "surfaceDark":  "#0e2047",
-                                         "surface":  "#152f66",
-                                         "surfaceRaised":  "#1e418a",
-                                         "surfaceLight":  "#2855b3",
-                                         "surfaceHover":  "#356bd9",
-                                         "primary":  "#3b82f6",
-                                         "secondary":  "#f8fafc",
-                                         "onPrimary":  "#ffffff"
-                                     },
-                         "heroAsset":  "assets/clubs/cruzeiro.jpg"
-                     },
-                     {
-                         "slug":  "corinthians",
-                         "name":  "Corinthians",
-                         "category":  "club",
-                         "clubId":  319,
-                         "stadiumId":  19141329,
-                         "league":  "brasileirao",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#060709",
-                                         "bg":  "#0c0e12",
-                                         "surfaceDark":  "#14171f",
-                                         "surface":  "#1d212b",
-                                         "surfaceRaised":  "#282e3b",
-                                         "surfaceLight":  "#353d4f",
-                                         "surfaceHover":  "#444e66",
-                                         "primary":  "#f8fafc",
-                                         "secondary":  "#ef4444",
-                                         "onPrimary":  "#090b0f"
-                                     },
-                         "heroAsset":  "assets/clubs/corinthians.jpg"
-                     },
-                     {
-                         "slug":  "ec-bahia",
-                         "name":  "Bahia",
-                         "category":  "club",
-                         "clubId":  315,
-                         "stadiumId":  19047509,
-                         "league":  "brasileirao",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#050a16",
-                                         "bg":  "#0a132b",
-                                         "surfaceDark":  "#111f42",
-                                         "surface":  "#182d5e",
-                                         "surfaceRaised":  "#223e80",
-                                         "surfaceLight":  "#2d52a6",
-                                         "surfaceHover":  "#3a68cc",
-                                         "primary":  "#38bdf8",
-                                         "secondary":  "#ef4444",
-                                         "onPrimary":  "#071124"
-                                     },
-                         "heroAsset":  "assets/clubs/ec-bahia.jpg"
-                     },
-                     {
-                         "slug":  "palmeiras",
-                         "name":  "Palmeiras",
-                         "category":  "club",
-                         "clubId":  329,
-                         "stadiumId":  19065975,
-                         "league":  "brasileirao",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#041009",
-                                         "bg":  "#071c10",
-                                         "surfaceDark":  "#0d2c1a",
-                                         "surface":  "#144026",
-                                         "surfaceRaised":  "#1c5735",
-                                         "surfaceLight":  "#257045",
-                                         "surfaceHover":  "#308c57",
-                                         "primary":  "#22c55e",
-                                         "secondary":  "#f8fafc",
-                                         "onPrimary":  "#04120a"
-                                     },
-                         "heroAsset":  "assets/clubs/palmeiras.jpg"
-                     },
-                     {
-                         "slug":  "fc-porto",
-                         "name":  "FC Porto",
-                         "category":  "club",
-                         "clubId":  1478,
-                         "stadiumId":  745265,
-                         "league":  "primeira-liga",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#03081a",
-                                         "bg":  "#061030",
-                                         "surfaceDark":  "#0a1a4a",
-                                         "surface":  "#102660",
-                                         "surfaceRaised":  "#16337a",
-                                         "surfaceLight":  "#1d4296",
-                                         "surfaceHover":  "#2653b3",
-                                         "primary":  "#3b82f6",
-                                         "secondary":  "#ffffff",
-                                         "onPrimary":  "#ffffff"
-                                     },
-                         "heroAsset":  "assets/clubs/fc-porto.jpg"
-                     },
-                     {
-                         "slug":  "sl-benfica",
-                         "name":  "SL Benfica",
-                         "category":  "club",
-                         "clubId":  1487,
-                         "stadiumId":  741564,
-                         "league":  "primeira-liga",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#140305",
-                                         "bg":  "#1e0608",
-                                         "surfaceDark":  "#2a0a0d",
-                                         "surface":  "#3a0f13",
-                                         "surfaceRaised":  "#4d141a",
-                                         "surfaceLight":  "#631a22",
-                                         "surfaceHover":  "#7c222b",
-                                         "primary":  "#ef4444",
-                                         "secondary":  "#ffd700",
-                                         "onPrimary":  "#ffffff"
-                                     },
-                         "heroAsset":  "assets/clubs/sl-benfica.jpg"
-                     },
-                     {
-                         "slug":  "sporting-cp",
-                         "name":  "Sporting CP",
-                         "category":  "club",
-                         "clubId":  1489,
-                         "stadiumId":  741565,
-                         "league":  "primeira-liga",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#03130d",
-                                         "bg":  "#061d14",
-                                         "surfaceDark":  "#0a2a1d",
-                                         "surface":  "#0f3827",
-                                         "surfaceRaised":  "#154832",
-                                         "surfaceLight":  "#1b5a40",
-                                         "surfaceHover":  "#227050",
-                                         "primary":  "#22c55e",
-                                         "secondary":  "#ffffff",
-                                         "onPrimary":  "#052e16"
-                                     },
-                         "heroAsset":  "assets/clubs/sporting-cp.jpg"
-                     },
-                     {
-                         "slug":  "sc-braga",
-                         "name":  "SC Braga",
-                         "category":  "club",
-                         "clubId":  1488,
-                         "stadiumId":  741568,
-                         "league":  "primeira-liga",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#140205",
-                                         "bg":  "#1d0408",
-                                         "surfaceDark":  "#2a060c",
-                                         "surface":  "#3a0a12",
-                                         "surfaceRaised":  "#4c0e18",
-                                         "surfaceLight":  "#61141f",
-                                         "surfaceHover":  "#791b28",
-                                         "primary":  "#dc2626",
-                                         "secondary":  "#ffffff",
-                                         "onPrimary":  "#ffffff"
-                                     },
-                         "heroAsset":  "assets/clubs/sc-braga.jpg"
-                     },
-                     {
-                         "slug":  "vitoria-sc",
-                         "name":  "Vitória SC",
-                         "category":  "club",
-                         "clubId":  1494,
-                         "stadiumId":  1458,
-                         "league":  "primeira-liga",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#0a0a0c",
-                                         "bg":  "#121214",
-                                         "surfaceDark":  "#1c1c20",
-                                         "surface":  "#26262c",
-                                         "surfaceRaised":  "#32323a",
-                                         "surfaceLight":  "#40404a",
-                                         "surfaceHover":  "#50505c",
-                                         "primary":  "#e5e7eb",
-                                         "secondary":  "#c8102e",
-                                         "onPrimary":  "#111114"
-                                     },
-                         "heroAsset":  "assets/clubs/vitoria-sc.jpg"
-                     },
-                     {
-                         "slug":  "fenerbahce-120",
-                         "name":  "Fenerbahçe 120. Yıl",
-                         "category":  "club",
-                         "clubId":  1870,
-                         "stadiumId":  1301242,
-                         "league":  "super-lig",
-                         "aliases":  [
-                                         "130286"
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#040814",
-                                         "bg":  "#070f26",
-                                         "surfaceDark":  "#0b1638",
-                                         "surface":  "#11214f",
-                                         "surfaceRaised":  "#182e6b",
-                                         "surfaceLight":  "#213e8c",
-                                         "surfaceHover":  "#2c50b0",
-                                         "primary":  "#ffd100",
-                                         "secondary":  "#3b82f6",
-                                         "onPrimary":  "#060c1f"
-                                     },
-                         "heroAsset":  "assets/clubs/fenerbahce-120.jpg"
-                     },
-                     {
-                         "slug":  "fenerbahce-120-yil",
-                         "name":  "Fenerbahce 120. Yil",
-                         "category":  "club",
-                         "clubId":  1870,
-                         "stadiumId":  1301242,
-                         "league":  "super-lig",
-                         "aliases":  [
-                                         "130286"
-                                     ],
-                         "palette":  {
-                                         "bgDark":  "#040814",
-                                         "bg":  "#070f26",
-                                         "surfaceDark":  "#0b1638",
-                                         "surface":  "#11214f",
-                                         "surfaceRaised":  "#182e6b",
-                                         "surfaceLight":  "#213e8c",
-                                         "surfaceHover":  "#2c50b0",
-                                         "primary":  "#ffd100",
-                                         "secondary":  "#3b82f6",
-                                         "onPrimary":  "#060c1f"
-                                     },
-                         "heroAsset":  "assets/clubs/fenerbahce-120-yil.jpg"
-                     },
-                     {
-                         "slug":  "ankara-keciorengucu",
-                         "name":  "Ankara Keciorengucu",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "trendyol-1-lig",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#0a0505",
-                                         "primary":  "#dc2626",
-                                         "surfaceHover":  "#7a3838",
-                                         "surface":  "#4a2020",
-                                         "surfaceLight":  "#6a3030",
-                                         "surfaceDark":  "#3a1818",
-                                         "bgDark":  "#1a0a0a",
-                                         "secondary":  "#f8fafc",
-                                         "surfaceRaised":  "#5a2828",
-                                         "bg":  "#2a1010"
-                                     },
-                         "heroAsset":  "assets/clubs/ankara-keciorengucu.jpg"
-                     },
-                     {
-                         "slug":  "antalyaspor",
-                         "name":  "Antalyaspor",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "trendyol-1-lig",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#050a05",
-                                         "primary":  "#e11d48",
-                                         "surfaceHover":  "#387a38",
-                                         "surface":  "#204a20",
-                                         "surfaceLight":  "#306a30",
-                                         "surfaceDark":  "#183a18",
-                                         "bgDark":  "#0a1a0a",
-                                         "secondary":  "#f8fafc",
-                                         "surfaceRaised":  "#285a28",
-                                         "bg":  "#102a10"
-                                     },
-                         "heroAsset":  "assets/clubs/antalyaspor.jpg"
-                     },
-                     {
-                         "slug":  "bandirmaspor",
-                         "name":  "Bandirmaspor",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "trendyol-1-lig",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#05050a",
-                                         "primary":  "#dc2626",
-                                         "surfaceHover":  "#38387a",
-                                         "surface":  "#20204a",
-                                         "surfaceLight":  "#30306a",
-                                         "surfaceDark":  "#18183a",
-                                         "bgDark":  "#0a0a1a",
-                                         "secondary":  "#f8fafc",
-                                         "surfaceRaised":  "#28285a",
-                                         "bg":  "#10102a"
-                                     },
-                         "heroAsset":  "assets/clubs/bandirmaspor.jpg"
-                     },
-                     {
-                         "slug":  "batman-petrolspor",
-                         "name":  "Batman Petrolspor",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "trendyol-1-lig",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#0a0a02",
-                                         "primary":  "#eab308",
-                                         "surfaceHover":  "#7a7a2b",
-                                         "surface":  "#4a4a12",
-                                         "surfaceLight":  "#6a6a21",
-                                         "surfaceDark":  "#3a3a0c",
-                                         "bgDark":  "#1a1a04",
-                                         "secondary":  "#1a1a04",
-                                         "surfaceRaised":  "#5a5a18",
-                                         "bg":  "#2a2a07"
-                                     },
-                         "heroAsset":  "assets/clubs/batman-petrolspor.jpg"
-                     },
-                     {
-                         "slug":  "bodrum-fk",
-                         "name":  "Bodrum FK",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "trendyol-1-lig",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#02090d",
-                                         "primary":  "#0ea5e9",
-                                         "surfaceHover":  "#2b5480",
-                                         "surface":  "#12304a",
-                                         "surfaceLight":  "#21426b",
-                                         "surfaceDark":  "#0c2636",
-                                         "bgDark":  "#04121a",
-                                         "secondary":  "#f8fafc",
-                                         "surfaceRaised":  "#183a59",
-                                         "bg":  "#071c2b"
-                                     },
-                         "heroAsset":  "assets/clubs/bodrum-fk.jpg"
-                     },
-                     {
-                         "slug":  "boluspor",
-                         "name":  "Boluspor",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "trendyol-1-lig",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#0a0505",
-                                         "primary":  "#dc2626",
-                                         "surfaceHover":  "#7a3838",
-                                         "surface":  "#4a2020",
-                                         "surfaceLight":  "#6a3030",
-                                         "surfaceDark":  "#3a1818",
-                                         "bgDark":  "#1a0a0a",
-                                         "secondary":  "#f8fafc",
-                                         "surfaceRaised":  "#5a2828",
-                                         "bg":  "#2a1010"
-                                     },
-                         "heroAsset":  "assets/clubs/boluspor.jpg"
-                     },
-                     {
-                         "slug":  "bursaspor",
-                         "name":  "Bursaspor",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "trendyol-1-lig",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#020d05",
-                                         "primary":  "#22c55e",
-                                         "surfaceHover":  "#2b7a38",
-                                         "surface":  "#124a20",
-                                         "surfaceLight":  "#216a30",
-                                         "surfaceDark":  "#0c3a18",
-                                         "bgDark":  "#041a0a",
-                                         "secondary":  "#f8fafc",
-                                         "surfaceRaised":  "#185a28",
-                                         "bg":  "#072a10"
-                                     },
-                         "heroAsset":  "assets/clubs/bursaspor.jpg"
-                     },
-                     {
-                         "slug":  "esenler-erokspor",
-                         "name":  "Esenler Erokspor",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "trendyol-1-lig",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#02080d",
-                                         "primary":  "#2563eb",
-                                         "surfaceHover":  "#2b5480",
-                                         "surface":  "#122e4a",
-                                         "surfaceLight":  "#21426b",
-                                         "surfaceDark":  "#0c2436",
-                                         "bgDark":  "#04101a",
-                                         "secondary":  "#f8fafc",
-                                         "surfaceRaised":  "#183a59",
-                                         "bg":  "#07182b"
-                                     },
-                         "heroAsset":  "assets/clubs/esenler-erokspor.jpg"
-                     },
-                     {
-                         "slug":  "fatih-karagumruk",
-                         "name":  "Fatih Karagumruk",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "trendyol-1-lig",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#0a0505",
-                                         "primary":  "#dc2626",
-                                         "surfaceHover":  "#7a3838",
-                                         "surface":  "#4a2020",
-                                         "surfaceLight":  "#6a3030",
-                                         "surfaceDark":  "#3a1818",
-                                         "bgDark":  "#1a0a0a",
-                                         "secondary":  "#1a1a1a",
-                                         "surfaceRaised":  "#5a2828",
-                                         "bg":  "#2a1010"
-                                     },
-                         "heroAsset":  "assets/clubs/fatih-karagumruk.jpg"
-                     },
-                     {
-                         "slug":  "igdir-fk",
-                         "name":  "Igdir FK",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "trendyol-1-lig",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#02090d",
-                                         "primary":  "#0ea5e9",
-                                         "surfaceHover":  "#2b5480",
-                                         "surface":  "#12304a",
-                                         "surfaceLight":  "#21426b",
-                                         "surfaceDark":  "#0c2636",
-                                         "bgDark":  "#04121a",
-                                         "secondary":  "#f8fafc",
-                                         "surfaceRaised":  "#183a59",
-                                         "bg":  "#071c2b"
-                                     },
-                         "heroAsset":  "assets/clubs/igdir-fk.jpg"
-                     },
-                     {
-                         "slug":  "istanbulspor",
-                         "name":  "Istanbulspor",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "trendyol-1-lig",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#0a0a02",
-                                         "primary":  "#eab308",
-                                         "surfaceHover":  "#7a7a2b",
-                                         "surface":  "#4a4a12",
-                                         "surfaceLight":  "#6a6a21",
-                                         "surfaceDark":  "#3a3a0c",
-                                         "bgDark":  "#1a1a04",
-                                         "secondary":  "#1a1a04",
-                                         "surfaceRaised":  "#5a5a18",
-                                         "bg":  "#2a2a07"
-                                     },
-                         "heroAsset":  "assets/clubs/istanbulspor.jpg"
-                     },
-                     {
-                         "slug":  "kayserispor",
-                         "name":  "Kayserispor",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "trendyol-1-lig",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#0a0502",
-                                         "primary":  "#eab308",
-                                         "surfaceHover":  "#7a382b",
-                                         "surface":  "#4a2012",
-                                         "surfaceLight":  "#6a3021",
-                                         "surfaceDark":  "#3a180c",
-                                         "bgDark":  "#1a0a04",
-                                         "secondary":  "#dc2626",
-                                         "surfaceRaised":  "#5a2818",
-                                         "bg":  "#2a1007"
-                                     },
-                         "heroAsset":  "assets/clubs/kayserispor.jpg"
-                     },
-                     {
-                         "slug":  "manisa-fk",
-                         "name":  "Manisa FK",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "trendyol-1-lig",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#0a0505",
-                                         "primary":  "#dc2626",
-                                         "surfaceHover":  "#7a3838",
-                                         "surface":  "#4a2020",
-                                         "surfaceLight":  "#6a3030",
-                                         "surfaceDark":  "#3a1818",
-                                         "bgDark":  "#1a0a0a",
-                                         "secondary":  "#f8fafc",
-                                         "surfaceRaised":  "#5a2828",
-                                         "bg":  "#2a1010"
-                                     },
-                         "heroAsset":  "assets/clubs/manisa-fk.jpg"
-                     },
-                     {
-                         "slug":  "mardin-1969-spor",
-                         "name":  "Mardin 1969 Spor",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "trendyol-1-lig",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#0a0505",
-                                         "primary":  "#dc2626",
-                                         "surfaceHover":  "#7a3838",
-                                         "surface":  "#4a2020",
-                                         "surfaceLight":  "#6a3030",
-                                         "surfaceDark":  "#3a1818",
-                                         "bgDark":  "#1a0a0a",
-                                         "secondary":  "#f8fafc",
-                                         "surfaceRaised":  "#5a2828",
-                                         "bg":  "#2a1010"
-                                     },
-                         "heroAsset":  "assets/clubs/mardin-1969-spor.jpg"
-                     },
-                     {
-                         "slug":  "muglaspor",
-                         "name":  "Muglaspor",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "trendyol-1-lig",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#020d05",
-                                         "primary":  "#22c55e",
-                                         "surfaceHover":  "#2b7a38",
-                                         "surface":  "#124a20",
-                                         "surfaceLight":  "#216a30",
-                                         "surfaceDark":  "#0c3a18",
-                                         "bgDark":  "#041a0a",
-                                         "secondary":  "#f8fafc",
-                                         "surfaceRaised":  "#185a28",
-                                         "bg":  "#072a10"
-                                     },
-                         "heroAsset":  "assets/clubs/muglaspor.jpg"
-                     },
-                     {
-                         "slug":  "pendikspor",
-                         "name":  "Pendikspor",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "trendyol-1-lig",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#02080d",
-                                         "primary":  "#2563eb",
-                                         "surfaceHover":  "#2b5480",
-                                         "surface":  "#122e4a",
-                                         "surfaceLight":  "#21426b",
-                                         "surfaceDark":  "#0c2436",
-                                         "bgDark":  "#04101a",
-                                         "secondary":  "#f8fafc",
-                                         "surfaceRaised":  "#183a59",
-                                         "bg":  "#07182b"
-                                     },
-                         "heroAsset":  "assets/clubs/pendikspor.jpg"
-                     },
-                     {
-                         "slug":  "sariyer",
-                         "name":  "Sariyer",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "trendyol-1-lig",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#0a0a02",
-                                         "primary":  "#eab308",
-                                         "surfaceHover":  "#7a7a2b",
-                                         "surface":  "#4a4a12",
-                                         "surfaceLight":  "#6a6a21",
-                                         "surfaceDark":  "#3a3a0c",
-                                         "bgDark":  "#1a1a04",
-                                         "secondary":  "#1a1a04",
-                                         "surfaceRaised":  "#5a5a18",
-                                         "bg":  "#2a2a07"
-                                     },
-                         "heroAsset":  "assets/clubs/sariyer.jpg"
-                     },
-                     {
-                         "slug":  "sivasspor",
-                         "name":  "Sivasspor",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "trendyol-1-lig",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#0a0505",
-                                         "primary":  "#dc2626",
-                                         "surfaceHover":  "#7a3838",
-                                         "surface":  "#4a2020",
-                                         "surfaceLight":  "#6a3030",
-                                         "surfaceDark":  "#3a1818",
-                                         "bgDark":  "#1a0a0a",
-                                         "secondary":  "#f8fafc",
-                                         "surfaceRaised":  "#5a2828",
-                                         "bg":  "#2a1010"
-                                     },
-                         "heroAsset":  "assets/clubs/sivasspor.jpg"
-                     },
-                     {
-                         "slug":  "umraniyespor",
-                         "name":  "Umraniyespor",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "trendyol-1-lig",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#02080d",
-                                         "primary":  "#2563eb",
-                                         "surfaceHover":  "#2b5480",
-                                         "surface":  "#122e4a",
-                                         "surfaceLight":  "#21426b",
-                                         "surfaceDark":  "#0c2436",
-                                         "bgDark":  "#04101a",
-                                         "secondary":  "#f8fafc",
-                                         "surfaceRaised":  "#183a59",
-                                         "bg":  "#07182b"
-                                     },
-                         "heroAsset":  "assets/clubs/umraniyespor.jpg"
-                     },
-                     {
-                         "slug":  "vanspor-fk",
-                         "name":  "Vanspor FK",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "trendyol-1-lig",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#0a0505",
-                                         "primary":  "#dc2626",
-                                         "surfaceHover":  "#7a3838",
-                                         "surface":  "#4a2020",
-                                         "surfaceLight":  "#6a3030",
-                                         "surfaceDark":  "#3a1818",
-                                         "bgDark":  "#1a0a0a",
-                                         "secondary":  "#f8fafc",
-                                         "surfaceRaised":  "#5a2828",
-                                         "bg":  "#2a1010"
-                                     },
-                         "heroAsset":  "assets/clubs/vanspor-fk.jpg"
-                     },
-                     {
-                         "slug":  "millwall",
-                         "name":  "Millwall",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "championship",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#02080d",
-                                         "primary":  "#2563eb",
-                                         "surfaceHover":  "#2b5480",
-                                         "surface":  "#122e4a",
-                                         "surfaceLight":  "#21426b",
-                                         "surfaceDark":  "#0c2436",
-                                         "bgDark":  "#04101a",
-                                         "secondary":  "#f8fafc",
-                                         "surfaceRaised":  "#183a59",
-                                         "bg":  "#07182b"
-                                     },
-                         "heroAsset":  "assets/clubs/millwall.jpg"
-                     },
-                     {
-                         "slug":  "norwich-city",
-                         "name":  "Norwich City",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "championship",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#0a0a02",
-                                         "primary":  "#eab308",
-                                         "surfaceHover":  "#7a7a2b",
-                                         "surface":  "#4a4a12",
-                                         "surfaceLight":  "#6a6a21",
-                                         "surfaceDark":  "#3a3a0c",
-                                         "bgDark":  "#1a1a04",
-                                         "secondary":  "#22c55e",
-                                         "surfaceRaised":  "#5a5a18",
-                                         "bg":  "#2a2a07"
-                                     },
-                         "heroAsset":  "assets/clubs/norwich-city.jpg"
-                     },
-                     {
-                         "slug":  "portsmouth",
-                         "name":  "Portsmouth",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "championship",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#02080d",
-                                         "primary":  "#2563eb",
-                                         "surfaceHover":  "#2b5480",
-                                         "surface":  "#122e4a",
-                                         "surfaceLight":  "#21426b",
-                                         "surfaceDark":  "#0c2436",
-                                         "bgDark":  "#04101a",
-                                         "secondary":  "#f8fafc",
-                                         "surfaceRaised":  "#183a59",
-                                         "bg":  "#07182b"
-                                     },
-                         "heroAsset":  "assets/clubs/portsmouth.jpg"
-                     },
-                     {
-                         "slug":  "preston-north-end",
-                         "name":  "Preston North End",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "championship",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#05050a",
-                                         "primary":  "#2563eb",
-                                         "surfaceHover":  "#38387a",
-                                         "surface":  "#20204a",
-                                         "surfaceLight":  "#30306a",
-                                         "surfaceDark":  "#18183a",
-                                         "bgDark":  "#0a0a1a",
-                                         "secondary":  "#f8fafc",
-                                         "surfaceRaised":  "#28285a",
-                                         "bg":  "#10102a"
-                                     },
-                         "heroAsset":  "assets/clubs/preston-north-end.jpg"
-                     },
-                     {
-                         "slug":  "qpr",
-                         "name":  "QPR",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "championship",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#02080d",
-                                         "primary":  "#2563eb",
-                                         "surfaceHover":  "#2b5480",
-                                         "surface":  "#122e4a",
-                                         "surfaceLight":  "#21426b",
-                                         "surfaceDark":  "#0c2436",
-                                         "bgDark":  "#04101a",
-                                         "secondary":  "#f8fafc",
-                                         "surfaceRaised":  "#183a59",
-                                         "bg":  "#07182b"
-                                     },
-                         "heroAsset":  "assets/clubs/qpr.jpg"
-                     },
-                     {
-                         "slug":  "sheffield-united",
-                         "name":  "Sheffield United",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "championship",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#0a0505",
-                                         "primary":  "#dc2626",
-                                         "surfaceHover":  "#7a3838",
-                                         "surface":  "#4a2020",
-                                         "surfaceLight":  "#6a3030",
-                                         "surfaceDark":  "#3a1818",
-                                         "bgDark":  "#1a0a0a",
-                                         "secondary":  "#f8fafc",
-                                         "surfaceRaised":  "#5a2828",
-                                         "bg":  "#2a1010"
-                                     },
-                         "heroAsset":  "assets/clubs/sheffield-united.jpg"
-                     },
-                     {
-                         "slug":  "southampton",
-                         "name":  "Southampton",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "championship",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#0a0505",
-                                         "primary":  "#dc2626",
-                                         "surfaceHover":  "#7a3838",
-                                         "surface":  "#4a2020",
-                                         "surfaceLight":  "#6a3030",
-                                         "surfaceDark":  "#3a1818",
-                                         "bgDark":  "#1a0a0a",
-                                         "secondary":  "#f8fafc",
-                                         "surfaceRaised":  "#5a2828",
-                                         "bg":  "#2a1010"
-                                     },
-                         "heroAsset":  "assets/clubs/southampton.jpg"
-                     },
-                     {
-                         "slug":  "stoke-city",
-                         "name":  "Stoke City",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "championship",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#0a0505",
-                                         "primary":  "#dc2626",
-                                         "surfaceHover":  "#7a3838",
-                                         "surface":  "#4a2020",
-                                         "surfaceLight":  "#6a3030",
-                                         "surfaceDark":  "#3a1818",
-                                         "bgDark":  "#1a0a0a",
-                                         "secondary":  "#f8fafc",
-                                         "surfaceRaised":  "#5a2828",
-                                         "bg":  "#2a1010"
-                                     },
-                         "heroAsset":  "assets/clubs/stoke-city.jpg"
-                     },
-                     {
-                         "slug":  "swansea-city",
-                         "name":  "Swansea City",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "championship",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#0f172a",
-                                         "primary":  "#f8fafc",
-                                         "surfaceHover":  "#334155",
-                                         "surface":  "#94a3b8",
-                                         "surfaceLight":  "#475569",
-                                         "surfaceDark":  "#cbd5e1",
-                                         "bgDark":  "#f8fafc",
-                                         "secondary":  "#0f172a",
-                                         "surfaceRaised":  "#64748b",
-                                         "bg":  "#e2e8f0"
-                                     },
-                         "heroAsset":  "assets/clubs/swansea-city.jpg"
-                     },
-                     {
-                         "slug":  "watford",
-                         "name":  "Watford",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "championship",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#0a0a02",
-                                         "primary":  "#eab308",
-                                         "surfaceHover":  "#7a7a2b",
-                                         "surface":  "#4a4a12",
-                                         "surfaceLight":  "#6a6a21",
-                                         "surfaceDark":  "#3a3a0c",
-                                         "bgDark":  "#1a1a04",
-                                         "secondary":  "#1a1a04",
-                                         "surfaceRaised":  "#5a5a18",
-                                         "bg":  "#2a2a07"
-                                     },
-                         "heroAsset":  "assets/clubs/watford.jpg"
-                     },
-                     {
-                         "slug":  "west-bromwich",
-                         "name":  "West Bromwich",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "championship",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#02080d",
-                                         "primary":  "#2563eb",
-                                         "surfaceHover":  "#2b5480",
-                                         "surface":  "#122e4a",
-                                         "surfaceLight":  "#21426b",
-                                         "surfaceDark":  "#0c2436",
-                                         "bgDark":  "#04101a",
-                                         "secondary":  "#f8fafc",
-                                         "surfaceRaised":  "#183a59",
-                                         "bg":  "#07182b"
-                                     },
-                         "heroAsset":  "assets/clubs/west-bromwich.jpg"
-                     },
-                     {
-                         "slug":  "wolves",
-                         "name":  "Wolves",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "championship",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#0a0802",
-                                         "primary":  "#f97316",
-                                         "surfaceHover":  "#7a402b",
-                                         "surface":  "#4a2812",
-                                         "surfaceLight":  "#6a3821",
-                                         "surfaceDark":  "#3a200c",
-                                         "bgDark":  "#1a1004",
-                                         "secondary":  "#1a1004",
-                                         "surfaceRaised":  "#5a3018",
-                                         "bg":  "#2a1807"
-                                     },
-                         "heroAsset":  "assets/clubs/wolves.jpg"
-                     },
-                     {
-                         "slug":  "wrexham",
-                         "name":  "Wrexham",
-                         "category":  "club",
-                         "clubId":  null,
-                         "stadiumId":  null,
-                         "league":  "championship",
-                         "aliases":  [
-
-                                     ],
-                         "palette":  {
-                                         "onPrimary":  "#0a0505",
-                                         "primary":  "#dc2626",
-                                         "surfaceHover":  "#7a3838",
-                                         "surface":  "#4a2020",
-                                         "surfaceLight":  "#6a3030",
-                                         "surfaceDark":  "#3a1818",
-                                         "bgDark":  "#1a0a0a",
-                                         "secondary":  "#f8fafc",
-                                         "surfaceRaised":  "#5a2828",
-                                         "bg":  "#2a1010"
-                                     },
-                         "heroAsset":  "assets/clubs/wrexham.jpg"
-                     }
-                 ]
+  "schemaVersion": 1,
+  "paletteKeys": [
+    "bgDark",
+    "bg",
+    "surfaceDark",
+    "surface",
+    "surfaceRaised",
+    "surfaceLight",
+    "surfaceHover",
+    "primary",
+    "secondary",
+    "onPrimary"
+  ],
+  "profiles": [
+    {
+      "slug": "frankenstein-fenerbahce",
+      "name": "Frankenstein — Fenerbahçe",
+      "category": "signature",
+      "clubId": null,
+      "stadiumId": null,
+      "league": null,
+      "aliases": [],
+      "palette": {
+        "bgDark": "#04091a",
+        "bg": "#07102b",
+        "surfaceDark": "#0c1840",
+        "surface": "#112359",
+        "surfaceRaised": "#183178",
+        "surfaceLight": "#21429e",
+        "surfaceHover": "#2b54c4",
+        "primary": "#ffd400",
+        "secondary": "#ffffff",
+        "onPrimary": "#050c21"
+      },
+      "heroAsset": "assets/clubs/frankenstein-fenerbahce.jpg"
+    },
+    {
+      "slug": "fenerbahce-kadikoy",
+      "name": "Fenerbahçe 120. Yıl",
+      "category": "club",
+      "clubId": 1870,
+      "stadiumId": 1301242,
+      "league": "super-lig",
+      "aliases": [
+        "130286",
+        "fenerbahce-120",
+        "fenerbahce-120-yil"
+      ],
+      "palette": {
+        "bgDark": "#040814",
+        "bg": "#070f26",
+        "surfaceDark": "#0b1638",
+        "surface": "#11214f",
+        "surfaceRaised": "#182e6b",
+        "surfaceLight": "#213e8c",
+        "surfaceHover": "#2c50b0",
+        "primary": "#ffd100",
+        "secondary": "#3b82f6",
+        "onPrimary": "#060c1f"
+      },
+      "heroAsset": "assets/clubs/fenerbahce-kadikoy.jpg"
+    },
+    {
+      "slug": "galatasaray-aslan",
+      "name": "Galatasaray",
+      "category": "club",
+      "clubId": 1871,
+      "stadiumId": 70023831,
+      "league": "super-lig",
+      "aliases": [
+        "130284"
+      ],
+      "palette": {
+        "bgDark": "#140407",
+        "bg": "#1f080d",
+        "surfaceDark": "#2b0d14",
+        "surface": "#38121b",
+        "surfaceRaised": "#4a1925",
+        "surfaceLight": "#612231",
+        "surfaceHover": "#782b3d",
+        "primary": "#fdb912",
+        "secondary": "#dc2626",
+        "onPrimary": "#17070a"
+      },
+      "heroAsset": "assets/clubs/galatasaray-aslan.jpg"
+    },
+    {
+      "slug": "besiktas-kartal",
+      "name": "Beşiktaş Kara Kartal",
+      "category": "club",
+      "clubId": 1866,
+      "stadiumId": 70086181,
+      "league": "super-lig",
+      "aliases": [
+        "130265"
+      ],
+      "palette": {
+        "bgDark": "#060709",
+        "bg": "#0b0d12",
+        "surfaceDark": "#12151c",
+        "surface": "#191e26",
+        "surfaceRaised": "#232934",
+        "surfaceLight": "#2f3745",
+        "surfaceHover": "#3c4657",
+        "primary": "#f4f4f5",
+        "secondary": "#e11d48",
+        "onPrimary": "#0a0c10"
+      },
+      "heroAsset": "assets/clubs/besiktas-kartal.jpg"
+    },
+    {
+      "slug": "trabzonspor-firtina",
+      "name": "Trabzonspor",
+      "category": "club",
+      "clubId": 1879,
+      "stadiumId": 70086091,
+      "league": "super-lig",
+      "aliases": [
+        "130281"
+      ],
+      "palette": {
+        "bgDark": "#12050f",
+        "bg": "#1c0918",
+        "surfaceDark": "#280f23",
+        "surface": "#36152f",
+        "surfaceRaised": "#471d3e",
+        "surfaceLight": "#5c2750",
+        "surfaceHover": "#733264",
+        "primary": "#38bdf8",
+        "secondary": "#e11d48",
+        "onPrimary": "#0c1420"
+      },
+      "heroAsset": "assets/clubs/trabzonspor-firtina.jpg"
+    },
+    {
+      "slug": "kocaelispor",
+      "name": "Kocaelispor",
+      "category": "club",
+      "clubId": 1876,
+      "stadiumId": 70086096,
+      "league": "super-lig",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#040d07",
+        "bg": "#07170d",
+        "surfaceDark": "#0c2415",
+        "surface": "#12331f",
+        "surfaceRaised": "#19452a",
+        "surfaceLight": "#215c38",
+        "surfaceHover": "#2b7548",
+        "primary": "#22c55e",
+        "secondary": "#f8fafc",
+        "onPrimary": "#041208"
+      },
+      "heroAsset": "assets/clubs/kocaelispor.jpg"
+    },
+    {
+      "slug": "goztepe",
+      "name": "Göztepe",
+      "category": "club",
+      "clubId": 130338,
+      "stadiumId": 70096158,
+      "league": "super-lig",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#140506",
+        "bg": "#21090b",
+        "surfaceDark": "#2e0f12",
+        "surface": "#3d1519",
+        "surfaceRaised": "#521d22",
+        "surfaceLight": "#69262d",
+        "surfaceHover": "#803038",
+        "primary": "#facc15",
+        "secondary": "#ef4444",
+        "onPrimary": "#140506"
+      },
+      "heroAsset": "assets/clubs/goztepe.jpg"
+    },
+    {
+      "slug": "konyaspor",
+      "name": "Konyaspor",
+      "category": "club",
+      "clubId": 130344,
+      "stadiumId": 70046268,
+      "league": "super-lig",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#040e09",
+        "bg": "#071a11",
+        "surfaceDark": "#0d291b",
+        "surface": "#143b28",
+        "surfaceRaised": "#1c4f36",
+        "surfaceLight": "#256647",
+        "surfaceHover": "#308059",
+        "primary": "#34d399",
+        "secondary": "#f8fafc",
+        "onPrimary": "#04140c"
+      },
+      "heroAsset": "assets/clubs/konyaspor.jpg"
+    },
+    {
+      "slug": "samsunspor",
+      "name": "Samsunspor",
+      "category": "club",
+      "clubId": 1878,
+      "stadiumId": 70081853,
+      "league": "super-lig",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#140507",
+        "bg": "#1f090d",
+        "surfaceDark": "#2d0e14",
+        "surface": "#3d141c",
+        "surfaceRaised": "#521c26",
+        "surfaceLight": "#692532",
+        "surfaceHover": "#822f3f",
+        "primary": "#ef4444",
+        "secondary": "#f8fafc",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/samsunspor.jpg"
+    },
+    {
+      "slug": "gaziantep-fk",
+      "name": "Gaziantep FK",
+      "category": "club",
+      "clubId": 130341,
+      "stadiumId": 70081855,
+      "league": "super-lig",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#110506",
+        "bg": "#1a090b",
+        "surfaceDark": "#260e11",
+        "surface": "#341418",
+        "surfaceRaised": "#471c22",
+        "surfaceLight": "#5c252c",
+        "surfaceHover": "#732f38",
+        "primary": "#dc2626",
+        "secondary": "#facc15",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/gaziantep-fk.jpg"
+    },
+    {
+      "slug": "liverpool-anfield",
+      "name": "Liverpool",
+      "category": "club",
+      "clubId": 676,
+      "stadiumId": 676,
+      "league": "premier-league",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#140508",
+        "bg": "#1f080e",
+        "surfaceDark": "#2b0d16",
+        "surface": "#38121e",
+        "surfaceRaised": "#4a1929",
+        "surfaceLight": "#612237",
+        "surfaceHover": "#782b45",
+        "primary": "#f43f5e",
+        "secondary": "#00c2b2",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/liverpool-anfield.jpg"
+    },
+    {
+      "slug": "arsenal-emirates",
+      "name": "Arsenal",
+      "category": "club",
+      "clubId": 602,
+      "stadiumId": 5114336,
+      "league": "premier-league",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#120608",
+        "bg": "#1c0a0e",
+        "surfaceDark": "#291016",
+        "surface": "#36161e",
+        "surfaceRaised": "#471e28",
+        "surfaceLight": "#5e2835",
+        "surfaceHover": "#753343",
+        "primary": "#ef4444",
+        "secondary": "#e5c158",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/arsenal-emirates.jpg"
+    },
+    {
+      "slug": "mancity-etihad",
+      "name": "Manchester City",
+      "category": "club",
+      "clubId": 679,
+      "stadiumId": 5114325,
+      "league": "premier-league",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#040c17",
+        "bg": "#081629",
+        "surfaceDark": "#0e223d",
+        "surface": "#153054",
+        "surfaceRaised": "#1e4270",
+        "surfaceLight": "#29568f",
+        "surfaceHover": "#356cb0",
+        "primary": "#6cabdd",
+        "secondary": "#fbbf24",
+        "onPrimary": "#07111f"
+      },
+      "heroAsset": "assets/clubs/mancity-etihad.jpg"
+    },
+    {
+      "slug": "manutd-oldtrafford",
+      "name": "Manchester United",
+      "category": "club",
+      "clubId": 680,
+      "stadiumId": 680,
+      "league": "premier-league",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#140606",
+        "bg": "#1f0a0a",
+        "surfaceDark": "#2c1011",
+        "surface": "#3a1617",
+        "surfaceRaised": "#4d1e20",
+        "surfaceLight": "#63282a",
+        "surfaceHover": "#7a3235",
+        "primary": "#e11d48",
+        "secondary": "#fbe122",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/manutd-oldtrafford.jpg"
+    },
+    {
+      "slug": "chelsea-stamford",
+      "name": "Chelsea",
+      "category": "club",
+      "clubId": 630,
+      "stadiumId": 630,
+      "league": "premier-league",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#040a1a",
+        "bg": "#07122e",
+        "surfaceDark": "#0c1c45",
+        "surface": "#122961",
+        "surfaceRaised": "#1a3982",
+        "surfaceLight": "#244ca6",
+        "surfaceHover": "#3061cc",
+        "primary": "#3b82f6",
+        "secondary": "#f5b800",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/chelsea-stamford.jpg"
+    },
+    {
+      "slug": "tottenham-lilywhite",
+      "name": "Tottenham Hotspur",
+      "category": "club",
+      "clubId": 728,
+      "stadiumId": 28096287,
+      "league": "premier-league",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#050912",
+        "bg": "#0a1224",
+        "surfaceDark": "#111c36",
+        "surface": "#19284a",
+        "surfaceRaised": "#223663",
+        "surfaceLight": "#2e4880",
+        "surfaceHover": "#3b5ba1",
+        "primary": "#e2e8f0",
+        "secondary": "#38bdf8",
+        "onPrimary": "#090f1d"
+      },
+      "heroAsset": "assets/clubs/tottenham-lilywhite.jpg"
+    },
+    {
+      "slug": "newcastle-magpies",
+      "name": "Newcastle United",
+      "category": "club",
+      "clubId": 688,
+      "stadiumId": 688,
+      "league": "premier-league",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#06080c",
+        "bg": "#0c1017",
+        "surfaceDark": "#141a24",
+        "surface": "#1d2533",
+        "surfaceRaised": "#273245",
+        "surfaceLight": "#344259",
+        "surfaceHover": "#425370",
+        "primary": "#41b6e6",
+        "secondary": "#f8fafc",
+        "onPrimary": "#06080c"
+      },
+      "heroAsset": "assets/clubs/newcastle-magpies.jpg"
+    },
+    {
+      "slug": "astonvilla-claret",
+      "name": "Aston Villa",
+      "category": "club",
+      "clubId": 603,
+      "stadiumId": 603,
+      "league": "premier-league",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#120610",
+        "bg": "#1c0a19",
+        "surfaceDark": "#291025",
+        "surface": "#361631",
+        "surfaceRaised": "#471e40",
+        "surfaceLight": "#5c2853",
+        "surfaceHover": "#733368",
+        "primary": "#95bfe5",
+        "secondary": "#facc15",
+        "onPrimary": "#140912"
+      },
+      "heroAsset": "assets/clubs/astonvilla-claret.jpg"
+    },
+    {
+      "slug": "west-ham-united",
+      "name": "West Ham United",
+      "category": "club",
+      "clubId": 735,
+      "stadiumId": 29076584,
+      "league": "premier-league",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#12050a",
+        "bg": "#1f0912",
+        "surfaceDark": "#2e0f1c",
+        "surface": "#3d1626",
+        "surfaceRaised": "#521e33",
+        "surfaceLight": "#692842",
+        "surfaceHover": "#803352",
+        "primary": "#7dd3fc",
+        "secondary": "#f43f5e",
+        "onPrimary": "#0e1726"
+      },
+      "heroAsset": "assets/clubs/west-ham-united.jpg"
+    },
+    {
+      "slug": "everton-fc",
+      "name": "Everton",
+      "category": "club",
+      "clubId": 650,
+      "stadiumId": 2000002647,
+      "league": "premier-league",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#040a18",
+        "bg": "#07132c",
+        "surfaceDark": "#0c1e45",
+        "surface": "#132c61",
+        "surfaceRaised": "#1b3d82",
+        "surfaceLight": "#2550a8",
+        "surfaceHover": "#3165cf",
+        "primary": "#3b82f6",
+        "secondary": "#f8fafc",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/everton-fc.jpg"
+    },
+    {
+      "slug": "sunderland-afc",
+      "name": "Sunderland",
+      "category": "club",
+      "clubId": 722,
+      "stadiumId": 722,
+      "league": "premier-league",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#140506",
+        "bg": "#21090c",
+        "surfaceDark": "#2e0e13",
+        "surface": "#3e151b",
+        "surfaceRaised": "#521d25",
+        "surfaceLight": "#692630",
+        "surfaceHover": "#82313d",
+        "primary": "#ef4444",
+        "secondary": "#f8fafc",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/sunderland-afc.jpg"
+    },
+    {
+      "slug": "leeds-united",
+      "name": "Leeds United",
+      "category": "club",
+      "clubId": 671,
+      "stadiumId": 671,
+      "league": "premier-league",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#050a16",
+        "bg": "#0a1329",
+        "surfaceDark": "#101e40",
+        "surface": "#182b59",
+        "surfaceRaised": "#223c78",
+        "surfaceLight": "#2e4e99",
+        "surfaceHover": "#3c63bd",
+        "primary": "#facc15",
+        "secondary": "#f8fafc",
+        "onPrimary": "#071024"
+      },
+      "heroAsset": "assets/clubs/leeds-united.jpg"
+    },
+    {
+      "slug": "brighton-albion",
+      "name": "Brighton & Hove Albion",
+      "category": "club",
+      "clubId": 618,
+      "stadiumId": 126070,
+      "league": "premier-league",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#040b17",
+        "bg": "#07152b",
+        "surfaceDark": "#0d2242",
+        "surface": "#14315e",
+        "surfaceRaised": "#1d4380",
+        "surfaceLight": "#2758a6",
+        "surfaceHover": "#336ecc",
+        "primary": "#38bdf8",
+        "secondary": "#facc15",
+        "onPrimary": "#061224"
+      },
+      "heroAsset": "assets/clubs/brighton-albion.jpg"
+    },
+    {
+      "slug": "bvb-dortmund",
+      "name": "Borussia Dortmund",
+      "category": "club",
+      "clubId": 907,
+      "stadiumId": 1293,
+      "league": "bundesliga",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#090907",
+        "bg": "#12120d",
+        "surfaceDark": "#1b1b14",
+        "surface": "#26251b",
+        "surfaceRaised": "#343325",
+        "surfaceLight": "#454430",
+        "surfaceHover": "#57553d",
+        "primary": "#fde047",
+        "secondary": "#f8fafc",
+        "onPrimary": "#0d0d08"
+      },
+      "heroAsset": "assets/clubs/bvb-dortmund.jpg"
+    },
+    {
+      "slug": "bayern-munich",
+      "name": "FC Bayern München",
+      "category": "club",
+      "clubId": 915,
+      "stadiumId": 8700726,
+      "league": "bundesliga",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#140407",
+        "bg": "#21070d",
+        "surfaceDark": "#300c14",
+        "surface": "#40121c",
+        "surfaceRaised": "#541926",
+        "surfaceLight": "#6b2132",
+        "surfaceHover": "#852b3f",
+        "primary": "#ef4444",
+        "secondary": "#f8fafc",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/bayern-munich.jpg"
+    },
+    {
+      "slug": "vfb-stuttgart",
+      "name": "VfB Stuttgart",
+      "category": "club",
+      "clubId": 960,
+      "stadiumId": 1347,
+      "league": "bundesliga",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#100608",
+        "bg": "#1a0b0e",
+        "surfaceDark": "#261116",
+        "surface": "#34181f",
+        "surfaceRaised": "#45212a",
+        "surfaceLight": "#592c37",
+        "surfaceHover": "#703846",
+        "primary": "#f8fafc",
+        "secondary": "#ef4444",
+        "onPrimary": "#120709"
+      },
+      "heroAsset": "assets/clubs/vfb-stuttgart.jpg"
+    },
+    {
+      "slug": "eintracht-frankfurt",
+      "name": "Eintracht Frankfurt",
+      "category": "club",
+      "clubId": 912,
+      "stadiumId": 1299,
+      "league": "bundesliga",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#0c0607",
+        "bg": "#140a0c",
+        "surfaceDark": "#1f1013",
+        "surface": "#2b161b",
+        "surfaceRaised": "#3b1f25",
+        "surfaceLight": "#4f2931",
+        "surfaceHover": "#63353e",
+        "primary": "#e11d48",
+        "secondary": "#f8fafc",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/eintracht-frankfurt.jpg"
+    },
+    {
+      "slug": "hamburger-sv",
+      "name": "Hamburger SV",
+      "category": "club",
+      "clubId": 947,
+      "stadiumId": 1315,
+      "league": "bundesliga",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#040a16",
+        "bg": "#08142b",
+        "surfaceDark": "#0e2042",
+        "surface": "#152e5c",
+        "surfaceRaised": "#1e407d",
+        "surfaceLight": "#2954a3",
+        "surfaceHover": "#356ac7",
+        "primary": "#38bdf8",
+        "secondary": "#f8fafc",
+        "onPrimary": "#061224"
+      },
+      "heroAsset": "assets/clubs/hamburger-sv.jpg"
+    },
+    {
+      "slug": "ac-milan",
+      "name": "AC Milan",
+      "category": "club",
+      "clubId": 1099,
+      "stadiumId": 156312,
+      "league": "serie-a",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#0d0406",
+        "bg": "#17070a",
+        "surfaceDark": "#240c10",
+        "surface": "#331218",
+        "surfaceRaised": "#451921",
+        "surfaceLight": "#5c222d",
+        "surfaceHover": "#732c39",
+        "primary": "#ef4444",
+        "secondary": "#f8fafc",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/ac-milan.jpg"
+    },
+    {
+      "slug": "inter-milan",
+      "name": "Inter Milan",
+      "category": "club",
+      "clubId": 1135,
+      "stadiumId": 1205,
+      "league": "serie-a",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#040814",
+        "bg": "#071026",
+        "surfaceDark": "#0c193b",
+        "surface": "#122554",
+        "surfaceRaised": "#1a3475",
+        "surfaceLight": "#244699",
+        "surfaceHover": "#305abf",
+        "primary": "#3b82f6",
+        "secondary": "#eab308",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/inter-milan.jpg"
+    },
+    {
+      "slug": "as-roma",
+      "name": "AS Roma",
+      "category": "club",
+      "clubId": 1100,
+      "stadiumId": 1211,
+      "league": "serie-a",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#140507",
+        "bg": "#21080c",
+        "surfaceDark": "#2f0e14",
+        "surface": "#40141c",
+        "surfaceRaised": "#541c26",
+        "surfaceLight": "#6b2532",
+        "surfaceHover": "#822f3e",
+        "primary": "#f59e0b",
+        "secondary": "#ef4444",
+        "onPrimary": "#170609"
+      },
+      "heroAsset": "assets/clubs/as-roma.jpg"
+    },
+    {
+      "slug": "ssc-napoli",
+      "name": "Napoli",
+      "category": "club",
+      "clubId": 1150,
+      "stadiumId": 1229,
+      "league": "serie-a",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#040c17",
+        "bg": "#08172b",
+        "surfaceDark": "#0e2545",
+        "surface": "#153663",
+        "surfaceRaised": "#1e4a85",
+        "surfaceLight": "#2960ab",
+        "surfaceHover": "#3578d1",
+        "primary": "#38bdf8",
+        "secondary": "#f8fafc",
+        "onPrimary": "#061426"
+      },
+      "heroAsset": "assets/clubs/ssc-napoli.jpg"
+    },
+    {
+      "slug": "juventus-fc",
+      "name": "Juventus",
+      "category": "club",
+      "clubId": 1139,
+      "stadiumId": 1209,
+      "league": "serie-a",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#06070a",
+        "bg": "#0d0f14",
+        "surfaceDark": "#151821",
+        "surface": "#1e222e",
+        "surfaceRaised": "#292f40",
+        "surfaceLight": "#363e54",
+        "surfaceHover": "#454f6b",
+        "primary": "#f8fafc",
+        "secondary": "#eab308",
+        "onPrimary": "#0a0c12"
+      },
+      "heroAsset": "assets/clubs/juventus-fc.jpg"
+    },
+    {
+      "slug": "real-madrid",
+      "name": "Real Madrid",
+      "category": "club",
+      "clubId": 1736,
+      "stadiumId": 1056,
+      "league": "la-liga",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#060814",
+        "bg": "#0b1024",
+        "surfaceDark": "#121a38",
+        "surface": "#1a254d",
+        "surfaceRaised": "#243366",
+        "surfaceLight": "#304385",
+        "surfaceHover": "#3d55a6",
+        "primary": "#f8fafc",
+        "secondary": "#eab308",
+        "onPrimary": "#0a0f24"
+      },
+      "heroAsset": "assets/clubs/real-madrid.jpg"
+    },
+    {
+      "slug": "atletico-madrid",
+      "name": "Atlético Madrid",
+      "category": "club",
+      "clubId": 1687,
+      "stadiumId": 67089815,
+      "league": "la-liga",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#10060c",
+        "bg": "#1a0b16",
+        "surfaceDark": "#261122",
+        "surface": "#341830",
+        "surfaceRaised": "#452140",
+        "surfaceLight": "#592c54",
+        "surfaceHover": "#703869",
+        "primary": "#ef4444",
+        "secondary": "#60a5fa",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/atletico-madrid.jpg"
+    },
+    {
+      "slug": "real-betis",
+      "name": "Real Betis",
+      "category": "club",
+      "clubId": 1733,
+      "stadiumId": 7452614,
+      "league": "la-liga",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#041009",
+        "bg": "#071c10",
+        "surfaceDark": "#0c2b19",
+        "surface": "#133e25",
+        "surfaceRaised": "#1b5433",
+        "surfaceLight": "#246e43",
+        "surfaceHover": "#2f8a55",
+        "primary": "#22c55e",
+        "secondary": "#facc15",
+        "onPrimary": "#04120a"
+      },
+      "heroAsset": "assets/clubs/real-betis.jpg"
+    },
+    {
+      "slug": "athletic-bilbao",
+      "name": "Athletic Club",
+      "category": "club",
+      "clubId": 1664,
+      "stadiumId": 67089814,
+      "league": "la-liga",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#140507",
+        "bg": "#1f080c",
+        "surfaceDark": "#2e0d14",
+        "surface": "#3d131d",
+        "surfaceRaised": "#521a27",
+        "surfaceLight": "#692333",
+        "surfaceHover": "#802d40",
+        "primary": "#dc2626",
+        "secondary": "#f8fafc",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/athletic-bilbao.jpg"
+    },
+    {
+      "slug": "fc-barcelona",
+      "name": "FC Barcelona",
+      "category": "club",
+      "clubId": 1708,
+      "stadiumId": 1040,
+      "league": "la-liga",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#0c0514",
+        "bg": "#160a24",
+        "surfaceDark": "#211036",
+        "surface": "#2e164a",
+        "surfaceRaised": "#3e1f63",
+        "surfaceLight": "#522a80",
+        "surfaceHover": "#67369e",
+        "primary": "#f59e0b",
+        "secondary": "#e11d48",
+        "onPrimary": "#12061c"
+      },
+      "heroAsset": "assets/clubs/fc-barcelona.jpg"
+    },
+    {
+      "slug": "flamengo",
+      "name": "Flamengo",
+      "category": "club",
+      "clubId": 322,
+      "stadiumId": 102987,
+      "league": "brasileirao",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#120405",
+        "bg": "#1c0709",
+        "surfaceDark": "#290c10",
+        "surface": "#381217",
+        "surfaceRaised": "#4c1920",
+        "surfaceLight": "#63222b",
+        "surfaceHover": "#7a2c37",
+        "primary": "#ef4444",
+        "secondary": "#f8fafc",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/flamengo.jpg"
+    },
+    {
+      "slug": "cruzeiro",
+      "name": "Cruzeiro",
+      "category": "club",
+      "clubId": 321,
+      "stadiumId": 102531,
+      "league": "brasileirao",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#040a18",
+        "bg": "#08142e",
+        "surfaceDark": "#0e2047",
+        "surface": "#152f66",
+        "surfaceRaised": "#1e418a",
+        "surfaceLight": "#2855b3",
+        "surfaceHover": "#356bd9",
+        "primary": "#3b82f6",
+        "secondary": "#f8fafc",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/cruzeiro.jpg"
+    },
+    {
+      "slug": "corinthians",
+      "name": "Corinthians",
+      "category": "club",
+      "clubId": 319,
+      "stadiumId": 19141329,
+      "league": "brasileirao",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#060709",
+        "bg": "#0c0e12",
+        "surfaceDark": "#14171f",
+        "surface": "#1d212b",
+        "surfaceRaised": "#282e3b",
+        "surfaceLight": "#353d4f",
+        "surfaceHover": "#444e66",
+        "primary": "#f8fafc",
+        "secondary": "#ef4444",
+        "onPrimary": "#090b0f"
+      },
+      "heroAsset": "assets/clubs/corinthians.jpg"
+    },
+    {
+      "slug": "ec-bahia",
+      "name": "Bahia",
+      "category": "club",
+      "clubId": 315,
+      "stadiumId": 19047509,
+      "league": "brasileirao",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#050a16",
+        "bg": "#0a132b",
+        "surfaceDark": "#111f42",
+        "surface": "#182d5e",
+        "surfaceRaised": "#223e80",
+        "surfaceLight": "#2d52a6",
+        "surfaceHover": "#3a68cc",
+        "primary": "#38bdf8",
+        "secondary": "#ef4444",
+        "onPrimary": "#071124"
+      },
+      "heroAsset": "assets/clubs/ec-bahia.jpg"
+    },
+    {
+      "slug": "sc-internacional",
+      "name": "Sport Club Internacional",
+      "category": "club",
+      "clubId": 326,
+      "stadiumId": 102537,
+      "league": "brasileirao",
+      "aliases": [
+        "internacional",
+        "inter-porto-alegre"
+      ],
+      "palette": {
+        "bgDark": "#140406",
+        "bg": "#21070b",
+        "surfaceDark": "#300c12",
+        "surface": "#401119",
+        "surfaceRaised": "#541722",
+        "surfaceLight": "#6d1f2d",
+        "surfaceHover": "#872739",
+        "primary": "#ef4444",
+        "secondary": "#ffffff",
+        "onPrimary": "#140406"
+      },
+      "heroAsset": "assets/clubs/sc-internacional.jpg"
+    },
+    {
+      "slug": "palmeiras",
+      "name": "Palmeiras",
+      "category": "club",
+      "clubId": 329,
+      "stadiumId": 19065975,
+      "league": "brasileirao",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#041009",
+        "bg": "#071c10",
+        "surfaceDark": "#0d2c1a",
+        "surface": "#144026",
+        "surfaceRaised": "#1c5735",
+        "surfaceLight": "#257045",
+        "surfaceHover": "#308c57",
+        "primary": "#22c55e",
+        "secondary": "#f8fafc",
+        "onPrimary": "#04120a"
+      },
+      "heroAsset": "assets/clubs/palmeiras.jpg"
+    },
+    {
+      "slug": "fc-porto",
+      "name": "FC Porto",
+      "category": "club",
+      "clubId": 1478,
+      "stadiumId": 745265,
+      "league": "primeira-liga",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#03081a",
+        "bg": "#061030",
+        "surfaceDark": "#0a1a4a",
+        "surface": "#102660",
+        "surfaceRaised": "#16337a",
+        "surfaceLight": "#1d4296",
+        "surfaceHover": "#2653b3",
+        "primary": "#3b82f6",
+        "secondary": "#ffffff",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/fc-porto.jpg"
+    },
+    {
+      "slug": "sl-benfica",
+      "name": "SL Benfica",
+      "category": "club",
+      "clubId": 1487,
+      "stadiumId": 741564,
+      "league": "primeira-liga",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#140305",
+        "bg": "#1e0608",
+        "surfaceDark": "#2a0a0d",
+        "surface": "#3a0f13",
+        "surfaceRaised": "#4d141a",
+        "surfaceLight": "#631a22",
+        "surfaceHover": "#7c222b",
+        "primary": "#ef4444",
+        "secondary": "#ffd700",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/sl-benfica.jpg"
+    },
+    {
+      "slug": "sporting-cp",
+      "name": "Sporting CP",
+      "category": "club",
+      "clubId": 1489,
+      "stadiumId": 741565,
+      "league": "primeira-liga",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#03130d",
+        "bg": "#061d14",
+        "surfaceDark": "#0a2a1d",
+        "surface": "#0f3827",
+        "surfaceRaised": "#154832",
+        "surfaceLight": "#1b5a40",
+        "surfaceHover": "#227050",
+        "primary": "#22c55e",
+        "secondary": "#ffffff",
+        "onPrimary": "#052e16"
+      },
+      "heroAsset": "assets/clubs/sporting-cp.jpg"
+    },
+    {
+      "slug": "sc-braga",
+      "name": "SC Braga",
+      "category": "club",
+      "clubId": 1488,
+      "stadiumId": 741568,
+      "league": "primeira-liga",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#140205",
+        "bg": "#1d0408",
+        "surfaceDark": "#2a060c",
+        "surface": "#3a0a12",
+        "surfaceRaised": "#4c0e18",
+        "surfaceLight": "#61141f",
+        "surfaceHover": "#791b28",
+        "primary": "#dc2626",
+        "secondary": "#ffffff",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/sc-braga.jpg"
+    },
+    {
+      "slug": "vitoria-sc",
+      "name": "Vitória SC",
+      "category": "club",
+      "clubId": 1494,
+      "stadiumId": 1458,
+      "league": "primeira-liga",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#0a0a0c",
+        "bg": "#121214",
+        "surfaceDark": "#1c1c20",
+        "surface": "#26262c",
+        "surfaceRaised": "#32323a",
+        "surfaceLight": "#40404a",
+        "surfaceHover": "#50505c",
+        "primary": "#e5e7eb",
+        "secondary": "#c8102e",
+        "onPrimary": "#111114"
+      },
+      "heroAsset": "assets/clubs/vitoria-sc.jpg"
+    },
+    {
+      "slug": "ankara-keciorengucu",
+      "name": "Ankara Keçiörengücü",
+      "category": "club",
+      "clubId": 454840,
+      "stadiumId": 130401,
+      "league": "trendyol-1-lig",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#0e061a",
+        "bg": "#160a29",
+        "surfaceDark": "#21103b",
+        "surface": "#2d1650",
+        "surfaceRaised": "#3b1f69",
+        "surfaceLight": "#4d2987",
+        "surfaceHover": "#6035a6",
+        "primary": "#c084fc",
+        "secondary": "#f8fafc",
+        "onPrimary": "#120622"
+      },
+      "heroAsset": "assets/clubs/ankara-keciorengucu.jpg"
+    },
+    {
+      "slug": "antalyaspor",
+      "name": "Antalyaspor",
+      "category": "club",
+      "clubId": 1865,
+      "stadiumId": 70081852,
+      "league": "trendyol-1-lig",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#140407",
+        "bg": "#21080c",
+        "surfaceDark": "#2e0d13",
+        "surface": "#3d131b",
+        "surfaceRaised": "#521a25",
+        "surfaceLight": "#6b2230",
+        "surfaceHover": "#852b3c",
+        "primary": "#ef4444",
+        "secondary": "#f8fafc",
+        "onPrimary": "#140407"
+      },
+      "heroAsset": "assets/clubs/antalyaspor.jpg"
+    },
+    {
+      "slug": "bandirmaspor",
+      "name": "Bandırmaspor",
+      "category": "club",
+      "clubId": 130304,
+      "stadiumId": 453171,
+      "league": "trendyol-1-lig",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#14050b",
+        "bg": "#210912",
+        "surfaceDark": "#2f0e1b",
+        "surface": "#401425",
+        "surfaceRaised": "#541b31",
+        "surfaceLight": "#6b233f",
+        "surfaceHover": "#852c4e",
+        "primary": "#fb7185",
+        "secondary": "#f8fafc",
+        "onPrimary": "#17050c"
+      },
+      "heroAsset": "assets/clubs/bandirmaspor.jpg"
+    },
+    {
+      "slug": "batman-petrolspor",
+      "name": "Batman Petrolspor",
+      "category": "club",
+      "clubId": 130375,
+      "stadiumId": 70099989,
+      "league": "trendyol-1-lig",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#130507",
+        "bg": "#1f090c",
+        "surfaceDark": "#2c0e13",
+        "surface": "#3b141a",
+        "surfaceRaised": "#4f1b23",
+        "surfaceLight": "#66232e",
+        "surfaceHover": "#7f2c39",
+        "primary": "#ef4444",
+        "secondary": "#f8fafc",
+        "onPrimary": "#130507"
+      },
+      "heroAsset": "assets/clubs/batman-petrolspor.jpg"
+    },
+    {
+      "slug": "bodrum-fk",
+      "name": "Bodrum FK",
+      "category": "club",
+      "clubId": 70016859,
+      "stadiumId": 70087383,
+      "league": "trendyol-1-lig",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#041008",
+        "bg": "#071a0e",
+        "surfaceDark": "#0c2616",
+        "surface": "#12361f",
+        "surfaceRaised": "#19472a",
+        "surfaceLight": "#215e38",
+        "surfaceHover": "#2b7847",
+        "primary": "#22c55e",
+        "secondary": "#f8fafc",
+        "onPrimary": "#041008"
+      },
+      "heroAsset": "assets/clubs/bodrum-fk.jpg"
+    },
+    {
+      "slug": "boluspor",
+      "name": "Boluspor",
+      "category": "club",
+      "clubId": 130354,
+      "stadiumId": 130400,
+      "league": "trendyol-1-lig",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#140507",
+        "bg": "#20080c",
+        "surfaceDark": "#2d0d13",
+        "surface": "#3c131a",
+        "surfaceRaised": "#501a23",
+        "surfaceLight": "#67222e",
+        "surfaceHover": "#802b39",
+        "primary": "#ef4444",
+        "secondary": "#f8fafc",
+        "onPrimary": "#140507"
+      },
+      "heroAsset": "assets/clubs/boluspor.jpg"
+    },
+    {
+      "slug": "bursaspor",
+      "name": "Bursaspor",
+      "category": "club",
+      "clubId": 1867,
+      "stadiumId": 70061165,
+      "league": "trendyol-1-lig",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#041109",
+        "bg": "#071c0f",
+        "surfaceDark": "#0c2917",
+        "surface": "#123820",
+        "surfaceRaised": "#194b2b",
+        "surfaceLight": "#216339",
+        "surfaceHover": "#2b7d48",
+        "primary": "#22c55e",
+        "secondary": "#ffffff",
+        "onPrimary": "#041109"
+      },
+      "heroAsset": "assets/clubs/bursaspor.jpg"
+    },
+    {
+      "slug": "esenler-erokspor",
+      "name": "Esenler Erokspor",
+      "category": "club",
+      "clubId": 70095984,
+      "stadiumId": 70087057,
+      "league": "trendyol-1-lig",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#061108",
+        "bg": "#0a1c0d",
+        "surfaceDark": "#102914",
+        "surface": "#17381d",
+        "surfaceRaised": "#204a27",
+        "surfaceLight": "#2a6133",
+        "surfaceHover": "#357a40",
+        "primary": "#facc15",
+        "secondary": "#22c55e",
+        "onPrimary": "#071208"
+      },
+      "heroAsset": "assets/clubs/esenler-erokspor.jpg"
+    },
+    {
+      "slug": "fatih-karagumruk",
+      "name": "Fatih Karagümrük",
+      "category": "club",
+      "clubId": 458631,
+      "stadiumId": 450553,
+      "league": "trendyol-1-lig",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#0c0507",
+        "bg": "#15080b",
+        "surfaceDark": "#210d11",
+        "surface": "#2e1218",
+        "surfaceRaised": "#3f1921",
+        "surfaceLight": "#54212c",
+        "surfaceHover": "#6b2a38",
+        "primary": "#ef4444",
+        "secondary": "#f4f4f5",
+        "onPrimary": "#0c0507"
+      },
+      "heroAsset": "assets/clubs/fatih-karagumruk.jpg"
+    },
+    {
+      "slug": "igdir-fk",
+      "name": "Iğdır FK",
+      "category": "club",
+      "clubId": 70108557,
+      "stadiumId": 462445,
+      "league": "trendyol-1-lig",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#04100a",
+        "bg": "#071b11",
+        "surfaceDark": "#0c281a",
+        "surface": "#113724",
+        "surfaceRaised": "#184a31",
+        "surfaceLight": "#206140",
+        "surfaceHover": "#297a51",
+        "primary": "#10b981",
+        "secondary": "#f8fafc",
+        "onPrimary": "#04100a"
+      },
+      "heroAsset": "assets/clubs/igdir-fk.jpg"
+    },
+    {
+      "slug": "istanbulspor",
+      "name": "İstanbulspor",
+      "category": "club",
+      "clubId": 1874,
+      "stadiumId": 70087408,
+      "league": "trendyol-1-lig",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#0a0905",
+        "bg": "#131108",
+        "surfaceDark": "#1e1a0c",
+        "surface": "#2b2511",
+        "surfaceRaised": "#3b3217",
+        "surfaceLight": "#4f431f",
+        "surfaceHover": "#665628",
+        "primary": "#facc15",
+        "secondary": "#f8fafc",
+        "onPrimary": "#0c0a04"
+      },
+      "heroAsset": "assets/clubs/istanbulspor.jpg"
+    },
+    {
+      "slug": "kayserispor",
+      "name": "Kayserispor",
+      "category": "club",
+      "clubId": 1875,
+      "stadiumId": 70014610,
+      "league": "trendyol-1-lig",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#140605",
+        "bg": "#210a08",
+        "surfaceDark": "#2f100d",
+        "surface": "#401612",
+        "surfaceRaised": "#541d18",
+        "surfaceLight": "#6b261f",
+        "surfaceHover": "#853027",
+        "primary": "#facc15",
+        "secondary": "#ef4444",
+        "onPrimary": "#140605"
+      },
+      "heroAsset": "assets/clubs/kayserispor.jpg"
+    },
+    {
+      "slug": "manisa-fk",
+      "name": "Manisa FK",
+      "category": "club",
+      "clubId": 70042969,
+      "stadiumId": 462452,
+      "league": "trendyol-1-lig",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#07080b",
+        "bg": "#0d0f14",
+        "surfaceDark": "#141820",
+        "surface": "#1c222d",
+        "surfaceRaised": "#262e3d",
+        "surfaceLight": "#323c4f",
+        "surfaceHover": "#404d63",
+        "primary": "#f8fafc",
+        "secondary": "#94a3b8",
+        "onPrimary": "#090b0f"
+      },
+      "heroAsset": "assets/clubs/manisa-fk.jpg"
+    },
+    {
+      "slug": "mardin-1969-spor",
+      "name": "Mardin 1969 Spor",
+      "category": "club",
+      "clubId": 70108691,
+      "stadiumId": 70064114,
+      "league": "trendyol-1-lig",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#0d0614",
+        "bg": "#160a22",
+        "surfaceDark": "#221033",
+        "surface": "#301645",
+        "surfaceRaised": "#411e5c",
+        "surfaceLight": "#542775",
+        "surfaceHover": "#693191",
+        "primary": "#ef4444",
+        "secondary": "#38bdf8",
+        "onPrimary": "#0f0717"
+      },
+      "heroAsset": "assets/clubs/mardin-1969-spor.jpg"
+    },
+    {
+      "slug": "muglaspor",
+      "name": "Muğlaspor",
+      "category": "club",
+      "clubId": 456063,
+      "stadiumId": 465793,
+      "league": "trendyol-1-lig",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#041008",
+        "bg": "#071b0e",
+        "surfaceDark": "#0c2815",
+        "surface": "#12371e",
+        "surfaceRaised": "#194a28",
+        "surfaceLight": "#216135",
+        "surfaceHover": "#2b7a43",
+        "primary": "#22c55e",
+        "secondary": "#ffffff",
+        "onPrimary": "#041008"
+      },
+      "heroAsset": "assets/clubs/muglaspor.jpg"
+    },
+    {
+      "slug": "pendikspor",
+      "name": "Pendikspor",
+      "category": "club",
+      "clubId": 130362,
+      "stadiumId": 130407,
+      "league": "trendyol-1-lig",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#140508",
+        "bg": "#21090d",
+        "surfaceDark": "#2f0e14",
+        "surface": "#3f141c",
+        "surfaceRaised": "#541b26",
+        "surfaceLight": "#6b2331",
+        "surfaceHover": "#852c3d",
+        "primary": "#ef4444",
+        "secondary": "#ffffff",
+        "onPrimary": "#140508"
+      },
+      "heroAsset": "assets/clubs/pendikspor.jpg"
+    },
+    {
+      "slug": "sariyer",
+      "name": "Sarıyer",
+      "category": "club",
+      "clubId": 1301254,
+      "stadiumId": 1301255,
+      "league": "trendyol-1-lig",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#040a18",
+        "bg": "#081229",
+        "surfaceDark": "#0d1c3d",
+        "surface": "#132754",
+        "surfaceRaised": "#1b3570",
+        "surfaceLight": "#24468f",
+        "surfaceHover": "#2e58b0",
+        "primary": "#f8fafc",
+        "secondary": "#38bdf8",
+        "onPrimary": "#061024"
+      },
+      "heroAsset": "assets/clubs/sariyer.jpg"
+    },
+    {
+      "slug": "sivasspor",
+      "name": "Sivasspor",
+      "category": "club",
+      "clubId": 130382,
+      "stadiumId": 70080939,
+      "league": "trendyol-1-lig",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#140407",
+        "bg": "#21080c",
+        "surfaceDark": "#2f0d13",
+        "surface": "#40131b",
+        "surfaceRaised": "#541a24",
+        "surfaceLight": "#6c222f",
+        "surfaceHover": "#862b3b",
+        "primary": "#ef4444",
+        "secondary": "#ffffff",
+        "onPrimary": "#140407"
+      },
+      "heroAsset": "assets/clubs/sivasspor.jpg"
+    },
+    {
+      "slug": "umraniyespor",
+      "name": "Ümraniyespor",
+      "category": "club",
+      "clubId": 453567,
+      "stadiumId": 70042938,
+      "league": "trendyol-1-lig",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#140507",
+        "bg": "#20080c",
+        "surfaceDark": "#2e0d13",
+        "surface": "#3e131b",
+        "surfaceRaised": "#521a24",
+        "surfaceLight": "#69222f",
+        "surfaceHover": "#822b3b",
+        "primary": "#ef4444",
+        "secondary": "#f8fafc",
+        "onPrimary": "#140507"
+      },
+      "heroAsset": "assets/clubs/umraniyespor.jpg"
+    },
+    {
+      "slug": "vanspor-fk",
+      "name": "Vanspor FK",
+      "category": "club",
+      "clubId": 1881,
+      "stadiumId": 1301250,
+      "league": "trendyol-1-lig",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#0b0506",
+        "bg": "#14080a",
+        "surfaceDark": "#200c10",
+        "surface": "#2d1217",
+        "surfaceRaised": "#3e1920",
+        "surfaceLight": "#52212b",
+        "surfaceHover": "#682a37",
+        "primary": "#ef4444",
+        "secondary": "#f4f4f5",
+        "onPrimary": "#0b0506"
+      },
+      "heroAsset": "assets/clubs/vanspor-fk.jpg"
+    },
+    {
+      "slug": "millwall",
+      "name": "Millwall",
+      "category": "club",
+      "clubId": 686,
+      "stadiumId": 686,
+      "league": "championship",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#040917",
+        "bg": "#071126",
+        "surfaceDark": "#0c1a38",
+        "surface": "#12254f",
+        "surfaceRaised": "#19336b",
+        "surfaceLight": "#22438a",
+        "surfaceHover": "#2c55ab",
+        "primary": "#60a5fa",
+        "secondary": "#ffffff",
+        "onPrimary": "#050d21"
+      },
+      "heroAsset": "assets/clubs/millwall.jpg"
+    },
+    {
+      "slug": "norwich-city",
+      "name": "Norwich City",
+      "category": "club",
+      "clubId": 691,
+      "stadiumId": 691,
+      "league": "championship",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#051109",
+        "bg": "#091c0f",
+        "surfaceDark": "#0e2a17",
+        "surface": "#153a20",
+        "surfaceRaised": "#1d4d2b",
+        "surfaceLight": "#266338",
+        "surfaceHover": "#317c46",
+        "primary": "#facc15",
+        "secondary": "#22c55e",
+        "onPrimary": "#06140a"
+      },
+      "heroAsset": "assets/clubs/norwich-city.jpg"
+    },
+    {
+      "slug": "portsmouth",
+      "name": "Portsmouth",
+      "category": "club",
+      "clubId": 699,
+      "stadiumId": 699,
+      "league": "championship",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#040a1a",
+        "bg": "#07122b",
+        "surfaceDark": "#0c1c40",
+        "surface": "#122859",
+        "surfaceRaised": "#193678",
+        "surfaceLight": "#224799",
+        "surfaceHover": "#2c59bd",
+        "primary": "#3b82f6",
+        "secondary": "#facc15",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/portsmouth.jpg"
+    },
+    {
+      "slug": "preston-north-end",
+      "name": "Preston North End",
+      "category": "club",
+      "clubId": 700,
+      "stadiumId": 700,
+      "league": "championship",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#050914",
+        "bg": "#091124",
+        "surfaceDark": "#0f1b36",
+        "surface": "#16264a",
+        "surfaceRaised": "#1f3463",
+        "surfaceLight": "#294480",
+        "surfaceHover": "#34569e",
+        "primary": "#f8fafc",
+        "secondary": "#60a5fa",
+        "onPrimary": "#070f21"
+      },
+      "heroAsset": "assets/clubs/preston-north-end.jpg"
+    },
+    {
+      "slug": "qpr",
+      "name": "QPR",
+      "category": "club",
+      "clubId": 701,
+      "stadiumId": 701,
+      "league": "championship",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#040b1a",
+        "bg": "#07142b",
+        "surfaceDark": "#0c1f42",
+        "surface": "#122c5c",
+        "surfaceRaised": "#193b7a",
+        "surfaceLight": "#224d9c",
+        "surfaceHover": "#2c60bf",
+        "primary": "#38bdf8",
+        "secondary": "#ffffff",
+        "onPrimary": "#051024"
+      },
+      "heroAsset": "assets/clubs/qpr.jpg"
+    },
+    {
+      "slug": "sheffield-united",
+      "name": "Sheffield United",
+      "category": "club",
+      "clubId": 708,
+      "stadiumId": 708,
+      "league": "championship",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#130407",
+        "bg": "#1f080c",
+        "surfaceDark": "#2d0d13",
+        "surface": "#3d121a",
+        "surfaceRaised": "#521924",
+        "surfaceLight": "#69212f",
+        "surfaceHover": "#82293b",
+        "primary": "#ef4444",
+        "secondary": "#f8fafc",
+        "onPrimary": "#130407"
+      },
+      "heroAsset": "assets/clubs/sheffield-united.jpg"
+    },
+    {
+      "slug": "southampton",
+      "name": "Southampton",
+      "category": "club",
+      "clubId": 713,
+      "stadiumId": 5102453,
+      "league": "championship",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#140407",
+        "bg": "#21080d",
+        "surfaceDark": "#2f0d14",
+        "surface": "#3f131c",
+        "surfaceRaised": "#541a26",
+        "surfaceLight": "#6b2231",
+        "surfaceHover": "#852b3d",
+        "primary": "#ef4444",
+        "secondary": "#ffffff",
+        "onPrimary": "#140407"
+      },
+      "heroAsset": "assets/clubs/southampton.jpg"
+    },
+    {
+      "slug": "stoke-city",
+      "name": "Stoke City",
+      "category": "club",
+      "clubId": 721,
+      "stadiumId": 100076,
+      "league": "championship",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#140508",
+        "bg": "#20090d",
+        "surfaceDark": "#2e0e14",
+        "surface": "#3e141c",
+        "surfaceRaised": "#521b26",
+        "surfaceLight": "#6a2331",
+        "surfaceHover": "#832c3d",
+        "primary": "#ef4444",
+        "secondary": "#f8fafc",
+        "onPrimary": "#140508"
+      },
+      "heroAsset": "assets/clubs/stoke-city.jpg"
+    },
+    {
+      "slug": "swansea-city",
+      "name": "Swansea City",
+      "category": "club",
+      "clubId": 724,
+      "stadiumId": 4000723,
+      "league": "championship",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#07090d",
+        "bg": "#0c1017",
+        "surfaceDark": "#131923",
+        "surface": "#1b2330",
+        "surfaceRaised": "#242f40",
+        "surfaceLight": "#303e54",
+        "surfaceHover": "#3d4e69",
+        "primary": "#f8fafc",
+        "secondary": "#d4af37",
+        "onPrimary": "#090c12"
+      },
+      "heroAsset": "assets/clubs/swansea-city.jpg"
+    },
+    {
+      "slug": "watford",
+      "name": "Watford",
+      "category": "club",
+      "clubId": 732,
+      "stadiumId": 732,
+      "league": "championship",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#0e0606",
+        "bg": "#180a0a",
+        "surfaceDark": "#240f0f",
+        "surface": "#331515",
+        "surfaceRaised": "#451d1c",
+        "surfaceLight": "#592624",
+        "surfaceHover": "#70302d",
+        "primary": "#facc15",
+        "secondary": "#ef4444",
+        "onPrimary": "#120707"
+      },
+      "heroAsset": "assets/clubs/watford.jpg"
+    },
+    {
+      "slug": "west-bromwich",
+      "name": "West Bromwich Albion",
+      "category": "club",
+      "clubId": 734,
+      "stadiumId": 734,
+      "league": "championship",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#040814",
+        "bg": "#081024",
+        "surfaceDark": "#0d1936",
+        "surface": "#13244a",
+        "surfaceRaised": "#1b3163",
+        "surfaceLight": "#24417f",
+        "surfaceHover": "#2e529e",
+        "primary": "#f8fafc",
+        "secondary": "#60a5fa",
+        "onPrimary": "#060e21"
+      },
+      "heroAsset": "assets/clubs/west-bromwich.jpg"
+    },
+    {
+      "slug": "wolves",
+      "name": "Wolves",
+      "category": "club",
+      "clubId": 740,
+      "stadiumId": 740,
+      "league": "championship",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#0d0904",
+        "bg": "#171006",
+        "surfaceDark": "#24190a",
+        "surface": "#33230e",
+        "surfaceRaised": "#452f13",
+        "surfaceLight": "#593d19",
+        "surfaceHover": "#704d20",
+        "primary": "#fdb913",
+        "secondary": "#f8fafc",
+        "onPrimary": "#120c04"
+      },
+      "heroAsset": "assets/clubs/wolves.jpg"
+    },
+    {
+      "slug": "wrexham",
+      "name": "Wrexham",
+      "category": "club",
+      "clubId": 741,
+      "stadiumId": 741,
+      "league": "championship",
+      "aliases": [],
+      "palette": {
+        "bgDark": "#130406",
+        "bg": "#20080b",
+        "surfaceDark": "#2e0d12",
+        "surface": "#3e1219",
+        "surfaceRaised": "#521922",
+        "surfaceLight": "#6a212c",
+        "surfaceHover": "#832937",
+        "primary": "#ef4444",
+        "secondary": "#22c55e",
+        "onPrimary": "#130406"
+      },
+      "heroAsset": "assets/clubs/wrexham.jpg"
+    },
+    {
+      "slug": "paris-saint-germain",
+      "name": "Paris Saint-Germain",
+      "category": "club",
+      "clubId": 868,
+      "stadiumId": 977,
+      "league": "ligue-1",
+      "aliases": [
+        "psg",
+        "paris-sg"
+      ],
+      "palette": {
+        "bgDark": "#030816",
+        "bg": "#071028",
+        "surfaceDark": "#0c1b3f",
+        "surface": "#122759",
+        "surfaceRaised": "#193575",
+        "surfaceLight": "#214694",
+        "surfaceHover": "#2b58b5",
+        "primary": "#e11d48",
+        "secondary": "#3b82f6",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/paris-saint-germain.jpg"
+    },
+    {
+      "slug": "olympique-marseille",
+      "name": "Olympique de Marseille",
+      "category": "club",
+      "clubId": 866,
+      "stadiumId": 975,
+      "league": "ligue-1",
+      "aliases": [
+        "marseille",
+        "om"
+      ],
+      "palette": {
+        "bgDark": "#030c17",
+        "bg": "#061629",
+        "surfaceDark": "#0b233f",
+        "surface": "#103257",
+        "surfaceRaised": "#164373",
+        "surfaceLight": "#1e5691",
+        "surfaceHover": "#286ab0",
+        "primary": "#00a3e0",
+        "secondary": "#f8fafc",
+        "onPrimary": "#04101c"
+      },
+      "heroAsset": "assets/clubs/olympique-marseille.jpg"
+    },
+    {
+      "slug": "paris-fc",
+      "name": "Paris FC",
+      "category": "club",
+      "clubId": 867,
+      "stadiumId": 48043073,
+      "league": "ligue-1",
+      "aliases": [
+        "pfc"
+      ],
+      "palette": {
+        "bgDark": "#040917",
+        "bg": "#081229",
+        "surfaceDark": "#0e1d3f",
+        "surface": "#152a57",
+        "surfaceRaised": "#1d3973",
+        "surfaceLight": "#274b91",
+        "surfaceHover": "#325eb0",
+        "primary": "#38bdf8",
+        "secondary": "#f8fafc",
+        "onPrimary": "#051021"
+      },
+      "heroAsset": "assets/clubs/paris-fc.jpg"
+    },
+    {
+      "slug": "olympique-lyonnais",
+      "name": "Olympique Lyonnais",
+      "category": "club",
+      "clubId": 865,
+      "stadiumId": 85015271,
+      "league": "ligue-1",
+      "aliases": [
+        "lyon",
+        "ol"
+      ],
+      "palette": {
+        "bgDark": "#050819",
+        "bg": "#0a102e",
+        "surfaceDark": "#111b47",
+        "surface": "#192761",
+        "surfaceRaised": "#23367d",
+        "surfaceLight": "#2e469c",
+        "surfaceHover": "#3b59bd",
+        "primary": "#ef4444",
+        "secondary": "#eab308",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/olympique-lyonnais.jpg"
+    },
+    {
+      "slug": "as-monaco",
+      "name": "AS Monaco",
+      "category": "club",
+      "clubId": 826,
+      "stadiumId": 926,
+      "league": "ligue-1",
+      "aliases": [
+        "monaco",
+        "asm"
+      ],
+      "palette": {
+        "bgDark": "#140408",
+        "bg": "#21080f",
+        "surfaceDark": "#320d17",
+        "surface": "#441321",
+        "surfaceRaised": "#591a2c",
+        "surfaceLight": "#702338",
+        "surfaceHover": "#8a2d46",
+        "primary": "#e11d48",
+        "secondary": "#f5c542",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/as-monaco.jpg"
+    },
+    {
+      "slug": "stade-rennais",
+      "name": "Stade Rennais FC",
+      "category": "club",
+      "clubId": 884,
+      "stadiumId": 995,
+      "league": "ligue-1",
+      "aliases": [
+        "rennes",
+        "srfc"
+      ],
+      "palette": {
+        "bgDark": "#0d0406",
+        "bg": "#17070b",
+        "surfaceDark": "#240b11",
+        "surface": "#331019",
+        "surfaceRaised": "#451622",
+        "surfaceLight": "#591e2d",
+        "surfaceHover": "#702739",
+        "primary": "#dc2626",
+        "secondary": "#f8fafc",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/stade-rennais.jpg"
+    },
+    {
+      "slug": "losc-lille",
+      "name": "LOSC Lille",
+      "category": "club",
+      "clubId": 858,
+      "stadiumId": 34012570,
+      "league": "ligue-1",
+      "aliases": [
+        "lille",
+        "losc"
+      ],
+      "palette": {
+        "bgDark": "#07071a",
+        "bg": "#0e0e2e",
+        "surfaceDark": "#171745",
+        "surface": "#221f5c",
+        "surfaceRaised": "#302875",
+        "surfaceLight": "#40338f",
+        "surfaceHover": "#523fab",
+        "primary": "#e11d48",
+        "secondary": "#f8fafc",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/losc-lille.jpg"
+    },
+    {
+      "slug": "fc-lorient",
+      "name": "FC Lorient",
+      "category": "club",
+      "clubId": 2005,
+      "stadiumId": 948,
+      "league": "ligue-1",
+      "aliases": [
+        "lorient",
+        "fcl"
+      ],
+      "palette": {
+        "bgDark": "#120804",
+        "bg": "#1f0e07",
+        "surfaceDark": "#2e150b",
+        "surface": "#3f1e10",
+        "surfaceRaised": "#542816",
+        "surfaceLight": "#6b341d",
+        "surfaceHover": "#854125",
+        "primary": "#f97316",
+        "secondary": "#f8fafc",
+        "onPrimary": "#120703"
+      },
+      "heroAsset": "assets/clubs/fc-lorient.jpg"
+    },
+    {
+      "slug": "stade-brestois",
+      "name": "Stade Brestois 29",
+      "category": "club",
+      "clubId": 2061,
+      "stadiumId": 990,
+      "league": "ligue-1",
+      "aliases": [
+        "brest",
+        "sb29"
+      ],
+      "palette": {
+        "bgDark": "#130507",
+        "bg": "#20090c",
+        "surfaceDark": "#300e13",
+        "surface": "#42141b",
+        "surfaceRaised": "#571b24",
+        "surfaceLight": "#6e232f",
+        "surfaceHover": "#872d3b",
+        "primary": "#ef4444",
+        "secondary": "#f8fafc",
+        "onPrimary": "#ffffff"
+      },
+      "heroAsset": "assets/clubs/stade-brestois.jpg"
+    },
+    {
+      "slug": "rc-lens",
+      "name": "RC Lens",
+      "category": "club",
+      "clubId": 871,
+      "stadiumId": 980,
+      "league": "ligue-1",
+      "aliases": [
+        "lens",
+        "rcl"
+      ],
+      "palette": {
+        "bgDark": "#130506",
+        "bg": "#21090b",
+        "surfaceDark": "#320e12",
+        "surface": "#45141a",
+        "surfaceRaised": "#591b23",
+        "surfaceLight": "#70232d",
+        "surfaceHover": "#8a2d39",
+        "primary": "#facc15",
+        "secondary": "#e11d48",
+        "onPrimary": "#170708"
+      },
+      "heroAsset": "assets/clubs/rc-lens.jpg"
+    },
+    {
+      "slug": "arsenal-gta-vi",
+      "name": "Arsenal — GTA VI",
+      "category": "gta",
+      "clubId": 602,
+      "stadiumId": 5114336,
+      "league": "gta-skin",
+      "aliases": [
+        "gta-arsenal"
+      ],
+      "palette": {
+        "bgDark": "#14050a",
+        "bg": "#220912",
+        "surfaceDark": "#320e1b",
+        "surface": "#441426",
+        "surfaceRaised": "#591b33",
+        "surfaceLight": "#722342",
+        "surfaceHover": "#8c2c52",
+        "primary": "#ff4d6d",
+        "secondary": "#ffd166",
+        "onPrimary": "#14050a"
+      },
+      "heroAsset": "assets/gta-skin/arsenal-gta-vi.jpeg"
+    },
+    {
+      "slug": "aston-villa-gta-vi",
+      "name": "Aston Villa — GTA VI",
+      "category": "gta",
+      "clubId": 603,
+      "stadiumId": 603,
+      "league": "gta-skin",
+      "aliases": [
+        "gta-aston-villa"
+      ],
+      "palette": {
+        "bgDark": "#130510",
+        "bg": "#20091b",
+        "surfaceDark": "#2e0e27",
+        "surface": "#3f1436",
+        "surfaceRaised": "#541b48",
+        "surfaceLight": "#6b235c",
+        "surfaceHover": "#852c73",
+        "primary": "#38bdf8",
+        "secondary": "#f472b6",
+        "onPrimary": "#09131f"
+      },
+      "heroAsset": "assets/gta-skin/aston-villa-gta-vi.jpeg"
+    },
+    {
+      "slug": "benfica-gta-vi",
+      "name": "SL Benfica — GTA VI",
+      "category": "gta",
+      "clubId": 1487,
+      "stadiumId": 741564,
+      "league": "gta-skin",
+      "aliases": [
+        "gta-benfica"
+      ],
+      "palette": {
+        "bgDark": "#140507",
+        "bg": "#22080d",
+        "surfaceDark": "#320d14",
+        "surface": "#43131d",
+        "surfaceRaised": "#581a27",
+        "surfaceLight": "#702232",
+        "surfaceHover": "#8a2b3f",
+        "primary": "#ff3b5c",
+        "secondary": "#fbbf24",
+        "onPrimary": "#140507"
+      },
+      "heroAsset": "assets/gta-skin/benfica-gta-vi.jpeg"
+    },
+    {
+      "slug": "brighton-gta-vi",
+      "name": "Brighton — GTA VI",
+      "category": "gta",
+      "clubId": 618,
+      "stadiumId": 126070,
+      "league": "gta-skin",
+      "aliases": [
+        "gta-brighton"
+      ],
+      "palette": {
+        "bgDark": "#040b1a",
+        "bg": "#07142c",
+        "surfaceDark": "#0c2042",
+        "surface": "#122d5c",
+        "surfaceRaised": "#193c7a",
+        "surfaceLight": "#224e9c",
+        "surfaceHover": "#2c61bf",
+        "primary": "#38bdf8",
+        "secondary": "#facc15",
+        "onPrimary": "#051024"
+      },
+      "heroAsset": "assets/gta-skin/brighton-gta-vi.jpeg"
+    },
+    {
+      "slug": "chelsea-gta-vi",
+      "name": "Chelsea — GTA VI",
+      "category": "gta",
+      "clubId": 630,
+      "stadiumId": 630,
+      "league": "gta-skin",
+      "aliases": [
+        "gta-chelsea"
+      ],
+      "palette": {
+        "bgDark": "#04091a",
+        "bg": "#08122e",
+        "surfaceDark": "#0d1c45",
+        "surface": "#13285e",
+        "surfaceRaised": "#1b367d",
+        "surfaceLight": "#24479e",
+        "surfaceHover": "#2f59c2",
+        "primary": "#60a5fa",
+        "secondary": "#fbbf24",
+        "onPrimary": "#050d24"
+      },
+      "heroAsset": "assets/gta-skin/chelsea-gta-vi.jpeg"
+    },
+    {
+      "slug": "hull-city-gta-vi",
+      "name": "Hull City — GTA VI",
+      "category": "gta",
+      "clubId": 665,
+      "stadiumId": 5105217,
+      "league": "gta-skin",
+      "aliases": [
+        "hull-city",
+        "gta-hull-city"
+      ],
+      "palette": {
+        "bgDark": "#0d0804",
+        "bg": "#170f06",
+        "surfaceDark": "#24180a",
+        "surface": "#33220e",
+        "surfaceRaised": "#452e13",
+        "surfaceLight": "#593c19",
+        "surfaceHover": "#704b20",
+        "primary": "#f59e0b",
+        "secondary": "#f8fafc",
+        "onPrimary": "#120b04"
+      },
+      "heroAsset": "assets/gta-skin/hull-city-gta-vi.jpeg"
+    },
+    {
+      "slug": "leeds-united-gta-vi",
+      "name": "Leeds United — GTA VI",
+      "category": "gta",
+      "clubId": 671,
+      "stadiumId": 671,
+      "league": "gta-skin",
+      "aliases": [
+        "gta-leeds"
+      ],
+      "palette": {
+        "bgDark": "#050917",
+        "bg": "#091229",
+        "surfaceDark": "#0f1d3d",
+        "surface": "#162954",
+        "surfaceRaised": "#1f3770",
+        "surfaceLight": "#29478f",
+        "surfaceHover": "#3459b0",
+        "primary": "#facc15",
+        "secondary": "#f8fafc",
+        "onPrimary": "#060e24"
+      },
+      "heroAsset": "assets/gta-skin/leeds-united-gta-vi.jpeg"
+    },
+    {
+      "slug": "manchester-city-gta-vi",
+      "name": "Manchester City — GTA VI",
+      "category": "gta",
+      "clubId": 679,
+      "stadiumId": 5114325,
+      "league": "gta-skin",
+      "aliases": [
+        "gta-manchester-city"
+      ],
+      "palette": {
+        "bgDark": "#040c17",
+        "bg": "#081629",
+        "surfaceDark": "#0d223d",
+        "surface": "#133054",
+        "surfaceRaised": "#1b4070",
+        "surfaceLight": "#24538f",
+        "surfaceHover": "#2e67b0",
+        "primary": "#38bdf8",
+        "secondary": "#f472b6",
+        "onPrimary": "#04101f"
+      },
+      "heroAsset": "assets/gta-skin/manchester-city-gta-vi.jpeg"
+    },
+    {
+      "slug": "manchester-united-gta-vi",
+      "name": "Manchester United — GTA VI",
+      "category": "gta",
+      "clubId": 680,
+      "stadiumId": 680,
+      "league": "gta-skin",
+      "aliases": [
+        "gta-manchester-united"
+      ],
+      "palette": {
+        "bgDark": "#140407",
+        "bg": "#21080d",
+        "surfaceDark": "#300d15",
+        "surface": "#41131e",
+        "surfaceRaised": "#561a28",
+        "surfaceLight": "#6e2234",
+        "surfaceHover": "#882b41",
+        "primary": "#fbbf24",
+        "secondary": "#ef4444",
+        "onPrimary": "#140407"
+      },
+      "heroAsset": "assets/gta-skin/manchester-united-gta-vi.jpeg"
+    },
+    {
+      "slug": "newcastle-gta-vi",
+      "name": "Newcastle United — GTA VI",
+      "category": "gta",
+      "clubId": 688,
+      "stadiumId": 688,
+      "league": "gta-skin",
+      "aliases": [
+        "gta-newcastle"
+      ],
+      "palette": {
+        "bgDark": "#06080c",
+        "bg": "#0b0f17",
+        "surfaceDark": "#121824",
+        "surface": "#1a2233",
+        "surfaceRaised": "#242f45",
+        "surfaceLight": "#303e59",
+        "surfaceHover": "#3d4f70",
+        "primary": "#f8fafc",
+        "secondary": "#38bdf8",
+        "onPrimary": "#080b12"
+      },
+      "heroAsset": "assets/gta-skin/newcastle-gta-vi.jpeg"
+    },
+    {
+      "slug": "tottenham-hotspur-gta-vi",
+      "name": "Tottenham Hotspur — GTA VI",
+      "category": "gta",
+      "clubId": 728,
+      "stadiumId": 28096287,
+      "league": "gta-skin",
+      "aliases": [
+        "gta-tottenham"
+      ],
+      "palette": {
+        "bgDark": "#040816",
+        "bg": "#081028",
+        "surfaceDark": "#0d193b",
+        "surface": "#132452",
+        "surfaceRaised": "#1b326e",
+        "surfaceLight": "#24428c",
+        "surfaceHover": "#2e54ad",
+        "primary": "#f8fafc",
+        "secondary": "#38bdf8",
+        "onPrimary": "#060e24"
+      },
+      "heroAsset": "assets/gta-skin/tottenham-hotspur-gta-vi.jpeg"
+    },
+    {
+      "slug": "aj-auxerre-gta-vi",
+      "name": "AJ Auxerre - GTA VI",
+      "category": "gta",
+      "clubId": null,
+      "stadiumId": null,
+      "league": "gta-skin",
+      "aliases": [
+        "gta-aj-auxerre",
+        "gta-auxerre"
+      ],
+      "palette": {
+        "bgDark": "#050a14",
+        "bg": "#0a1220",
+        "surfaceDark": "#0f1b33",
+        "surface": "#162544",
+        "surfaceRaised": "#1e3358",
+        "surfaceLight": "#2a4470",
+        "surfaceHover": "#365588",
+        "primary": "#3b82f6",
+        "secondary": "#f8fafc",
+        "onPrimary": "#050a14"
+      },
+      "heroAsset": "assets/gta-skin/aj-auxerre-gta-vi.jpeg"
+    },
+    {
+      "slug": "le-mans-fc-gta-vi",
+      "name": "Le Mans FC - GTA VI",
+      "category": "gta",
+      "clubId": null,
+      "stadiumId": null,
+      "league": "gta-skin",
+      "aliases": [
+        "gta-le-mans-fc",
+        "gta-le-mans"
+      ],
+      "palette": {
+        "bgDark": "#140505",
+        "bg": "#200909",
+        "surfaceDark": "#2e0e0e",
+        "surface": "#3f1414",
+        "surfaceRaised": "#541b1b",
+        "surfaceLight": "#6b2323",
+        "surfaceHover": "#852c2c",
+        "primary": "#ef4444",
+        "secondary": "#facc15",
+        "onPrimary": "#140505"
+      },
+      "heroAsset": "assets/gta-skin/le-mans-fc-gta-vi.jpeg"
+    },
+    {
+      "slug": "toulouse-fc-gta-vi",
+      "name": "Toulouse FC - GTA VI",
+      "category": "gta",
+      "clubId": null,
+      "stadiumId": null,
+      "league": "gta-skin",
+      "aliases": [
+        "gta-toulouse-fc",
+        "gta-toulouse"
+      ],
+      "palette": {
+        "bgDark": "#0f0514",
+        "bg": "#1a0920",
+        "surfaceDark": "#260e2e",
+        "surface": "#36143f",
+        "surfaceRaised": "#481b54",
+        "surfaceLight": "#5c236b",
+        "surfaceHover": "#732c85",
+        "primary": "#a855f7",
+        "secondary": "#facc15",
+        "onPrimary": "#0f0514"
+      },
+      "heroAsset": "assets/gta-skin/toulouse-fc-gta-vi.jpeg"
+    }
+  ]
 }
